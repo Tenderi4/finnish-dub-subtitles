@@ -1,0 +1,347 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 720
+PlayResY: 576
+WrapStyle: 3
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,9,9,10,1
+Style: Lyrics,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,3,1,1,2,9,9,10,1
+Style: Titles,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,3,1,1,8,9,9,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.99,0:00:09.10,Lyrics,,0,0,0,,♪ Fly with me ♪ 
+Dialogue: 0,0:00:09.58,0:00:12.58,Lyrics,,0,0,0,,♪ Past Jupiter and Mars ♪
+Dialogue: 0,0:00:12.62,0:00:14.19,Lyrics,,0,0,0,,♪ Come and see ♪
+Dialogue: 0,0:00:14.32,0:00:17.18,Lyrics,,0,0,0,,♪ fields dappled bright with stars ♪
+Dialogue: 0,0:00:17.25,0:00:21.33,Lyrics,,0,0,0,,♪ Galaxies in astral seas above ♪
+Dialogue: 0,0:00:21.42,0:00:23.87,Lyrics,,0,0,0,,♪ On cosmic paths we'll trace ♪
+Dialogue: 0,0:00:23.91,0:00:26.21,Lyrics,,0,0,0,,♪ Man's journey into space. ♪
+Dialogue: 0,0:00:26.27,0:00:27.96,Lyrics,,0,0,0,,♪ Fly with me ♪
+Dialogue: 0,0:00:28.11,0:00:30.89,Lyrics,,0,0,0,,♪ And watch as skies unfold ♪
+Dialogue: 0,0:00:30.95,0:00:35.74,Lyrics,,0,0,0,,♪ Superstars in numbers still untold ♪
+Dialogue: 0,0:00:35.80,0:00:37.56,Lyrics,,0,0,0,,♪ Dwarves at play ♪
+Dialogue: 0,0:00:37.64,0:00:40.00,Lyrics,,0,0,0,,♪ on frosted Milky Way ♪
+Dialogue: 0,0:00:40.05,0:00:42.48,Titles,,0,0,0,,{\i1}♪ On silver wings we'll race{\i0} ♪
+Dialogue: 0,0:00:40.35,0:00:45.01,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:00:42.53,0:00:45.05,Titles,,0,0,0,,{\i1}♪ Like shooting stars through space.{\i0} ♪
+Dialogue: 0,0:00:45.09,0:00:47.25,Lyrics,,0,0,0,,♪ Fly with me ♪
+Dialogue: 0,0:00:47.34,0:00:50.07,Lyrics,,0,0,0,,♪ The future holds in store ♪
+Dialogue: 0,0:00:50.11,0:00:54.63,Lyrics,,0,0,0,,♪ Mysteries foretold in ancient lore ♪
+Dialogue: 0,0:00:54.76,0:00:59.64,Lyrics,,0,0,0,,♪ And our dreams can all come true it seems ♪
+Dialogue: 0,0:00:59.72,0:01:02.07,Lyrics,,0,0,0,,♪ If we will dare to face ♪
+Dialogue: 0,0:01:02.13,0:01:09.40,Lyrics,,0,0,0,,♪ Adventure that's out in space. ♪
+Dialogue: 0,0:01:09.53,0:01:17.08,Lyrics,,0,0,0,,♪ (Oh oh....) ♪
+Dialogue: 0,0:01:17.23,0:01:23.20,Lyrics,,0,0,0,,♪ (Oh oh....) ♪
+Dialogue: 0,0:01:23.27,0:01:25.54,Lyrics,,0,0,0,,♪ Fly with me ♪
+Dialogue: 0,0:01:25.81,0:01:28.59,Lyrics,,0,0,0,,♪ Just let your thoughts take wing ♪
+Dialogue: 0,0:01:28.67,0:01:32.95,Lyrics,,0,0,0,,♪ Liberty is such a wondrous thing ♪
+Dialogue: 0,0:01:33.24,0:01:37.82,Lyrics,,0,0,0,,♪ Leave behind this still sublunar race ♪
+Dialogue: 0,0:01:37.98,0:01:40.19,Lyrics,,0,0,0,,♪ Come see, come take your place, ♪
+Dialogue: 0,0:01:40.26,0:01:43.14,Lyrics,,0,0,0,,♪ We're leaving soon for space. ♪
+Dialogue: 0,0:01:43.26,0:01:48.60,Titles,,0,0,0,,{\i1}♪ Fly with me past Jupiter and Mars...{\i0} ♪
+Dialogue: 0,0:01:44.15,0:01:48.42,Default,,0,0,0,,Episode 1: Planet Omega
+Dialogue: 0,0:02:16.65,0:02:19.51,Default,,0,0,0,,Well, that's it. We are no longer students.
+Dialogue: 0,0:02:19.88,0:02:23.76,Default,,0,0,0,,Yeah. Now we are fully certificated\Nastronauts!
+Dialogue: 0,0:02:25.32,0:02:28.46,Default,,0,0,0,,You've studied real hard.\NYou deserve a vacation.
+Dialogue: 0,0:02:28.55,0:02:33.95,Default,,0,0,0,,Nah, action is what we need.\N- Yeah. Some space conflict would be real good!
+Dialogue: 0,0:03:22.94,0:03:25.21,Default,,0,0,0,,Are we expecting visitors?
+Dialogue: 0,0:03:39.98,0:03:45.81,Default,,0,0,0,,{\i1}Unidentified flying object approaches\Nobservation field from northeast, 10 o'clock.{\i0}
+Dialogue: 0,0:03:53.78,0:03:57.27,Default,,0,0,0,,Now we could give them a real men's mission.\N- Yeah, they're grownups.
+Dialogue: 0,0:03:57.41,0:04:01.86,Default,,0,0,0,,And I'll admit already – Your Pierrot\Nis lightyears ahead of my clumsy fool.
+Dialogue: 0,0:04:03.41,0:04:06.38,Default,,0,0,0,,Pierrot is the prime of his cadet class.\N- That doesn't say anything.
+Dialogue: 0,0:04:07.17,0:04:10.97,Default,,0,0,0,,{\i1}- Unidentified object approaches observation,\Nheading northeast, 10 o'clock.{\i0}
+Dialogue: 0,0:04:10.65,0:04:12.49,Default,,0,0,0,,- Here it comes again! What exactly is it?
+Dialogue: 0,0:04:12.70,0:04:13.94,Default,,0,0,0,,To the control room, now!
+Dialogue: 0,0:04:15.66,0:04:19.35,Default,,0,0,0,,{\i1}Unidentified object sighted,\Nlocation northeast, 11 o'clock.{\i0}
+Dialogue: 0,0:04:20.41,0:04:23.53,Default,,0,0,0,,- That's it. We can't scan it properly.
+Dialogue: 0,0:04:23.56,0:04:26.44,Default,,0,0,0,,It moves superfast.\NI can't identify it.
+Dialogue: 0,0:04:26.56,0:04:30.99,Default,,0,0,0,,The high velocity is a mark of something\Nstrange, or rather, {\i1}inexplicable.{\i0}
+Dialogue: 0,0:04:31.27,0:04:36.39,Default,,0,0,0,,{\i1}Unidentified object departs observation field.\NLast location 11 o'clock, heading north.{\i0}
+Dialogue: 0,0:04:37.12,0:04:39.78,Default,,0,0,0,,Return to your stations.\NWe'll inform the council immediately.
+Dialogue: 0,0:04:39.81,0:04:41.71,Default,,0,0,0,,- Don't worry, Maestro.\NWe'll figure it out.
+Dialogue: 0,0:04:42.20,0:04:45.04,Default,,0,0,0,,- What a weird way to handle \Na genius such as I...
+Dialogue: 0,0:04:58.45,0:05:00.13,Default,,0,0,0,,{\i1}Check and mate.{\i0}
+Dialogue: 0,0:05:00.83,0:05:02.92,Default,,0,0,0,,- Excellent! Mhm-mhm...
+Dialogue: 0,0:05:03.32,0:05:06.87,Default,,0,0,0,,- Holy warp drive! How did you win?\NI programmed you!
+Dialogue: 0,0:05:08.36,0:05:11.58,Default,,0,0,0,,{\i1}- Simple. You can be deceived, \Nbut I have tubes for brains.{\i0}
+Dialogue: 0,0:05:18.43,0:05:20.39,Default,,0,0,0,,There I've got an idea...
+Dialogue: 0,0:05:47.26,0:05:49.66,Default,,0,0,0,,It came to our view from here, then vanished.
+Dialogue: 0,0:05:49.81,0:05:52.47,Default,,0,0,0,,We don't know much for now,\Nbut looking at the laser, –
+Dialogue: 0,0:05:52.48,0:05:55.31,Default,,0,0,0,,it is either a displaced asteroid\Nor a massive spaceship.
+Dialogue: 0,0:05:55.34,0:05:57.58,Default,,0,0,0,,For a ship it moves fast.
+Dialogue: 0,0:05:57.74,0:06:00.42,Default,,0,0,0,,Our systems do not have\Nany ship as fast as it.
+Dialogue: 0,0:06:01.13,0:06:03.93,Default,,0,0,0,,It is quite certain that \Nthe ship is not from our galaxies.
+Dialogue: 0,0:06:04.43,0:06:06.63,Default,,0,0,0,,Look, I've calculated its course.
+Dialogue: 0,0:06:06.67,0:06:08.84,Default,,0,0,0,,It could've come from afar.
+Dialogue: 0,0:06:09.13,0:06:12.87,Default,,0,0,0,,Perhaps from here. The Large Magellanic Cloud.\NWhat do you think?
+Dialogue: 0,0:06:13.71,0:06:15.12,Default,,0,0,0,,Who knows? Does it matter?
+Dialogue: 0,0:06:15.38,0:06:18.02,Default,,0,0,0,,How are millions of lightyears breached?
+Dialogue: 0,0:06:18.21,0:06:21.24,Default,,0,0,0,,It is possible. We are not in the 20th century.
+Dialogue: 0,0:06:21.57,0:06:25.10,Default,,0,0,0,,Many things have been discovered\Nafter the founding of the Interstellar Police.
+Dialogue: 0,0:06:25.52,0:06:29.06,Default,,0,0,0,,In our time many things \Ncan look impossible,–
+Dialogue: 0,0:06:29.18,0:06:34.13,Default,,0,0,0,,but everything will eventually be figured out.\NThat's what I am certain of.
+Dialogue: 0,0:06:34.35,0:06:40.00,Default,,0,0,0,,Of course. But what then? Is the foreign ship\Nfriend or enemy? There's the point.
+Dialogue: 0,0:06:41.14,0:06:44.94,Default,,0,0,0,,Aye, that's it.\NAnd it's a very important point.
+Dialogue: 0,0:06:51.81,0:06:54.86,Default,,0,0,0,,Trajectory seems to indicate spaceship\Nmore than asteroid.
+Dialogue: 0,0:06:54.88,0:06:57.72,Default,,0,0,0,,Its velocity is greater than \Nany of our own ships.
+Dialogue: 0,0:06:57.74,0:06:59.24,Default,,0,0,0,,What is it, then?
+Dialogue: 0,0:06:59.31,0:07:02.89,Default,,0,0,0,,Nothing prevents us from imagining\Na technologically superior, –
+Dialogue: 0,0:07:02.92,0:07:07.82,Default,,0,0,0,,far more advanced civilization than us \Nfrom existing. Ergo, it's a spaceship.
+Dialogue: 0,0:07:08.02,0:07:10.44,Default,,0,0,0,,Well, that would confirm the Colonel's report.
+Dialogue: 0,0:07:11.10,0:07:14.52,Default,,0,0,0,,But then the important point:\NFriend or enemy?
+Dialogue: 0,0:07:14.71,0:07:16.92,Default,,0,0,0,,I suspect that not an enemy.
+Dialogue: 0,0:07:17.19,0:07:19.35,Default,,0,0,0,,Could you justify your point?
+Dialogue: 0,0:07:21.05,0:07:26.49,Default,,0,0,0,,I can't explain. It's just a feeling.\NI don't know why.
+Dialogue: 0,0:07:26.86,0:07:29.28,Default,,0,0,0,,Not a very convincing argument for the council.
+Dialogue: 0,0:07:29.91,0:07:32.37,Default,,0,0,0,,Thank you, my friend. I know you're busy.
+Dialogue: 0,0:07:43.47,0:07:48.29,Default,,0,0,0,,Well, let's continue. We must keep our calm\Nso as to not become a target to hostile activity.
+Dialogue: 0,0:07:48.99,0:07:52.49,Default,,0,0,0,,I hope everyone will concur my\Ngovernment's opinion, that is to say, –
+Dialogue: 0,0:07:52.54,0:07:55.68,Default,,0,0,0,,Our responsibility is to stay on guard, –
+Dialogue: 0,0:07:55.78,0:07:58.72,Default,,0,0,0,,but we also have to stay calm.
+Dialogue: 0,0:07:59.43,0:08:00.85,Default,,0,0,0,,Oh dear, what did I say again?
+Dialogue: 0,0:08:01.06,0:08:04.22,Default,,0,0,0,,{\i1}- Stay on guard, but also stay calm.{\i0}
+Dialogue: 0,0:08:04.43,0:08:08.37,Default,,0,0,0,,Yes. That is the prime principle of our \NConfederacy, and the reason to our existence.
+Dialogue: 0,0:08:17.65,0:08:20.30,Default,,0,0,0,,That's true, you're right, of course...
+Dialogue: 0,0:08:19.76,0:08:22.65,Default,,0,0,0,,{\i1}- I demand a full emergency meeting of the council!{\i0}
+Dialogue: 0,0:08:21.79,0:08:22.62,Default,,0,0,0,,- Yes, boss.
+Dialogue: 0,0:08:22.68,0:08:26.82,Default,,0,0,0,,{\i1}I will not allow any foreign power to\Nviolate our borders, understand?{\i0}
+Dialogue: 0,0:08:27.03,0:08:30.79,Default,,0,0,0,,- Yes, I understand, exactly boss! \NBut what if the Council refuses to believe?
+Dialogue: 0,0:08:30.88,0:08:34.47,Default,,0,0,0,,{\i1}- Shut your mouth! They shall believe! I will it!{\i0}
+Dialogue: 0,0:08:34.63,0:08:36.55,Default,,0,0,0,,{\i1}I demand immediate revenge!{\i0}
+Dialogue: 0,0:08:36.85,0:08:41.07,Default,,0,0,0,,{\i1}Or not. You're too dumb. I'll tell them myself.{\i0}
+Dialogue: 0,0:08:41.27,0:08:44.07,Default,,0,0,0,,- A-alright boss! As you say so, boss. Boss?
+Dialogue: 0,0:08:49.92,0:08:51.74,Default,,0,0,0,,- Greetings!\N- Good morning.
+Dialogue: 0,0:08:51.95,0:08:54.10,Default,,0,0,0,,- Good morning.\N- Good morning, madam.
+Dialogue: 0,0:08:55.83,0:08:58.89,Default,,0,0,0,,- Good morning, ladies and gentlemen.\NWelcome, everyone!
+Dialogue: 0,0:08:59.26,0:09:01.18,Default,,0,0,0,,And now take your seats.
+Dialogue: 0,0:09:02.03,0:09:07.38,Default,,0,0,0,,Because of the special circumstances, \Ntwo honorable leaders shall join our Council today.
+Dialogue: 0,0:09:07.39,0:09:09.29,Default,,0,0,0,,They should be arriving any moment...
+Dialogue: 0,0:09:11.67,0:09:14.88,Default,,0,0,0,,They are the leaders of Cassiopeia and Scorpio.
+Dialogue: 0,0:09:14.91,0:09:15.86,Default,,0,0,0,,There you go!
+Dialogue: 0,0:09:19.22,0:09:21.65,Default,,0,0,0,,Welcome to the special session, doctor Newman, –
+Dialogue: 0,0:09:21.67,0:09:24.42,Default,,0,0,0,,honorable representative of \Nthe Scorpio constellation.
+Dialogue: 0,0:09:24.91,0:09:27.39,Default,,0,0,0,,- Here I am, or rather, I'm here!
+Dialogue: 0,0:09:27.43,0:09:28.71,Default,,0,0,0,,Sorry for my delay!
+Dialogue: 0,0:09:28.78,0:09:31.01,Default,,0,0,0,,Late? Oh yeah, of course!
+Dialogue: 0,0:09:32.38,0:09:35.39,Default,,0,0,0,,Apologies, work to be done, you know...
+Dialogue: 0,0:09:36.20,0:09:39.37,Default,,0,0,0,,Oh it's you, professor?\NHow are you faring, colleague?
+Dialogue: 0,0:09:39.43,0:09:42.05,Default,,0,0,0,,We haven't seen in ages!\NI was think–
+Dialogue: 0,0:09:44.08,0:09:46.44,Default,,0,0,0,,Oh, I didn't notice.\NBut of course.
+Dialogue: 0,0:09:46.48,0:09:48.50,Default,,0,0,0,,I dislike holograms.
+Dialogue: 0,0:09:48.59,0:09:50.72,Default,,0,0,0,,- Well, I shall declare the council convened!
+Dialogue: 0,0:09:50.89,0:09:53.06,Default,,0,0,0,,- Hold! Another leader is coming!
+Dialogue: 0,0:09:53.48,0:09:58.05,Default,,0,0,0,,Ah! Honorably I can declare the arrival\Nof the leader of the Cassiopeia constellation, –
+Dialogue: 0,0:09:58.08,0:09:59.42,Default,,0,0,0,,general Grouchy!
+Dialogue: 0,0:09:59.96,0:10:04.77,Default,,0,0,0,,- Madness! We can't let the enemy treat\Nour space like it's theirs!
+Dialogue: 0,0:10:04.89,0:10:08.18,Default,,0,0,0,,Our territories are in danger!\NSo let's strike and hard!
+Dialogue: 0,0:10:08.21,0:10:11.65,Default,,0,0,0,,Let's teach them and everyone else \Nto not mess around with us!
+Dialogue: 0,0:10:11.73,0:10:13.46,Default,,0,0,0,,- Hooray! Well said, boss!
+Dialogue: 0,0:10:15.98,0:10:18.37,Default,,0,0,0,,- The representative of Andromeda\Nshall speak now!
+Dialogue: 0,0:10:18.49,0:10:21.35,Default,,0,0,0,,Gentlemen, I ask you to be quiet!
+Dialogue: 0,0:10:25.22,0:10:27.74,Default,,0,0,0,,- I agree fully with the General.
+Dialogue: 0,0:10:29.17,0:10:32.15,Default,,0,0,0,,- No we cannot, as we don't know\Nour opponent's strength.
+Dialogue: 0,0:10:33.85,0:10:36.58,Default,,0,0,0,,- We do not know where the ship is from.
+Dialogue: 0,0:10:36.77,0:10:39.27,Default,,0,0,0,,- Yeah. It's arrival must have a reason!
+Dialogue: 0,0:10:39.42,0:10:43.54,Default,,0,0,0,,- I repeat once more, that my government will\Nabstain from the use of force as long as –
+Dialogue: 0,0:10:43.57,0:10:47.59,Default,,0,0,0,,the target has not shown signs of hostility\Ntowards us.
+Dialogue: 0,0:10:47.60,0:10:52.40,Default,,0,0,0,,I shall also remind {\i1}you{\i0}, that this is the\N{\i1}prime{\i0} principle of the {\i1}whole{\i0} council.
+Dialogue: 0,0:10:52.78,0:10:56.78,Default,,0,0,0,,{\i1}- Yeah! Let's just await here peacefully while\Nthese nice buddies blow us to universal–{\i0}
+Dialogue: 0,0:10:56.55,0:11:00.01,Default,,0,0,0,,Dear friends! If the ship\Nhappens to be armed, –
+Dialogue: 0,0:11:00.05,0:11:02.87,Default,,0,0,0,,its firepower must exceed\Nthat of ours multiplefold, –
+Dialogue: 0,0:11:02.93,0:11:05.37,Default,,0,0,0,,so we cannot win {\i1}no matter what.{\i0}
+Dialogue: 0,0:11:05.50,0:11:08.30,Default,,0,0,0,,- As you wish!\NI'm ready to attack even if alone!
+Dialogue: 0,0:11:08.36,0:11:12.03,Default,,0,0,0,,- That would be insanity!\NAny potential strike would mean total war!
+Dialogue: 0,0:11:12.16,0:11:16.50,Default,,0,0,0,,Yeah. And even if we could destroy the ship,\N{\i1}hundreds would follow it.{\i0}
+Dialogue: 0,0:11:16.64,0:11:19.28,Default,,0,0,0,,- Why don't we vote now?\NT'would be the best way.
+Dialogue: 0,0:11:19.37,0:11:23.30,Default,,0,0,0,,Yeah, why not? So decide.\NWe shall pull a vote immediately.
+Dialogue: 0,0:11:23.35,0:11:25.03,Default,,0,0,0,,Majority wins.
+Dialogue: 0,0:11:25.18,0:11:29.16,Default,,0,0,0,,Who here support an attack,\Nif the ship doensn't identify itself?
+Dialogue: 0,0:11:36.78,0:11:42.82,Default,,0,0,0,,Four votes. And now, who would support\Nfirst contact {\i1}without{\i0} use of force?
+Dialogue: 0,0:11:51.14,0:11:53.11,Default,,0,0,0,,Five votes, one away.
+Dialogue: 0,0:11:53.71,0:11:56.13,Default,,0,0,0,,I myself vote for option 2, –
+Dialogue: 0,0:11:56.35,0:11:59.46,Default,,0,0,0,,so that option wins with six votes.
+Dialogue: 0,0:11:59.82,0:12:03.57,Default,,0,0,0,,Since that is a majority of an eleven-seat council.
+Dialogue: 0,0:12:07.56,0:12:09.90,Default,,0,0,0,,There it goes, that's it...
+Dialogue: 0,0:12:09.95,0:12:12.18,Default,,0,0,0,,Well tell me, how do you like it?
+Dialogue: 0,0:12:12.23,0:12:14.68,Default,,0,0,0,,Fits you well, admit it.
+Dialogue: 0,0:12:14.73,0:12:16.73,Default,,0,0,0,,- A little outdated, isn't it?
+Dialogue: 0,0:12:16.88,0:12:18.93,Default,,0,0,0,,- No, a sporty vibe.
+Dialogue: 0,0:12:19.00,0:12:21.90,Default,,0,0,0,,- Your opinion doesn't appear quite unbiased.
+Dialogue: 0,0:12:22.40,0:12:26.16,Default,,0,0,0,,- Look, I'm the only one here\Nwho's a scientific genius.
+Dialogue: 0,0:12:26.24,0:12:28.23,Default,,0,0,0,,Well? You don't look convinced.
+Dialogue: 0,0:12:28.27,0:12:29.64,Default,,0,0,0,,Well, say something!
+Dialogue: 0,0:12:30.01,0:12:32.35,Default,,0,0,0,,Who assembled this piece of scrap?
+Dialogue: 0,0:12:32.46,0:12:36.50,Default,,0,0,0,,- I would suggest, sir, that you would\Nthink of your wording better.
+Dialogue: 0,0:12:36.67,0:12:40.26,Default,,0,0,0,,After all, it was exactly you who \Nassembled this so-called "piece of scrap".
+Dialogue: 0,0:12:41.95,0:12:44.22,Default,,0,0,0,,- But of course! That's what I did!
+Dialogue: 0,0:12:44.34,0:12:47.47,Default,,0,0,0,,And you're a point of pride, my friend!
+Dialogue: 0,0:12:47.54,0:12:49.41,Default,,0,0,0,,That's what you are!
+Dialogue: 0,0:12:51.95,0:12:55.81,Default,,0,0,0,,- Such a friend that I have.\NCould you please reassemble me?
+Dialogue: 0,0:12:55.84,0:12:57.43,Default,,0,0,0,,I feel naked.
+Dialogue: 0,0:12:57.51,0:13:02.22,Default,,0,0,0,,{\i1}Spaceship Cosmopolitan approaches\Non expected course, message over.{\i0}
+Dialogue: 0,0:13:02.85,0:13:06.09,Default,,0,0,0,,- Ah, you hear that?\NNow I've got to go!
+Dialogue: 0,0:13:06.15,0:13:09.27,Default,,0,0,0,,The kids are coming!\NYou know, {\i1}the{\i0} kids...
+Dialogue: 0,0:13:09.88,0:13:12.37,Default,,0,0,0,,Finally they're here!
+Dialogue: 0,0:13:26.60,0:13:29.11,Default,,0,0,0,,- Maestro, always last!
+Dialogue: 0,0:14:07.09,0:14:08.68,Default,,0,0,0,,- Good day, younglings!
+Dialogue: 0,0:14:08.76,0:14:10.88,Default,,0,0,0,,Well well, your course is beginning again!
+Dialogue: 0,0:14:11.22,0:14:13.01,Default,,0,0,0,,Well, who are you?
+Dialogue: 0,0:14:12.75,0:14:15.24,Default,,0,0,0,,- This is Psi, my friend.\NWe came aboard the same ship.
+Dialogue: 0,0:14:15.58,0:14:19.35,Default,,0,0,0,,Her father works in the control room.\N- Psi, what a strange name.
+Dialogue: 0,0:14:19.90,0:14:22.63,Default,,0,0,0,,- Real name is Mercedes,\Nbut we call her Psi.
+Dialogue: 0,0:14:22.88,0:14:25.36,Default,,0,0,0,,She has special abilities.\N- Indeed I do!
+Dialogue: 0,0:14:25.49,0:14:28.07,Default,,0,0,0,,She is actually kind of like\Na witch, you see...
+Dialogue: 0,0:14:37.14,0:14:40.09,Default,,0,0,0,,- As the commander-in-chief of\NAllied Intergalactic Police Forces, –
+Dialogue: 0,0:14:40.13,0:14:42.17,Default,,0,0,0,,I welcome you all.
+Dialogue: 0,0:14:42.22,0:14:44.44,Default,,0,0,0,,So you wanted to choose a\Ncareer of a police.
+Dialogue: 0,0:14:44.55,0:14:47.70,Default,,0,0,0,,Let me clear up the directive\Nahead of you.
+Dialogue: 0,0:14:47.93,0:14:52.99,Default,,0,0,0,,Your mission, don't forget, is above all \Nelse to give aid as needed, –
+Dialogue: 0,0:14:53.02,0:14:56.16,Default,,0,0,0,,help ships of the Alliance in need, –
+Dialogue: 0,0:14:56.50,0:14:59.26,Default,,0,0,0,,as well as explore unknown\Ngalaxies, –
+Dialogue: 0,0:14:59.33,0:15:03.57,Default,,0,0,0,,introduce yourselves to new worlds,\Nand judge their maturity for an alliance.
+Dialogue: 0,0:15:04.03,0:15:06.86,Default,,0,0,0,,All this and more are on your shoulders.
+Dialogue: 0,0:15:07.01,0:15:12.45,Default,,0,0,0,,Planet Omega is the most advanced outpost\Nout of all of our civilizations.
+Dialogue: 0,0:15:12.76,0:15:15.83,Default,,0,0,0,,The Galactic Police is its \Nprotector and symbol.
+Dialogue: 0,0:15:16.05,0:15:18.42,Default,,0,0,0,,I know you will uphold your duty.
+Dialogue: 0,0:15:18.60,0:15:21.80,Default,,0,0,0,,We shall meet often. I shall follow \Nyour development with great interest.
+Dialogue: 0,0:15:21.88,0:15:25.33,Default,,0,0,0,,I shall leave you all to continue your course\Nwith the lead of professor Maestro.
+Dialogue: 0,0:15:28.24,0:15:30.77,Default,,0,0,0,,- What happened?\NDid someone mention me?
+Dialogue: 0,0:15:30.88,0:15:33.66,Default,,0,0,0,,I see, of course. I see.
+Dialogue: 0,0:15:34.82,0:15:37.74,Default,,0,0,0,,Can I see like this? Let's see...
+Dialogue: 0,0:15:37.85,0:15:39.54,Default,,0,0,0,,I can't see anything.
+Dialogue: 0,0:15:40.85,0:15:44.20,Default,,0,0,0,,You all will travel in both\Nspace and hyperspace.
+Dialogue: 0,0:15:44.48,0:15:49.04,Default,,0,0,0,,Of course you all know that the lightyear\Nis the distance that light travels in a year.
+Dialogue: 0,0:15:49.13,0:15:51.52,Default,,0,0,0,,Of course you know.
+Dialogue: 0,0:15:51.57,0:15:55.57,Default,,0,0,0,,So, the speed of light \Nis 300,000 kilometers per second.
+Dialogue: 0,0:15:55.78,0:15:57.91,Default,,0,0,0,,That would make eight million...
+Dialogue: 0,0:15:57.93,0:16:02.00,Default,,0,0,0,,No, that must be closer to...\NOne moment...
+Dialogue: 0,0:16:03.52,0:16:11.88,Default,,0,0,0,,But of course. As I was saying, 9 trillion, \N460 billion and 800 million kilometers in a year.
+Dialogue: 0,0:16:12.38,0:16:14.81,Default,,0,0,0,,All in all, it is a lot.
+Dialogue: 0,0:16:14.94,0:16:17.15,Default,,0,0,0,,You know, I can hardly believe it myself...
+Dialogue: 0,0:16:17.18,0:16:19.25,Default,,0,0,0,,...Well, where did I leave off?
+Dialogue: 0,0:16:19.34,0:16:21.84,Default,,0,0,0,,We might be best to start over.
+Dialogue: 0,0:16:21.96,0:16:24.39,Default,,0,0,0,,You do know the planet Astarte, right?
+Dialogue: 0,0:16:24.44,0:16:27.99,Default,,0,0,0,,It is fifty million parsecs away from here.
+Dialogue: 0,0:16:28.06,0:16:32.20,Default,,0,0,0,,Parsec, as you know, is 3.26 lightyears.
+Dialogue: 0,0:16:32.32,0:16:36.22,Default,,0,0,0,,Einstein's theory of relativity\Nadds curvature to space-time..
+Dialogue: 0,0:16:36.56,0:16:40.41,Default,,0,0,0,,- Listen, Pierre, I don't understand\Ngeneral Grouchy's offensive tactics.
+Dialogue: 0,0:16:40.49,0:16:42.22,Default,,0,0,0,,- You must've so far gotten used to him?
+Dialogue: 0,0:16:42.36,0:16:45.77,Default,,0,0,0,,- I swear to you, this is no laughing matter!\NThe situation is serious!
+Dialogue: 0,0:16:45.89,0:16:48.45,Default,,0,0,0,,All of his ships are faster than ours.
+Dialogue: 0,0:16:48.56,0:16:52.29,Default,,0,0,0,,He also has more ships overall,\Nand they are better armed.
+Dialogue: 0,0:16:52.35,0:16:54.43,Default,,0,0,0,,We've always avoided him. Why?
+Dialogue: 0,0:16:54.48,0:16:59.03,Default,,0,0,0,,We wish for peace and a docile General,\Nbut you do know his and Andromeda's agenda.
+Dialogue: 0,0:16:59.39,0:17:03.20,Default,,0,0,0,,The peoples of Andromeda obey him not \Nout of respect, but fear towards him.
+Dialogue: 0,0:17:03.37,0:17:06.89,Default,,0,0,0,,- True, but for now we must find\Nthe alien ship.
+Dialogue: 0,0:17:06.92,0:17:08.75,Default,,0,0,0,,The general shall wait.
+Dialogue: 0,0:17:11.18,0:17:15.62,Default,,0,0,0,,{\i1}- Unidentified flying object approaches\Nobservation from southwest, 1 o'clock.{\i0}
+Dialogue: 0,0:17:15.81,0:17:17.36,Default,,0,0,0,,- It's back.
+Dialogue: 0,0:17:20.96,0:17:24.09,Default,,0,0,0,,Alright, zoom up close and set\Nidentification to maximum.
+Dialogue: 0,0:17:29.24,0:17:31.52,Default,,0,0,0,,And return to main monitor.
+Dialogue: 0,0:17:33.11,0:17:37.02,Default,,0,0,0,,{\i1}- Unidentified flying object heading from southwest,\Nlocation 12.40.{\i0}
+Dialogue: 0,0:17:39.18,0:17:41.14,Default,,0,0,0,,- So, we going?
+Dialogue: 0,0:17:41.95,0:17:45.12,Default,,0,0,0,,- Alright, get the action going.\NDon't waste time.
+Dialogue: 0,0:17:45.34,0:17:50.61,Default,,0,0,0,,{\i1}Hummingbird{\i0} is our fastest ship.\NEquipment is sufficient, who fits command?
+Dialogue: 0,0:17:50.96,0:17:52.66,Default,,0,0,0,,- Well, who?
+Dialogue: 0,0:17:52.79,0:17:58.28,Default,,0,0,0,,- Command it then. But remember,\Nonly contact, no hostilities. That's an order.
+Dialogue: 0,0:17:58.55,0:17:59.62,Default,,0,0,0,,- Roger.
+Dialogue: 0,0:18:00.87,0:18:05.00,Default,,0,0,0,,- That is to be your contact site.\NYou have your orders, execute them.
+Dialogue: 0,0:18:06.36,0:18:09.03,Default,,0,0,0,,- This is your Commander.
+Dialogue: 0,0:18:09.11,0:18:12.26,Default,,0,0,0,,{\i1}Space cruiser Hummingbird on departure\Ngate 4.{\i0}
+Dialogue: 0,0:18:12.89,0:18:17.92,Default,,0,0,0,,{\i1}Crew on board now!\NDeparture in 4 min 30 sec, over!{\i0}
+Dialogue: 0,0:18:21.05,0:18:22.56,Default,,0,0,0,,- Alright, let's go!
+Dialogue: 0,0:18:22.89,0:18:24.06,Default,,0,0,0,,- Go go go!
+Dialogue: 0,0:18:24.54,0:18:27.01,Default,,0,0,0,,Don't forget what my boss said!
+Dialogue: 0,0:18:30.08,0:18:31.93,Default,,0,0,0,,They're just like their fathers!
+Dialogue: 0,0:18:32.05,0:18:34.45,Default,,0,0,0,,- Dad, why can't we join the mission?
+Dialogue: 0,0:18:34.70,0:18:36.82,Default,,0,0,0,,- Just so, why aren't we let in?
+Dialogue: 0,0:18:36.98,0:18:39.74,Default,,0,0,0,,Listen, dad, we want to see real action!
+Dialogue: 0,0:18:40.81,0:18:43.65,Default,,0,0,0,,- Yeah, we're starting to get full of theory!
+Dialogue: 0,0:18:44.81,0:18:47.08,Default,,0,0,0,,- Come on in then, it shall be your study trip.
+Dialogue: 0,0:19:43.59,0:19:47.25,Default,,0,0,0,,{\i1}- Charlie 2 reports, commander.\NComputer ready for launch.{\i0}
+Dialogue: 0,0:19:47.30,0:19:51.19,Default,,0,0,0,,{\i1}- Charlie 3 reports, commander.\NOxygen and pressure OK, ready for launch.{\i0}
+Dialogue: 0,0:19:51.31,0:19:53.24,Default,,0,0,0,,- Everyone to their stations!
+Dialogue: 0,0:19:56.61,0:19:59.80,Default,,0,0,0,,{\i1}- Ship is fueled. Launch in 30 seconds.{\i0}
+Dialogue: 0,0:20:04.11,0:20:07.06,Default,,0,0,0,,- Automatic seat stabilizers, check!
+Dialogue: 0,0:20:07.54,0:20:10.60,Default,,0,0,0,,{\i1}- Hummingbird, T minus 16.{\i0}
+Dialogue: 0,0:20:10.74,0:20:13.45,Default,,0,0,0,,{\i1}Programmed countdown has begun.{\i0}
+Dialogue: 0,0:20:14.56,0:20:18.23,Default,,0,0,0,,{\i1}10, 9, 8, 7, 6, –{\i0}
+Dialogue: 0,0:20:18.36,0:20:21.59,Default,,0,0,0,,{\i1}5, 4, 3, 2, –{\i0}
+Dialogue: 0,0:20:21.65,0:20:24.03,Default,,0,0,0,,{\i1}ignition, liftoff!{\i0}
+Dialogue: 0,0:20:50.18,0:20:53.44,Default,,0,0,0,,{\i1}Artificial gravity generator online!{\i0}
+Dialogue: 0,0:21:08.84,0:21:11.52,Default,,0,0,0,,- In two minutes we'll be in hyperspace.
+Dialogue: 0,0:21:11.66,0:21:14.73,Default,,0,0,0,,{\i1}- Meteor storm ahead!\NImpossible to avoid!{\i0}
+Dialogue: 0,0:21:15.02,0:21:17.56,Default,,0,0,0,,{\i1}Magnetic shielding is now online.{\i0}
+Dialogue: 0,0:21:17.85,0:21:20.49,Default,,0,0,0,,{\i1}Hyperspace transition has been delayed.{\i0}
+Dialogue: 0,0:21:21.89,0:21:24.45,Default,,0,0,0,,- We could've fared without.
+Dialogue: 0,0:21:24.80,0:21:30.02,Default,,0,0,0,,Look! It'll be quite a show.\NThis is a sight worth the pain!
+Dialogue: 0,0:21:31.82,0:21:34.10,Default,,0,0,0,,- What if we were already in hyperspace?
+Dialogue: 0,0:21:34.70,0:21:41.48,Default,,0,0,0,,- Then some of these little rocks would be knocking on our door,\NAnd in the contact zone we would look like Swiss cheese.
+Dialogue: 0,0:21:42.11,0:21:44.66,Default,,0,0,0,,At this speed the magnetic shield \Nwill push them away.
+Dialogue: 0,0:21:45.13,0:21:49.74,Default,,0,0,0,,- Not all of them, just the mostly metallic ones.\NRocky ones will come straight through.
+Dialogue: 0,0:21:50.20,0:21:51.98,Default,,0,0,0,,- And what if we get hit?
+Dialogue: 0,0:21:53.16,0:21:56.73,Default,,0,0,0,,- That is a good question.\NLet's hope the ship stays in one piece.
+Dialogue: 0,0:21:56.89,0:21:59.13,Default,,0,0,0,,Usually they bounce off.
+Dialogue: 0,0:22:00.93,0:22:03.65,Default,,0,0,0,,Let's move to hyperspace now.
+Dialogue: 0,0:22:36.75,0:22:39.28,Default,,0,0,0,,- What are they doing?\NThey should be making contact by now.
+Dialogue: 0,0:22:40.11,0:22:43.48,Default,,0,0,0,,- Twenty seconds late,\Nbut we are close now.
+Dialogue: 0,0:22:44.29,0:22:46.94,Default,,0,0,0,,{\i1}- Flying object detected straight ahead!{\i0}
+Dialogue: 0,0:22:47.35,0:22:50.06,Default,,0,0,0,,- What is that thing in front of us?
+Dialogue: 0,0:22:50.19,0:22:53.54,Default,,0,0,0,,Is it a spaceship, or just an asteroid?
+Dialogue: 0,0:22:54.08,0:22:57.81,Default,,0,0,0,,{\i1}- Object identified as ship.\NIdentifying heat signature.{\i0}
+Dialogue: 0,0:22:57.96,0:22:59.99,Default,,0,0,0,,{\i1}Asteroid it is not.{\i0}
+Dialogue: 0,0:23:03.58,0:23:07.75,Default,,0,0,0,,- We must get closer.\NMotor to XM speed!
+Dialogue: 0,0:23:12.74,0:23:14.72,Default,,0,0,0,,Now, the telescope!
+Dialogue: 0,0:23:14.81,0:23:17.83,Default,,0,0,0,,- Understood. Activating\Nvisual telescope monitor.
+Dialogue: 0,0:23:18.26,0:23:20.20,Default,,0,0,0,,- Hey, look!
+Dialogue: 0,0:23:20.61,0:23:22.31,Default,,0,0,0,,- Maximum acceleration!
+Dialogue: 0,0:23:28.53,0:23:33.57,Default,,0,0,0,,{\i1}- Maximum speed. Pressure 4. Gravity 5.\NWe can sustain this for three minutes.{\i0}
+Dialogue: 0,0:23:33.63,0:23:35.69,Default,,0,0,0,,- Telescope to maximum zoom!
+Dialogue: 0,0:23:38.89,0:23:41.75,Default,,0,0,0,,- They are sending a signal\Nto disrupt our reception.
+Dialogue: 0,0:23:41.87,0:23:43.29,Default,,0,0,0,,- Gros calls Omega!
+Dialogue: 0,0:23:43.51,0:23:46.29,Default,,0,0,0,,{\i1}- This is Omega, Colonel Pierre.\NProceed, Hummingbird.{\i0}
+Dialogue: 0,0:23:46.34,0:23:50.27,Default,,0,0,0,,{\i1}- We are very far away from it.\NWe can't catch it. Asking for instructions.{\i0}
+Dialogue: 0,0:23:50.89,0:23:52.71,Default,,0,0,0,,{\i1}- Try radio communication.{\i0}
+Dialogue: 0,0:23:53.56,0:23:56.62,Default,,0,0,0,,- This is the intergalactic police,\Nthis is the intergalactic police.
+Dialogue: 0,0:23:56.73,0:23:58.16,Default,,0,0,0,,Identify yourselves!
+Dialogue: 0,0:24:03.58,0:24:06.45,Default,,0,0,0,,We are police!\NWe do not wish to harm.
+Dialogue: 0,0:24:06.61,0:24:09.38,Default,,0,0,0,,We are asking for identification.\NComputer, translate.
+Dialogue: 0,0:24:09.46,0:24:13.26,Default,,0,0,0,,ț̶̡̛̼̼̜̰̼̈́̇̐͊̈̆̓ͮ̾̕͠ù̶̢̢̦̠̥͎̜̜̽͛̀ͬ̊͋̊̓ͤͯ̾͝͠͠n͙̺̞̺ͤ̔ͧ̈͂̚͠n̥̈ï̡̛͓͉̬̘͉͓͚͕̠̤͕̇ͦ́ͦ̐ͬͯ̿ͅs̶̶̴̶̸̢̪̜̻̩̥͓͇͎̙̱̜͙̗͚͉ͪ͑ͦͭ̀͐̈́̀̾̂̾̽ͣͥͫͬ͘̕͟͢͠͡t̡̡͈̺̤͎̏͋͋ͭ̒͂ͅą̸̵̭̲͎̮͍͔̾̑́ͯ́̍͐ͬͦ̋̌͢_ͥ́͝m̷̶̶̡̼͈̞̼͔̹̟̲̩ͣ̓̓́̂ͫ͂̇ͪ̇̊̿̆ͫ͒͘͝ą̴̵̸̢͈̻̭̠͔̯̳̗̮̩͓̺̙͕ͣ͊̀ͯ̏̊̓͊͑ͤͨ̇̓̈̑̀ͪ͢͞_̜̾͜͜t̛̹̠̝̺̦͈͖͕̹͕̝̮͓ͥ͌ͫ̍ͧͣ̄͒̅̀̒̈̔ͥ̑ͪͮ̕̚͝o_̴̴̧͎̮̲͍̖̹̘̋ͯ̌̍ņ̸̮͙̘͇̬̋̒̚͜ l̷̴̴̡̛̖̠̣͚̼̬͕̏̊͑̈́͋̆͊ͩͮ̐ͦ̓͡ȩ̣̫̣ͭ͋̓̅̽ͦ̎͝n̵̢̡̢͍͖̰̯̯͈͕̥̙͓͛̈ͦ͗̏̄̅̉̈̔͊̽ͧ̀́̕ţ̶̷̧̨̨̠̳̫̭̱͖̭̫̆̍́͛͛ͨ̋́ͮ̓͌ͦ̐̓ͩ̅̒́̉̚̚͢͡ä̢̹͙͈̞̝͔̦̲̀͋̏̔ͩ͑ͨ͜ͅ_̛̼̱̰ͥ̂̀̑͘͢͝v̢̖̠͚͍͎͔̟̠͚̒͛̌̀͌̈ͧ͑̉ͯͦ͆ͧ͟ą̘͚̞̖̦̺͎̫̮͇̣̈̊̏ͯ̾̓̌͌͋̂̌͊̚͘̚͟͝͞_̝̉ v̙́ͪ͗i̸̻ę̶̢̡̛̣͇̘̌̈̾̐_̶̲̳̣̠ͩͦ̂̍ͮͩͬ̚ṣ̴̨̨̟͓̱̥̥̗ͩ̆ͪ̀͗̔̓ͥ͊̾̉̐͌̀́̕͜ṱ̵̴̡̛̜̬̥̯̫̩̯͌͐͌̏̓ͯ͑ͩͦ̄ͣ̀ͫͮ͗̒̉̑̚̚î͙̥ͬͭͬ
+Dialogue: 0,0:24:13.51,0:24:15.50,Default,,0,0,0,,{\i1}- Omega, what do we do?{\i0}
+Dialogue: 0,0:24:23.99,0:24:26.18,Default,,0,0,0,,- Fire two warning shots.
+Dialogue: 0,0:24:26.46,0:24:29.30,Default,,0,0,0,,- Oh no, don't!\N- And why not?
+Dialogue: 0,0:24:29.60,0:24:31.20,Default,,0,0,0,,- I just feel it.
+Dialogue: 0,0:24:31.69,0:24:36.14,Default,,0,0,0,,- This is the intergalactic police!\NIf you do not respond, we must open fire!
+Dialogue: 0,0:24:36.19,0:24:38.30,Default,,0,0,0,,Shoot two warning shots.
+Dialogue: 0,0:24:38.59,0:24:42.11,Default,,0,0,0,,But carefully. Aim them so\Nthey don't hit.
+Dialogue: 0,0:24:42.81,0:24:44.08,Default,,0,0,0,,Fire!
+Dialogue: 0,0:24:49.78,0:24:51.92,Default,,0,0,0,,- Crazy, can you see it?
+Dialogue: 0,0:24:52.79,0:24:55.28,Default,,0,0,0,,- They can drive our missiles wherever they wish.
+Dialogue: 0,0:24:56.20,0:24:57.82,Default,,0,0,0,,- Perhaps even against ourselves!
+Dialogue: 0,0:24:57.84,0:24:59.37,Default,,0,0,0,,- What orders, commander?
+Dialogue: 0,0:25:00.88,0:25:03.53,Default,,0,0,0,,{\i1}- Three minutes up.\NSlowing down speed.{\i0}
+Dialogue: 0,0:25:03.66,0:25:04.98,Default,,0,0,0,,- There it goes.
+Dialogue: 0,0:25:06.15,0:25:08.57,Default,,0,0,0,,- Almost as if they were observing us \Nwithout damaging us.
+Dialogue: 0,0:25:08.60,0:25:11.50,Default,,0,0,0,,- Yeah, and pretty surely they would've defeated us.
+Dialogue: 0,0:25:11.56,0:25:13.38,Default,,0,0,0,,- Horrifying to think...
+Dialogue: 0,0:25:14.73,0:25:17.63,Default,,0,0,0,,- We shall return to base at cruising speed.
+Dialogue: 0,0:25:17.88,0:25:19.80,Default,,0,0,0,,They will not like this...
+Dialogue: 0,0:25:20.03,0:25:22.70,Default,,0,0,0,,{\i1}- This is Hummingbird.\NContact was not reached.{\i0}
+Dialogue: 0,0:25:22.80,0:25:26.35,Default,,0,0,0,,{\i1}Alien ship was left unidentified, and it vanished.\NWe shall return to base.{\i0}
+Dialogue: 0,0:25:26.58,0:25:32.05,Default,,0,0,0,,- Well, we just then have to  inform every\Nmember of the Confederacy about these events.
+Dialogue: 0,0:25:32.30,0:25:34.22,Default,,0,0,0,,- Yes, I shall do it immediately.
+Dialogue: 0,0:25:38.47,0:25:42.17,Default,,0,0,0,,{\i1}And so, lightyears away, on other planets, –{\i0}
+Dialogue: 0,0:25:42.23,0:25:46.68,Default,,0,0,0,,{\i1}other antennas receive the rays, which then, \Nonce converted to data,  –{\i0}
+Dialogue: 0,0:25:46.72,0:25:49.57,Default,,0,0,0,,{\i1}deliver the message \Nto every central government.{\i0}
+Dialogue: 0,0:25:50.97,0:25:53.59,Default,,0,0,0,,{\i1}♪ Fly with me, ♪{\i0}
+Dialogue: 0,0:25:54.03,0:25:56.63,Default,,0,0,0,,{\i1}♪ Just let your thoughts take wing ♪{\i0}
+Dialogue: 0,0:25:56.84,0:26:01.13,Default,,0,0,0,,{\i1}♪ Liberty is such a wondrous thing. ♪{\i0}
+Dialogue: 0,0:26:01.43,0:26:06.00,Default,,0,0,0,,{\i1}♪ Leave behind this still sublunar race. ♪{\i0}
+Dialogue: 0,0:26:06.13,0:26:11.17,Default,,0,0,0,,{\i1}♪ Come see, take your place, ♪\N♪ we're leaving soon for space. ♪{\i0}
+Dialogue: 0,0:26:11.57,0:26:13.03,Default,,0,0,0,,Subtitles made by Liskomato, 2026

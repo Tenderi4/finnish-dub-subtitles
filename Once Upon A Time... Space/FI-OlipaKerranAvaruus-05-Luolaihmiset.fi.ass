@@ -1,0 +1,310 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: Untitled
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.45,0:00:43.98,Default,,0,0,0,,OLIPA KERRAN... AVARUUS
+Dialogue: 0,0:01:44.11,0:01:47.44,Default,,0,0,0,,Jakso 5: Luolakansa
+Dialogue: 0,0:02:19.25,0:02:21.68,Default,,0,0,0,,- Se on täällä.\N- Löydätkö ihan varmasti?\N- Takuulla!
+Dialogue: 0,0:02:21.73,0:02:24.96,Default,,0,0,0,,Kuulin heidän keskustelevan...\N- Tulkaa katsomaan Auriagan kankaitani!
+Dialogue: 0,0:02:25.05,0:02:26.97,Default,,0,0,0,,Lähemmäs, herrat, tulkaa!
+Dialogue: 0,0:02:27.10,0:02:30.30,Default,,0,0,0,,- Antaresin parasta pähkinäöljyä,\Ntarjouksessa!
+Dialogue: 0,0:02:30.57,0:02:35.02,Default,,0,0,0,,- Parhaat salaatit, suoraan\NAndromedan vihertarhoista!
+Dialogue: 0,0:02:35.07,0:02:40.32,Default,,0,0,0,,- Puhuvia lintuja, kaikilla kielilä! Eksoottisia hyppyapinoita–\N- Se on täällä päin.
+Dialogue: 0,0:02:42.45,0:02:44.92,Default,,0,0,0,,- Oletko aivan varma?\N- Takuulla!
+Dialogue: 0,0:02:45.26,0:02:48.65,Default,,0,0,0,,Varmaan. Tunnistan sen. Älä huoli.
+Dialogue: 0,0:02:49.40,0:02:51.03,Default,,0,0,0,,Aah, tässä se on.
+Dialogue: 0,0:02:51.14,0:02:55.13,Default,,0,0,0,,- Tietosi ovat usein kohdallaan, Clark,\Njoten luotan sinuun tälläkin kertaa.
+Dialogue: 0,0:02:55.50,0:02:59.78,Default,,0,0,0,,Mutta silti on vähän vaikea uskoa, että\Npalkkasoturit toimisivat täällä Omegalla.
+Dialogue: 0,0:02:59.86,0:03:01.25,Default,,0,0,0,,Olen yllättynyt.
+Dialogue: 0,0:03:11.10,0:03:12.40,Default,,0,0,0,,Tuolla on kilpi.
+Dialogue: 0,0:03:17.69,0:03:21.33,Default,,0,0,0,,- Mennään, Metro. Mitä nyt?\NHölmöily saa riittää.
+Dialogue: 0,0:03:21.71,0:03:25.56,Default,,0,0,0,,- Tiedoksesi, nuori mies, en hölmöillyt.\NHankin vain lisätietoja.
+Dialogue: 0,0:03:25.60,0:03:28.18,Default,,0,0,0,,Täytyy sanoa, että maailmasi\Non kumma ja laiton.
+Dialogue: 0,0:03:32.68,0:03:34.43,Default,,0,0,0,,- Katsos nyt.
+Dialogue: 0,0:03:38.65,0:03:41.84,Default,,0,0,0,,- Hei, kamu, mites ryyppy\Nvanhalle kaverille?
+Dialogue: 0,0:03:42.75,0:03:44.85,Default,,0,0,0,,- Tarvitset hienosäätöä.
+Dialogue: 0,0:03:50.28,0:03:53.12,Default,,0,0,0,,- Ja mitä eläimelle?\N- Eläin olet itse!
+Dialogue: 0,0:03:53.99,0:03:57.76,Default,,0,0,0,,- Ei se juo. Mutta minä juon.\NPane kaikki pöydän alle.
+Dialogue: 0,0:03:59.74,0:04:01.44,Default,,0,0,0,,Katso, tuolla on yksi.
+Dialogue: 0,0:04:01.69,0:04:03.71,Default,,0,0,0,,Hei, kamu. Mites ryyppy?
+Dialogue: 0,0:04:03.85,0:04:05.84,Default,,0,0,0,,Anteeksi.\N- Hei.
+Dialogue: 0,0:04:06.19,0:04:07.20,Default,,0,0,0,,Täällä.
+Dialogue: 0,0:04:12.93,0:04:14.21,Default,,0,0,0,,- Tuolla on toinen.
+Dialogue: 0,0:04:14.51,0:04:16.99,Default,,0,0,0,,- Okei, kuuntele.\NEn tahdo toistaa tätä.
+Dialogue: 0,0:04:17.39,0:04:20.84,Default,,0,0,0,,- Voitko virittää kuulosi tuonne?\N- Siksihän täällä olen.
+Dialogue: 0,0:04:21.34,0:04:25.66,Default,,0,0,0,,- Alempia yksilöitä, ja ne kaikki\Nasuvat luolissa – siis tyhmiä.
+Dialogue: 0,0:04:25.82,0:04:29.04,Default,,0,0,0,,Ne metsästävät puukepeillä,\Ntajuatko?
+Dialogue: 0,0:04:29.29,0:04:32.18,Default,,0,0,0,,Näyttää helpolta hommalta.\NVillejä.
+Dialogue: 0,0:04:32.53,0:04:35.06,Default,,0,0,0,,- Niin, ja mitä me asialle\Nsitten tehdään?
+Dialogue: 0,0:04:35.79,0:04:42.14,Default,,0,0,0,,Ensin tukikohta, sitten varmistusjoukot,\Nja sitten valtaamme planeetan. Varma juttu.
+Dialogue: 0,0:04:42.44,0:04:44.69,Default,,0,0,0,,- Ja miksi me niin tekisimme?\NKysyn vaan.
+Dialogue: 0,0:04:46.77,0:04:48.96,Default,,0,0,0,,- Sää voi muuttua tai sitten ei.
+Dialogue: 0,0:04:47.98,0:04:52.05,Default,,0,0,0,,- Kuule, ei ole terveellistä kysyä\Ntai tietää liikaa.
+Dialogue: 0,0:04:52.08,0:04:55.33,Default,,0,0,0,,Saadaan hyvät rahat ja \Nmeistä tulee kuninkaita.
+Dialogue: 0,0:04:55.36,0:04:58.43,Default,,0,0,0,,- Onhan raha hyvästä, mutta sitä \Nvain haluaa tietää palkkaajan nimen.
+Dialogue: 0,0:04:58.92,0:05:01.27,Default,,0,0,0,,- Odota, yhdysmiehemme tuli.
+Dialogue: 0,0:05:09.82,0:05:14.10,Default,,0,0,0,,- Mitä nyt, Metro?\N- Malttia, aion lähettää häirintää.
+Dialogue: 0,0:05:14.68,0:05:18.31,Default,,0,0,0,,Sen pitäisi estää noita kavereita\Nhuomaamasta kuunteluamme.
+Dialogue: 0,0:05:20.44,0:05:24.73,Default,,0,0,0,,- Noin, nyt se toimii.\N- Ja hän on hyvä. Onnea, että saatte hänet.
+Dialogue: 0,0:05:25.14,0:05:30.23,Default,,0,0,0,,{\i1}- Hyvä on. Kahden päivän kuluessa,\Nkuun noustessa, avaruusalus tulee hakemaan–{\i0}
+Dialogue: 0,0:05:34.84,0:05:36.74,Default,,0,0,0,,- Anna signaali, Metro!
+Dialogue: 0,0:05:59.53,0:06:02.54,Default,,0,0,0,,{\i1}- Te kaksi puhuitte liikaa.\NSe oli virhe.{\i0}
+Dialogue: 0,0:06:02.85,0:06:05.22,Default,,0,0,0,,- E-ei! Vannon, ei!
+Dialogue: 0,0:06:11.43,0:06:13.29,Default,,0,0,0,,{\i1}Teitä varoitettiin.{\i0}
+Dialogue: 0,0:06:18.77,0:06:21.57,Default,,0,0,0,,- Au! Mistä on oikein kysymys?
+Dialogue: 0,0:06:31.78,0:06:34.60,Default,,0,0,0,,- Metro, voisitko toistaa tuon nauhoitteen?
+Dialogue: 0,0:06:37.54,0:06:41.45,Default,,0,0,0,,{\i1}- Alempia yksilöitä, ja ne kaikki\Nasuvat luolissa – siis tyhmiä.<i/>
+Dialogue: 0,0:06:41.71,0:06:44.39,Default,,0,0,0,,{\i1}Ne metsästävät puukepeillä,\Ntajuatko?{\i0}
+Dialogue: 0,0:06:44.44,0:06:47.21,Default,,0,0,0,,- Ensin selvitämme, mikä planeetta on kyseessä.
+Dialogue: 0,0:06:47.73,0:06:53.62,Default,,0,0,0,,Syötetään tiedot varhaisella vaiheella olevasta \Nheimosta, joka metsästää eläimiä puukepeillä.
+Dialogue: 0,0:06:54.33,0:06:56.79,Default,,0,0,0,,{\i1}- Clarissa, planeetta Ison Karhun\Ntähtikuviossa.<i/>
+Dialogue: 0,0:06:57.84,0:07:02.96,Default,,0,0,0,,{\i1}Etäisyys: 23 377 400 valovuotta.{\i0}
+Dialogue: 0,0:07:03.20,0:07:07.07,Default,,0,0,0,,{\i1}Se on spiraaligalaksi M101:n\Nkiintoisimpia planeettoja.{\i0}
+Dialogue: 0,0:07:07.19,0:07:12.82,Default,,0,0,0,,{\i1}Vähäisen asteen ihmiselämää, lähinnä\Nmetsästys-keräilykansaa. Suljettu vierailijoilta.{\i0}
+Dialogue: 0,0:07:14.14,0:07:16.05,Default,,0,0,0,,- Tuskinpa tuo.
+Dialogue: 0,0:07:16.70,0:07:22.33,Default,,0,0,0,,{\i1}- Nerci. Pikkuplaneetta tähtimuodostelmassa\NM13, Herkuleen tähtikuviossa.{\i0}
+Dialogue: 0,0:07:22.90,0:07:28.64,Default,,0,0,0,,{\i1}Muodostelmassa on 300 000 tähteä\Nja halkaisijaltaan se on 25 000 valovuotta.{\i0}
+Dialogue: 0,0:07:29.22,0:07:31.94,Default,,0,0,0,,{\i1}Nestekideilmasto on turmiollinen ihmisille{\i0}
+Dialogue: 0,0:07:32.14,0:07:37.77,Default,,0,0,0,,{\i1}Jonkinlaista elämää on, hyvin ilmastoon sopeutunutta. \NPlaneetta on suljettu vierailijoilta.{\i0}
+Dialogue: 0,0:07:39.01,0:07:40.38,Default,,0,0,0,,- Ei.
+Dialogue: 0,0:07:41.06,0:07:43.64,Default,,0,0,0,,{\i1}- Loneda, Kolmion muodostelmassa.{\i0}
+Dialogue: 0,0:07:43.89,0:07:47.29,Default,,0,0,0,,{\i1}Keskikokoinen planeetta\Nspiraaligalaksissa M33.{\i0}
+Dialogue: 0,0:07:47.85,0:07:50.68,Default,,0,0,0,,{\i1}Etäisyys: 2 miljoonaa valovuotta.{\i0}
+Dialogue: 0,0:07:51.69,0:07:56.89,Default,,0,0,0,,{\i1}Erittäin elliptinen kiertorata aiheuttaa \Ntappavaa kylmyyttä ja äärimmäistä kuumuutta.{\i0}
+Dialogue: 0,0:07:57.02,0:08:01.54,Default,,0,0,0,,{\i1}Nämä olosuhteet tekevät kehittyneemmän\Nelämän epätodennäköiseksi.{\i0}
+Dialogue: 0,0:08:01.65,0:08:03.41,Default,,0,0,0,,{\i1}Planeetta on suljettu vierailijoilta.{\i0}
+Dialogue: 0,0:08:03.49,0:08:07.32,Default,,0,0,0,,- Ei ei ei, ei varmaankaan.\NSiellähän piti asua luolissa.
+Dialogue: 0,0:08:07.48,0:08:10.19,Default,,0,0,0,,Nuo eivät selvästikään ole luolakansaa.
+Dialogue: 0,0:08:10.51,0:08:14.76,Default,,0,0,0,,- Emme tiedä asioita niin tarkasti, Metro.\NLuola voi olla joko kuoppa tai kolo.
+Dialogue: 0,0:08:14.91,0:08:18.04,Default,,0,0,0,,- Näyttää siltä, että sinusta on tullut\Nturhan tarkka, poikaseni.
+Dialogue: 0,0:08:18.05,0:08:22.08,Default,,0,0,0,,Pitäisi ehkä muokata piirejäsi.\NKaipaat nöyryyttä.
+Dialogue: 0,0:08:22.37,0:08:24.90,Default,,0,0,0,,- En ole mikään poikasesi, {\i1}poikanen.{\i0}
+Dialogue: 0,0:08:25.03,0:08:29.17,Default,,0,0,0,,Olen enemmän! Ja että nöyryyttää,\Nsiinä minulla paraskin esimerkki!
+Dialogue: 0,0:08:29.48,0:08:31.72,Default,,0,0,0,,- Puhuu minulle kuin vertaiselleen!
+Dialogue: 0,0:08:32.30,0:08:36.54,Default,,0,0,0,,{\i1}- Clarus, planeetta tähtijoukossa NGC 7052.{\i0}
+Dialogue: 0,0:08:39.00,0:08:41.86,Default,,0,0,0,,- Se voidaan unohtaa, koska me \Nkävimme siellä jo.
+Dialogue: 0,0:08:44.54,0:08:47.93,Default,,0,0,0,,{\i1}Andromeda, spiraaligalaksi M31.{\i0}
+Dialogue: 0,0:08:47.98,0:08:51.00,Default,,0,0,0,,{\i1}400 miljardia tähteä,\Nplaneetta Diana.{\i0}
+Dialogue: 0,0:08:51.09,0:08:53.61,Default,,0,0,0,,{\i1}Etäisyys: 2 miljoonaa valovuotta{\i0}
+Dialogue: 0,0:08:53.79,0:08:58.57,Default,,0,0,0,,{\i1}Ilmakehä kelvollinen ihmiselle,\Npitkään tarkkailtuja alkukantaisia asukkaita.{\i0}
+Dialogue: 0,0:08:58.62,0:09:03.66,Default,,0,0,0,,{\i1}Liittoumaan liittymiseen vaadittava kehitystaso\Nsaavutettavissa 20 000 vuodessa.{\i0}
+Dialogue: 0,0:09:03.90,0:09:05.59,Default,,0,0,0,,- Näyttää aivan esi-isältäni!
+Dialogue: 0,0:09:05.73,0:09:08.01,Default,,0,0,0,,- Jaa jaa jaa jaa, olet vanhaa perua.
+Dialogue: 0,0:09:08.38,0:09:12.00,Default,,0,0,0,,- Siltä näyttää. Nyt riittää,\Nse on kai tuo. Soita nauhoite jälleen kerran.
+Dialogue: 0,0:09:13.25,0:09:17.22,Default,,0,0,0,,{\i1}- Alempia yksilöitä, ja ne kaikki\Nasuvat luolissa – siis tyhmiä.<i/>
+Dialogue: 0,0:09:17.52,0:09:20.97,Default,,0,0,0,,{\i1}Ne metsästävät puukepeillä,\Ntajuatko?{\i0}
+Dialogue: 0,0:09:22.39,0:09:25.51,Default,,0,0,0,,- Näyttää siltä, että planeetanvaltaus\Non taas suunnitteilla.
+Dialogue: 0,0:09:25.59,0:09:28.53,Default,,0,0,0,,Eversti suosittelee erittäin\Nvoimakkaita vastatoimia.
+Dialogue: 0,0:09:28.77,0:09:33.56,Default,,0,0,0,,- Olen samaa mieltä, mutta emme\Ntiedä syyllistä, ja sehän olisi tärkeintä.
+Dialogue: 0,0:09:33.63,0:09:37.93,Default,,0,0,0,,- Tutkimukset ovat käynnissä, mutta \Nminusta meidän pitää toimia välittömästi.
+Dialogue: 0,0:09:38.23,0:09:43.80,Default,,0,0,0,,- Jos se on liittouman jäsen, asia\Non vakava ja se pitää tuoda esille suurneuvostossa.
+Dialogue: 0,0:09:43.92,0:09:45.64,Default,,0,0,0,,- Siinä piilee vaikeus.
+Dialogue: 0,0:09:46.11,0:09:50.08,Default,,0,0,0,,Meidän on otettava huomioon\Nkaikkien eriävät pyrkimykset.
+Dialogue: 0,0:09:51.26,0:09:55.12,Default,,0,0,0,,Neuvoston enemmistön\Nsaaminen puolellemme on vaikeaa.
+Dialogue: 0,0:09:55.24,0:09:59.61,Default,,0,0,0,,Ja pahantekijät saisivat samalla\Ntietää aikeistamme.
+Dialogue: 0,0:09:59.66,0:10:04.40,Default,,0,0,0,,Minulla on valtuus säilyttää salaisuus\Ntiettyyn pisteeseen, mutta eversti haluaa enemmän.
+Dialogue: 0,0:10:05.48,0:10:10.16,Default,,0,0,0,,Haluaisin kuulla mielipiteenne\NLiittoumalle lojaalisuudestanne nähden, herrat.
+Dialogue: 0,0:10:10.27,0:10:13.21,Default,,0,0,0,,- No minun mielestäni poliisiasiat\Nkuuluvat poliisille.
+Dialogue: 0,0:10:13.26,0:10:16.51,Default,,0,0,0,,- Ja jos käytämme täyttä voimaa,\Nmiltä me silloin näytämme?
+Dialogue: 0,0:10:16.66,0:10:22.08,Default,,0,0,0,,- Niin, tietysti aivan totta. Sovitaan siis, \Nettä kyseessä on laaja poliisioperaatio.
+Dialogue: 0,0:10:24.19,0:10:27.33,Default,,0,0,0,,- Tarvitsemme sotalaivan, jollaisesta\Nolen aina unelmoinut.
+Dialogue: 0,0:10:27.38,0:10:30.28,Default,,0,0,0,,Olisi nautinto hyökätä\Nraskailla risteilijöillä.
+Dialogue: 0,0:10:30.68,0:10:34.39,Default,,0,0,0,,- Älä huoli, poika.\NHoidamme ne nykyisellä kalustolla.
+Dialogue: 0,0:10:35.65,0:10:36.92,Default,,0,0,0,,Sisään, herrat.
+Dialogue: 0,0:10:38.98,0:10:42.65,Default,,0,0,0,,- Käskystä, sir.\N- Tämä on siis puolustus-tarkkailutehtävä.
+Dialogue: 0,0:10:42.80,0:10:45.47,Default,,0,0,0,,Suojelette Diana-planeettaa miehitykseltä.
+Dialogue: 0,0:10:45.66,0:10:50.34,Default,,0,0,0,,Risteilijät {\i1}Kangaroo{\i0},{\i1}Grass Snake{\i0} ja {\i1}Cobra{\i0}\Nottavat osaa operaatioon, –
+Dialogue: 0,0:10:50.40,0:10:52.50,Default,,0,0,0,,komentajinaan kapteenit Ehlström, –
+Dialogue: 0,0:10:52.73,0:10:53.76,Default,,0,0,0,,Agar, –
+Dialogue: 0,0:10:54.63,0:10:55.78,Default,,0,0,0,,ja Malphas.
+Dialogue: 0,0:10:56.32,0:10:57.97,Default,,0,0,0,,Hummingbird on minun.
+Dialogue: 0,0:10:58.34,0:11:02.89,Default,,0,0,0,,Kevytaluksia {\i1}Dragonfly{\i0} ja {\i1}Spider{\i0}\Nkomentaa Pierrot ja Petit Gros
+Dialogue: 0,0:11:03.00,0:11:06.82,Default,,0,0,0,,He vastaavat lähiseurannasta ja\Ntiedusteluyhteyksien luomisesta.
+Dialogue: 0,0:11:06.87,0:11:10.58,Default,,0,0,0,,Tässä on käskynne. \NKohteen lähistölle siirrymme muodostelmassa.
+Dialogue: 0,0:11:10.65,0:11:12.57,Default,,0,0,0,,Välitön lähtö.\NSiinä kaikki!
+Dialogue: 0,0:11:15.49,0:11:17.88,Default,,0,0,0,,- Hyvin tehty!\N- Niinkö?
+Dialogue: 0,0:11:37.44,0:11:40.60,Default,,0,0,0,,- {\i1}Dragonfly{\i0} {\i1}Spiderille{\i0}.\NTäällä on kaikki valmiina.
+Dialogue: 0,0:11:48.61,0:11:50.65,Default,,0,0,0,,- Kaikki hyvin, luutnantti.
+Dialogue: 0,0:12:03.39,0:12:06.97,Default,,0,0,0,,- Herrat, siirrymme hyperavaruuteen\N10 sekunnissa.
+Dialogue: 0,0:12:11.28,0:12:14.29,Default,,0,0,0,,- Et ole koskaan kokenut mitään\Nhyperavaruuden veroista.
+Dialogue: 0,0:12:21.85,0:12:24.81,Default,,0,0,0,,- Palaamme nyt normaaliavaruuteen. \NOlkaa valmiina.
+Dialogue: 0,0:12:28.60,0:12:30.63,Default,,0,0,0,,Andromedan galaksi, M31.
+Dialogue: 0,0:12:30.82,0:12:35.59,Default,,0,0,0,,Kelpo {\i1}Dragonfly{\i0}. Se on ihan mainio; \Nvastakorjattu ja aivan kuin uusi!
+Dialogue: 0,0:12:42.80,0:12:45.52,Default,,0,0,0,,- Kaikille komentamilleni aluksille, valmiina!
+Dialogue: 0,0:12:45.71,0:12:49.01,Default,,0,0,0,,Kuulkaa: Saavumme Dianan auringon vetovoiman piiriin.
+Dialogue: 0,0:12:54.61,0:12:57.60,Default,,0,0,0,,Vältämme sen elliptisellä kiertoradalla.
+Dialogue: 0,0:12:59.11,0:13:00.59,Default,,0,0,0,,Kohteemme on näkyvissä.
+Dialogue: 0,0:13:01.04,0:13:07.10,Default,,0,0,0,,{\i1}Kangaroo{\i0},{\i1} Cobra{\i0} ja {\i1}Grass Snake{\i0}: Seuratkaa\Npysyvällä radalla planeetan ilmakehän ylle.
+Dialogue: 0,0:13:07.23,0:13:10.97,Default,,0,0,0,,Yrittäkää löytää suojaksenne\Nmeteoriitti tai joku muu suuri kivimassa.
+Dialogue: 0,0:13:11.07,0:13:14.99,Default,,0,0,0,,Pysykää siis piilossa.\NNyt te nuoret: {\i1}Spider{\i0}, lähitarkkailuun, –
+Dialogue: 0,0:13:15.03,0:13:17.04,Default,,0,0,0,,{\i1}Dragonfly{\i0}, alas kenttätutkimuksiin.
+Dialogue: 0,0:13:17.35,0:13:20.63,Default,,0,0,0,,Muistakaa: te ette saa sekaantua\Nasukkaiden elämään millään tavalla.
+Dialogue: 0,0:13:20.70,0:13:24.30,Default,,0,0,0,,Aseiden käyttö vain pakon edessä. Onko selvä?\N- Kaikki selvää.
+Dialogue: 0,0:13:25.28,0:13:29.53,Default,,0,0,0,,- Ohjelmoikaa nyt lähestymisenne.\NSäilytetään yhteys. Onnea!
+Dialogue: 0,0:13:38.46,0:13:41.27,Default,,0,0,0,,- Tuolla! Tuonne voimme laskeutua.
+Dialogue: 0,0:13:47.42,0:13:49.01,Default,,0,0,0,,Hyvää matkaa!
+Dialogue: 0,0:13:49.57,0:13:53.94,Default,,0,0,0,,- Täkäläiset elävät kuin esi-isämme\Ntuhansia vuosia sitten.
+Dialogue: 0,0:13:54.09,0:13:56.17,Default,,0,0,0,,- No, katsotaanpa.
+Dialogue: 0,0:13:56.67,0:13:59.82,Default,,0,0,0,,Olemme käveleet tunteja, \Nemmekä ole kohdanneet ketään.
+Dialogue: 0,0:14:00.25,0:14:03.06,Default,,0,0,0,,Silti ylilennon aikana näimme täällä monia tulia.
+Dialogue: 0,0:14:03.17,0:14:05.87,Default,,0,0,0,,- Elinolosuhteet eivät ole parhaat mahdolliset.
+Dialogue: 0,0:14:05.94,0:14:09.85,Default,,0,0,0,,Cro-Magnonin aikaan kokonaisväestö\Nvastasi yhtä nykyistä kaupunkia.
+Dialogue: 0,0:14:45.93,0:14:48.76,Default,,0,0,0,,- Tuo hirviö tappaa ne! \NEi mitään mahdollisuutta!
+Dialogue: 0,0:14:48.88,0:14:51.70,Default,,0,0,0,,- Voisit osua noihin.\N- Totta.
+Dialogue: 0,0:14:52.41,0:14:55.04,Default,,0,0,0,,Ei voi mitään. Minun on mentävä.
+Dialogue: 0,0:14:55.19,0:14:56.57,Default,,0,0,0,,- Minä suojaan.
+Dialogue: 0,0:15:29.15,0:15:32.45,Default,,0,0,0,,- Hän sanoo, että jos metsästäjät ovat kuolleet, \Nei ole syytä tappaa eläintä.
+Dialogue: 0,0:15:32.53,0:15:35.64,Default,,0,0,0,,- Et kai osaa niiden kieltä?\N- Ei, en tietenkään.
+Dialogue: 0,0:15:35.92,0:15:37.63,Default,,0,0,0,,Luen väin hänen ajatukset.
+Dialogue: 0,0:15:38.91,0:15:40.47,Default,,0,0,0,,- Sydän lyö vielä.
+Dialogue: 0,0:15:41.22,0:15:42.46,Default,,0,0,0,,No niin, kaveri.
+Dialogue: 0,0:15:50.97,0:15:53.63,Default,,0,0,0,,- Apar on suuri soturi ja miehistä urhein.
+Dialogue: 0,0:15:55.33,0:15:57.69,Default,,0,0,0,,Hänen nimensä on siis Apar, \Nsen verran tiedämme.
+Dialogue: 0,0:16:09.08,0:16:10.75,Default,,0,0,0,,- Mitäs hän nyt sanoo?
+Dialogue: 0,0:16:10.86,0:16:14.50,Default,,0,0,0,,- Hänen isänsä oli suuri päällikkö,\Nkaikkien kunnioittama.
+Dialogue: 0,0:16:16.22,0:16:18.46,Default,,0,0,0,,{\i1}Hänen kuolinpäivänsä oli surullinen.{\i0}
+Dialogue: 0,0:16:29.85,0:16:31.17,Default,,0,0,0,,- Olen pomo täällä!
+Dialogue: 0,0:16:31.58,0:16:34.82,Default,,0,0,0,,Minä! Ymmärrättekö? \NMinä, eikä kukaan muu!
+Dialogue: 0,0:16:34.92,0:16:37.16,Default,,0,0,0,,Nöyrtykää päällikkönne edessä!
+Dialogue: 0,0:16:40.65,0:16:43.37,Default,,0,0,0,,- Eräänä päivänä, kun päällikkö\Nmiehineen oli metsällä, –
+Dialogue: 0,0:16:43.62,0:16:47.94,Default,,0,0,0,,Apar kukisti suuren karhujumalan\Nosoittaakseen olevansa suuri metsästäjä.
+Dialogue: 0,0:16:49.79,0:16:51.50,Default,,0,0,0,,- Nyt alan ymmärtää.
+Dialogue: 0,0:17:15.13,0:17:17.19,Default,,0,0,0,,Aivan kuin elokuvissa!
+Dialogue: 0,0:17:53.68,0:17:55.38,Default,,0,0,0,,- Aivan kuin professori!\N- Aivan kuin professori!
+Dialogue: 0,0:17:56.61,0:17:58.69,Default,,0,0,0,,- Hän on Domine. Velho ja tietäjä.
+Dialogue: 0,0:17:58.87,0:18:02.32,Default,,0,0,0,,Hän oli ylipappi Aparin isän aikaan.\NKaikkien arvostama.
+Dialogue: 0,0:18:03.41,0:18:05.92,Default,,0,0,0,,Olisi hienoa jos voisimme puhua hänelle.
+Dialogue: 0,0:18:06.21,0:18:10.87,Default,,0,0,0,,- Aah, puhutte kieltämme. Mainiota!\NOlen kuullut, kuinka te autoitte metsästyksessä.
+Dialogue: 0,0:18:10.94,0:18:15.49,Default,,0,0,0,,Mikäli teitä ihmetyttää, kuinka puhun kieltänne,\Nno olenhan velho, kuinka sen nyt selittää...
+Dialogue: 0,0:18:15.54,0:18:18.75,Default,,0,0,0,,Niin, mutta hölmö johtajamme\Npitää minua hulluna.
+Dialogue: 0,0:18:18.84,0:18:21.55,Default,,0,0,0,,Mutta ei syytä huoleen,\Nse muuttuu pian.
+Dialogue: 0,0:18:21.65,0:18:25.12,Default,,0,0,0,,Mutta ei sanaakaan. Kertokaas,\Nmistä te tarkalleen tulette?
+Dialogue: 0,0:18:25.89,0:18:29.54,Default,,0,0,0,,- Tulemme Omega-planeetalta,\Nkahden miljoonan valovuoden päästä.
+Dialogue: 0,0:18:30.69,0:18:32.33,Default,,0,0,0,,Andromeda on täällä...
+Dialogue: 0,0:18:32.63,0:18:33.47,Default,,0,0,0,,Ja itäinen...
+Dialogue: 0,0:18:33.79,0:18:36.42,Default,,0,0,0,,- Kaksi miljoonaa valovuotta, melko tarpominen...
+Dialogue: 0,0:18:38.64,0:18:40.33,Default,,0,0,0,,Jaa, siis itään...
+Dialogue: 0,0:18:40.47,0:18:42.97,Default,,0,0,0,,Tuo on Skorpioni. Tuo Neitsyt.
+Dialogue: 0,0:18:43.74,0:18:44.58,Default,,0,0,0,,Leijona.
+Dialogue: 0,0:18:45.15,0:18:47.34,Default,,0,0,0,,Rapu. Ja Kaksonen.
+Dialogue: 0,0:18:47.52,0:18:49.16,Default,,0,0,0,,- Missä opitte tuon kaiken?
+Dialogue: 0,0:18:49.34,0:18:53.17,Default,,0,0,0,,- Hyvä mies, esi-isämme tiesivät paljon.\NKaikki on vanhaa.
+Dialogue: 0,0:18:53.63,0:18:57.81,Default,,0,0,0,,Välitän vain tietoa, jota sain\Ntaivasihmisiltä heidän vierailunsa aikana.
+Dialogue: 0,0:18:57.86,0:19:00.38,Default,,0,0,0,,Heidän tietomääränsä on valtaisa.
+Dialogue: 0,0:19:00.39,0:19:05.72,Default,,0,0,0,,He osasivat kuumentaa mineraaleja\Nvalmistaakseen kaikenlaisia esineitä.
+Dialogue: 0,0:19:05.99,0:19:08.96,Default,,0,0,0,,Heillä oli välineet ajan ja matkan\Nmäärittämiseen.
+Dialogue: 0,0:19:09.00,0:19:14.51,Default,,0,0,0,,He pystyivät tallentamaan sanoja pysyvästi,\Nja nostamaaan suuria painoja, –
+Dialogue: 0,0:19:14.56,0:19:16.39,Default,,0,0,0,,tai kohottamaan itsensä ilmaan.
+Dialogue: 0,0:19:17.08,0:19:19.69,Default,,0,0,0,,- Ke-keitä he olivat ja mistä he tulivat?
+Dialogue: 0,0:19:19.80,0:19:21.25,Default,,0,0,0,,- Minne he menivät?
+Dialogue: 0,0:19:21.58,0:19:24.43,Default,,0,0,0,,- Ah, siinä se siinä se, hetki...
+Dialogue: 0,0:19:24.72,0:19:29.99,Default,,0,0,0,,Vanha legenda kertoo, että kauan sitten\Nsuuri kylmyys koetteli planeettaamme, –
+Dialogue: 0,0:19:30.02,0:19:31.92,Default,,0,0,0,,ja melkein kaikki kuolivat.
+Dialogue: 0,0:19:31.95,0:19:36.55,Default,,0,0,0,,Noh, he tulivat eräänä päivänä kuten te,\Nkaukaiselta planeetalta.
+Dialogue: 0,0:19:36.61,0:19:39.76,Default,,0,0,0,,Oman maailmansa hylkääminä \Nhe jäivät tänne.
+Dialogue: 0,0:19:39.95,0:19:43.12,Default,,0,0,0,,Pitkään heitä muistettiin \Naivan kuin jumalina.
+Dialogue: 0,0:19:44.99,0:19:46.76,Default,,0,0,0,,Nätti, eikö olekin?
+Dialogue: 0,0:19:46.80,0:19:49.14,Default,,0,0,0,,Pitää vielä polttaa se huomenissa.
+Dialogue: 0,0:19:49.23,0:19:53.35,Default,,0,0,0,,Tänään en jaksa. Liika tieto,\Nmitä siitä hyötyy?
+Dialogue: 0,0:19:53.78,0:19:57.71,Default,,0,0,0,,Kohtaan esi-isäni jahka vanhenen.\NToivotan teille hyvää yötä.
+Dialogue: 0,0:20:04.49,0:20:10.23,Default,,0,0,0,,- Aikojen alussa, antiikissa, Platon puhui \Nulkoavaruudesta saapuneesta vieraasta sivilisaatiosta.
+Dialogue: 0,0:20:10.30,0:20:11.87,Default,,0,0,0,,Ajatus on siis tosi vanha.
+Dialogue: 0,0:20:11.99,0:20:15.64,Default,,0,0,0,,- Niin, se on totta. On ollut muitakin \Nkulttuureja ja joitain uskontoja, –
+Dialogue: 0,0:20:15.65,0:20:19.38,Default,,0,0,0,,joiden mukaan kaksijalkaiset jumalat\Ntoivat mukanaan uuden sivilisaation.
+Dialogue: 0,0:20:20.05,0:20:22.00,Default,,0,0,0,,- Tiedän, mutta ihmetyttää se silti.
+Dialogue: 0,0:20:30.65,0:20:34.37,Default,,0,0,0,,Tiedätkö, olisi kivaa jos kutsuisit\Nminua etunimeltä.
+Dialogue: 0,0:20:34.48,0:20:36.82,Default,,0,0,0,,Olen Pierrot,\Nja sinä olet Yana.
+Dialogue: 0,0:20:36.82,0:20:39.65,Default,,0,0,0,,Okei? Minä olen Pierrot,\Nja sinä olet Yana.
+Dialogue: 0,0:20:40.04,0:20:42.47,Default,,0,0,0,,- Minä Pierrot,\Nja sinä olet Yana. niin?
+Dialogue: 0,0:20:42.75,0:20:45.55,Default,,0,0,0,,- Ei ehei. {\i1}Minä{\i0} olen Pierrot, ymmärrätkö?
+Dialogue: 0,0:20:45.69,0:20:47.39,Default,,0,0,0,,Ja {\i1}sinä{\i0} olet Yana.
+Dialogue: 0,0:20:48.77,0:20:54.78,Default,,0,0,0,,- Pierrot? Sinä ja hän, naimisissa?\N- Ehei, olemme vain ystäviä.
+Dialogue: 0,0:20:55.02,0:20:59.52,Default,,0,0,0,,- Hyvä, Pierrot.\NJonakin päivänä naida Yana.
+Dialogue: 0,0:21:01.50,0:21:02.98,Default,,0,0,0,,- Kenties
+Dialogue: 0,0:21:15.59,0:21:18.68,Default,,0,0,0,,Eikö täällä sen jälkeen ole käynyt\Nulkoavaruuden vieraita?
+Dialogue: 0,0:21:18.89,0:21:22.11,Default,,0,0,0,,- Ei oikeastaan.\NToisinaan näemme UFOn, –
+Dialogue: 0,0:21:22.13,0:21:26.02,Default,,0,0,0,,tunnistamattoman lentävän\Nesineen kuten me niitä kutsumme.
+Dialogue: 0,0:21:26.16,0:21:31.45,Default,,0,0,0,,Kun sellaisen näemme, tahtoisin lähettää \Nsignaalin, mutta tyhmä pomomme vastustaa.
+Dialogue: 0,0:21:31.51,0:21:33.22,Default,,0,0,0,,Kutsui niitä pahoiksi hengiksi.
+Dialogue: 0,0:21:33.31,0:21:37.24,Default,,0,0,0,,No kappas vain, tuossa saapuu\N"mainio" johtajamme. Tuo on hän.
+Dialogue: 0,0:21:41.27,0:21:45.45,Default,,0,0,0,,- Sinä typerys! Olit taas väärässä\Nmetsästysennustuksesi kanssa!
+Dialogue: 0,0:21:45.48,0:21:48.44,Default,,0,0,0,,Alan olla täynnä tohelointiasi, tiedätkös?\N- Kyllä pomo!
+Dialogue: 0,0:21:48.52,0:21:51.38,Default,,0,0,0,,- Auttaisi, jos et pärskisi riistaa\Nkoko ajan tiehensä!
+Dialogue: 0,0:21:51.56,0:21:54.21,Default,,0,0,0,,Kuinka ruokimme kaikki tuolla?\N- En tiedä!\N- Typerys!
+Dialogue: 0,0:21:54.21,0:21:56.70,Default,,0,0,0,,- P-pomo!\N- Lakkaa sanomasta "Niin, pomo"!\N- Niin, pomo!
+Dialogue: 0,0:21:56.39,0:21:59.14,Default,,0,0,0,,- Hei, ukkonen jyrisköön,\Nkuka tuon tappoi?
+Dialogue: 0,0:22:01.97,0:22:02.95,Default,,0,0,0,,Sinäkö?
+Dialogue: 0,0:22:17.88,0:22:20.52,Default,,0,0,0,,Vai vielä täällä aikaa tuhlaamassa, vai?
+Dialogue: 0,0:22:20.56,0:22:24.40,Default,,0,0,0,,Tekisit töitä! Nuo kaksi varmaan tuttujasi?
+Dialogue: 0,0:22:24.49,0:22:25.87,Default,,0,0,0,,Keitä he ovat?
+Dialogue: 0,0:22:26.18,0:22:29.57,Default,,0,0,0,,- Ystäviä. Ystäviä toisesta maailmasta.
+Dialogue: 0,0:22:33.22,0:22:35.98,Default,,0,0,0,,- Joutavaa puhetta! Juonittelet\NAparin kanssa minua vastaan!
+Dialogue: 0,0:22:36.01,0:22:38.69,Default,,0,0,0,,Tiedän sen! Miehet, piirittäkää!
+Dialogue: 0,0:22:46.88,0:22:48.27,Default,,0,0,0,,- Hei, pomo!
+Dialogue: 0,0:22:48.41,0:22:49.93,Default,,0,0,0,,Katsos tuonne!
+Dialogue: 0,0:22:50.23,0:22:52.99,Default,,0,0,0,,- Häivy täältä! {\i1}Minä{\i0} olen pomo!
+Dialogue: 0,0:22:55.87,0:23:00.20,Default,,0,0,0,,Otan sinut naisekseni,\Nja sinusta tulee hänen. {\i1}Ymmärrätkö?{\i0}
+Dialogue: 0,0:23:00.52,0:23:02.78,Default,,0,0,0,,Tuo taitaa olla {\i1}pitämisen merkki!{\i0}
+Dialogue: 0,0:23:04.15,0:23:06.83,Default,,0,0,0,,Siis sanot tulevasi taivaasta,\Nhammastikku?
+Dialogue: 0,0:23:06.88,0:23:11.51,Default,,0,0,0,,Siinä tapauksessa todista se pian, \Ntai pistän sinut ansaan karhunsyötiksi.
+Dialogue: 0,0:23:18.02,0:23:22.46,Default,,0,0,0,,- Tahdot siis todisteita? Okei,\Njos niin tahdot, todistan, keitä olemme!
+Dialogue: 0,0:23:25.19,0:23:27.61,Default,,0,0,0,,Ooo, kutsun sinua, suuri henki.
+Dialogue: 0,0:23:27.85,0:23:29.68,Default,,0,0,0,,Kutsun taivaan henkeä.
+Dialogue: 0,0:23:29.94,0:23:32.13,Default,,0,0,0,,(Toivon todella, että suuri henki kuulee.)
+Dialogue: 0,0:23:32.21,0:23:35.11,Default,,0,0,0,,Kuule minua, suuri henki.\NTule, odotan.
+Dialogue: 0,0:23:35.27,0:23:38.86,Default,,0,0,0,,Katso, suuri henki. Missä olet,\Nkun tarvitsen sinua? Kuuntelen!
+Dialogue: 0,0:23:38.96,0:23:39.99,Default,,0,0,0,,- Täh?
+Dialogue: 0,0:23:40.95,0:23:45.60,Default,,0,0,0,,Mitä tuo nyt on? Mikä ihmeen "suuri henki"?\NNyt en ymmärrä.
+Dialogue: 0,0:23:45.67,0:23:50.06,Default,,0,0,0,,He ovat pulassa, tietysti!\NHe eivät vain voi mainita meitä nimeltä.
+Dialogue: 0,0:23:50.14,0:23:51.81,Default,,0,0,0,,- Ei haaskata aikaa.
+Dialogue: 0,0:23:52.05,0:23:56.27,Default,,0,0,0,,- Noin. Kohta alkaa tapahtua.\N- Siis hetkinen. Lähetit siis viestin –
+Dialogue: 0,0:23:56.39,0:23:58.19,Default,,0,0,0,,taivaan hengelle? Bah hah hah hah!
+Dialogue: 0,0:23:59.37,0:24:02.27,Default,,0,0,0,,- Ai, suuri henki? Ah hah hah hah hah!
+Dialogue: 0,0:24:05.14,0:24:08.73,Default,,0,0,0,,- Hiljaa! Hauskuus riittää!\NViekää ne pois!
+Dialogue: 0,0:24:26.27,0:24:30.31,Default,,0,0,0,,- No hyvä! Nyt voimme pitää hauskaa.
+Dialogue: 0,0:24:35.59,0:24:39.41,Default,,0,0,0,,- Paha henki! Häivy, \Nemme tarvitse sinua täällä!
+Dialogue: 0,0:24:39.53,0:24:42.39,Default,,0,0,0,,- Ai, suuri henki?\N- No niin, näytetään sille!
+Dialogue: 0,0:24:44.63,0:24:48.03,Default,,0,0,0,,- Selvä! Tänne vain! Emme tarvitse alhaisia pahoja henkiä!\N- Se on pomo! Sitä pitää totella! Ja se sanoi että häivy!
+Dialogue: 0,0:24:48.10,0:24:52.65,Default,,0,0,0,,- Sanoin, että poistu! Häivy täältä!\N- Sanoi, että poistu! Eivät ymmärrä!
+Dialogue: 0,0:24:57.48,0:25:00.97,Default,,0,0,0,,- Aah, siitä muistinkin, minun piti polttaa tämä.
+Dialogue: 0,0:25:10.36,0:25:13.29,Default,,0,0,0,,- Ai niin, olin unohtamaisillani.
+Dialogue: 0,0:25:15.51,0:25:18.41,Default,,0,0,0,,- Oletteko jumalia vai ihmisiä?\N- Olemme ihmisiä, kuten sinä.
+Dialogue: 0,0:25:18.62,0:25:20.87,Default,,0,0,0,,- Hyvä. Sitten lähden mukaanne.
+Dialogue: 0,0:25:20.91,0:25:25.59,Default,,0,0,0,,- Ei, Yana. Kuulut tänne kansasi pariin.\NApar on sinulle hyvä mies.
+Dialogue: 0,0:25:26.44,0:25:28.99,Default,,0,0,0,,Ja hänestä saatte suuren johtajan.
+Dialogue: 0,0:25:31.72,0:25:34.51,Default,,0,0,0,,- Teidän on kohotettava yhteiskuntanne\Ninhimilliselle tasolle.
+Dialogue: 0,0:25:34.73,0:25:37.37,Default,,0,0,0,,Hylkäätte kaiken brutaalin ja \Nepäoikeudenmukaisen.
+Dialogue: 0,0:25:37.44,0:25:40.96,Default,,0,0,0,,Opitte kunnioittamaan ja\Nrakastamaan toisianne eroista riippumatta.
+Dialogue: 0,0:25:40.98,0:25:43.26,Default,,0,0,0,,Ja teidän täytyy ponnistella edistyäksenne.
+Dialogue: 0,0:25:43.36,0:25:48.09,Default,,0,0,0,,Jonakin päivänä voitte liittyä taivaassa asuvien yhteisöön.\NJa sinä päivänä me palaamme.
+Dialogue: 0,0:25:55.42,0:25:57.16,Default,,0,0,0,,- Voih, patsaani...
+Dialogue: 0,0:25:57.65,0:26:02.21,Default,,0,0,0,,{\i1}Täällä Grass Snake, täällä Grass Snake!\NKahdeksan taistelualuksen muodostelma tulossa!{\i0}
+Dialogue: 0,0:26:02.60,0:26:04.12,Default,,0,0,0,,{\i1}Odotamme ohjeita!{\i0}
+Dialogue: 0,0:26:04.76,0:26:08.31,Default,,0,0,0,,Täällä {\i1}Hummingbird{\i0}!\N{\i1}Cobra{\i0}, {\i1}Kangaroo{\i0}, muodostelmaan!
+Dialogue: 0,0:26:08.33,0:26:10.26,Default,,0,0,0,,{\i1}Grass Snake{\i0}, valmistaudu hyökkäämään!
+Dialogue: 0,0:26:10.67,0:26:12.58,Default,,0,0,0,,Täällä tähtienvälinen poliisi!
+Dialogue: 0,0:26:12.95,0:26:17.82,Default,,0,0,0,,{\i1}Keitä olette? Ilmaiskaa itsenne\Nviidessä sekunnissa, tai avaamme tulen!{\i0}
+Dialogue: 0,0:26:17.86,0:26:20.76,Default,,0,0,0,,{\i1}Neljä, kolme, kaksi, yksi!{\i0}
+Dialogue: 0,0:26:29.66,0:26:32.86,Default,,0,0,0,,Ovat nopeita. Tuskin näemme niitä\Npieneen aikaan.
+Dialogue: 0,0:26:32.91,0:26:35.25,Default,,0,0,0,,Asennetaan varmuuden varalta\Navaruusmiina.
+Dialogue: 0,0:26:35.30,0:26:37.69,Default,,0,0,0,,Hetkinen! Kuuluuko {\i1}Dragonfly{\i0}sta mitään?
+Dialogue: 0,0:26:37.71,0:26:42.04,Default,,0,0,0,,{\i1}- Täällä Dragonfly, täällä Dragonfly.\NLiitymme Spiderin kanssa muodostelmaan.{\i0}
+Dialogue: 0,0:26:42.11,0:26:43.59,Default,,0,0,0,,Ei raportoitavaa.
+Dialogue: 0,0:26:52.81,0:26:55.62,Default,,0,0,0,,{\i1}[Ja vähän myöhemmin...]{\i0}\N- Katso, isi lähtee!
+Dialogue: 0,0:26:55.76,0:26:58.87,Default,,0,0,0,,Sano hyvästit isille,\Nja onnea metsälle!
+Dialogue: 0,0:27:00.79,0:27:06.19,Default,,0,0,0,,Yhtenä päivänä nuoret uljaat jumalat\Ntulivat taivaasta, ja he olivat valovaatteissa.
+Dialogue: 0,0:27:06.59,0:27:09.05,Default,,0,0,0,,Niin, he toivat tietoa maailmaamme.
+Dialogue: 0,0:27:09.38,0:27:13.21,Default,,0,0,0,,Mutta joukossamme oli ilkiöitä,\Nja siksi me jouduimme...
+Dialogue: 0,0:27:14.85,0:27:19.64,Default,,0,0,0,,Subtitles and translation: Liskomato
+Dialogue: 0,0:27:19.75,0:27:24.78,Default,,0,0,0,,Based on the 2000's Finnish dub\Nof Once Upon a Time... Space
+Dialogue: 0,0:27:24.85,0:27:29.09,Default,,0,0,0,,This subtitle has no affiliation with Procidis\Nor any other creator of the series.
+Dialogue: 0,0:27:30.80,0:27:34.46,Default,,0,0,0,,Creation date: 9th August 2026

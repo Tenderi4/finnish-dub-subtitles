@@ -1,0 +1,357 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: untitled
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 720
+PlayResY: 576
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0.0,0,1,1,1,2,9,9,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.37,0:00:44.01,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:01:44.31,0:01:47.70,Default,,0,0,0,,Episode 17: Earth!
+Dialogue: 0,0:02:00.28,0:02:03.97,Default,,0,0,0,,How beautiful the Earth is!\N- There is no planet like it.
+Dialogue: 0,0:02:06.55,0:02:09.82,Default,,0,0,0,,It looks like a ball marbled by clouds.
+Dialogue: 0,0:02:10.31,0:02:14.10,Default,,0,0,0,,It's nice that the Confederacy gave us a holiday on Earth.
+Dialogue: 0,0:02:14.26,0:02:16.82,Default,,0,0,0,,Yeah. Psi especially is now in need of it.
+Dialogue: 0,0:02:17.30,0:02:21.32,Default,,0,0,0,,You're not yourself in top condition.\NI'm the only perfectly healthy one here!
+Dialogue: 0,0:02:26.34,0:02:30.21,Default,,0,0,0,,We're now approaching. Shame that we \Nhave to stop on orbit.
+Dialogue: 0,0:02:30.47,0:02:33.31,Default,,0,0,0,,The officials really excel \Nat wasting time...
+Dialogue: 0,0:02:33.50,0:02:36.06,Default,,0,0,0,,Honorable Mother Earth.\NShe has her own rules.
+Dialogue: 0,0:02:36.08,0:02:39.18,Default,,0,0,0,,And one is:\NNo landing ships.
+Dialogue: 0,0:02:39.40,0:02:43.34,Default,,0,0,0,,I didn't know Earth had rings,\Nlike with Saturn or Uranus!
+Dialogue: 0,0:02:43.44,0:02:46.28,Default,,0,0,0,,Silly! It's their \N{\i1}solar panel ring{\i0}!
+Dialogue: 0,0:02:46.34,0:02:49.00,Default,,0,0,0,,{\i1}- Do you hear, Dragonfly?\NWelcome to Earth!{\i0}
+Dialogue: 0,0:02:49.36,0:02:52.15,Default,,0,0,0,,{\i1}Continue to landing pad in Port Doppler.{\i0}
+Dialogue: 0,0:02:52.29,0:02:54.89,Default,,0,0,0,,{\i1}You will get clearance to land \Nin six minutes.{\i0}
+Dialogue: 0,0:02:54.99,0:02:56.78,Default,,0,0,0,,{\i1}We will give further instructions.{\i0}
+Dialogue: 0,0:03:23.18,0:03:26.59,Default,,0,0,0,,{\i1}Pressure stabilized.\NClearance to dock granted.{\i0}
+Dialogue: 0,0:03:26.93,0:03:29.47,Default,,0,0,0,,Misters, there's no need to worry.
+Dialogue: 0,0:03:29.57,0:03:32.09,Default,,0,0,0,,Your friend Psi\Nhas good base health.
+Dialogue: 0,0:03:32.12,0:03:35.86,Default,,0,0,0,,She will just need two weeks' rest\Nand she is fine. Don't worry.
+Dialogue: 0,0:03:36.02,0:03:37.27,Default,,0,0,0,,Aah, it's ready!
+Dialogue: 0,0:03:37.53,0:03:38.62,Default,,0,0,0,,Well, doctor?
+Dialogue: 0,0:03:39.47,0:03:41.93,Default,,0,0,0,,{\i1}I can only confirm the diagnosis, doctor.{\i0}
+Dialogue: 0,0:03:42.45,0:03:44.50,Default,,0,0,0,,{\i1}No fractures or injuries.{\i0}
+Dialogue: 0,0:03:44.75,0:03:46.24,Default,,0,0,0,,{\i1}A couple strains.{\i0}
+Dialogue: 0,0:03:46.48,0:03:47.83,Default,,0,0,0,,{\i1}Routine care.{\i0}
+Dialogue: 0,0:03:48.33,0:03:51.67,Default,,0,0,0,,And to you, Lieutenant. Rest wouldn't do\Nbad for you, either.
+Dialogue: 0,0:03:51.82,0:03:54.35,Default,,0,0,0,,You've had it rough lately, \Nhaven't you?
+Dialogue: 0,0:03:54.96,0:03:58.07,Default,,0,0,0,,And you must be quite strongly built!
+Dialogue: 0,0:03:58.53,0:04:03.70,Default,,0,0,0,,Well, I sincerely hope you enjoy your stay\Nat our dear planet Earth!
+Dialogue: 0,0:04:11.97,0:04:14.49,Default,,0,0,0,,This is an amazing space station, isn't it?
+Dialogue: 0,0:04:14.53,0:04:16.38,Default,,0,0,0,,Almost like we're on the countryside!
+Dialogue: 0,0:04:25.83,0:04:28.19,Default,,0,0,0,,Hey, we'll be late!\NMove it, Hector!
+Dialogue: 0,0:04:28.72,0:04:33.00,Default,,0,0,0,,Are you sure you don't have anything \Ndeclare? No moonstones, no cosmic jewellery, -
+Dialogue: 0,0:04:33.03,0:04:35.40,Default,,0,0,0,,No Thetian art pieces, no Japanese devices?
+Dialogue: 0,0:04:35.88,0:04:39.69,Default,,0,0,0,,My suitcase, where is it?!\NIt's missing, it must be found!
+Dialogue: 0,0:04:42.23,0:04:43.45,Default,,0,0,0,,I'll show you!
+Dialogue: 0,0:04:43.96,0:04:45.47,Default,,0,0,0,,Where's Viola gone?
+Dialogue: 0,0:04:45.51,0:04:47.27,Default,,0,0,0,,Where is Horace?
+Dialogue: 0,0:04:47.34,0:04:48.62,Default,,0,0,0,,I'm becoming crazy!
+Dialogue: 0,0:04:48.70,0:04:50.78,Default,,0,0,0,,It's a real bedlam in here!
+Dialogue: 0,0:04:50.84,0:04:54.11,Default,,0,0,0,,{\i1}The next shuttle flight to Earth\Nwill leave from platform 7 -{\i0}
+Dialogue: 0,0:04:54.16,0:04:55.63,Default,,0,0,0,,{\i1}in four minutes.{\i0}
+Dialogue: 0,0:04:55.90,0:04:58.70,Default,,0,0,0,,{\i1}The next shuttle flight to Earth\Nwill leave...{\i0}
+Dialogue: 0,0:04:59.12,0:05:00.69,Default,,0,0,0,,It must be that way.
+Dialogue: 0,0:05:00.88,0:05:03.50,Default,,0,0,0,,You are the group from {\i1}Dragonfly{\i0},\Ncorrect?
+Dialogue: 0,0:05:04.65,0:05:06.55,Default,,0,0,0,,Go to platform 4.
+Dialogue: 0,0:05:07.94,0:05:10.13,Default,,0,0,0,,We have been mandated to guide you here.
+Dialogue: 0,0:05:18.31,0:05:22.26,Default,,0,0,0,,{\i1}Ladies and gentlemen, sit down.\NWe will leave immediately.{\i0}
+Dialogue: 0,0:05:22.62,0:05:25.08,Default,,0,0,0,,Almost feels like we're Grouchy's prisoners.
+Dialogue: 0,0:05:25.18,0:05:27.82,Default,,0,0,0,,Except that the general's men don't\Nsmile, right?
+Dialogue: 0,0:05:37.55,0:05:41.28,Default,,0,0,0,,{\i1}On the left, space station Copernicus.{\i0}
+Dialogue: 0,0:05:42.54,0:05:43.89,Default,,0,0,0,,Ugh, missed it!
+Dialogue: 0,0:05:44.13,0:05:47.95,Default,,0,0,0,,{\i1}And here's the Keppler group.\NOn the right, a large leisure center.{\i0}
+Dialogue: 0,0:05:48.10,0:05:49.71,Default,,0,0,0,,{\i1}A space graveyard.{\i0}
+Dialogue: 0,0:05:50.36,0:05:52.82,Default,,0,0,0,,Ooh, it must be seen!\NIt's amazing!
+Dialogue: 0,0:05:53.08,0:05:54.41,Default,,0,0,0,,Hey, what are those?
+Dialogue: 0,0:05:55.19,0:05:58.24,Default,,0,0,0,,I don't know.\NWe should have someone as a guide.
+Dialogue: 0,0:05:58.77,0:06:00.08,Default,,0,0,0,,Look!
+Dialogue: 0,0:06:01.03,0:06:06.02,Default,,0,0,0,,There's a series of solar panels that \Ncollect energy from around the Earth!
+Dialogue: 0,0:06:07.36,0:06:12.77,Default,,0,0,0,,{\i1}Here you'll see the solar panel ring.\NWe're now 36 000 km above the Earth,{\i0}
+Dialogue: 0,0:06:12.83,0:06:17.32,Default,,0,0,0,,{\i1}in the so-called "geosynchronous orbit",\Nsince items placed here move -{\i0}
+Dialogue: 0,0:06:17.35,0:06:22.15,Default,,0,0,0,,{\i1}at the planet's rotational speed,\Nand when watched from Earth look stationary.{\i0}
+Dialogue: 0,0:06:22.18,0:06:25.39,Default,,0,0,0,,{\i1}This is why there are so many obstacles here.\NWe apologize for the delay.{\i0}
+Dialogue: 0,0:06:24.29,0:06:27.21,Default,,0,0,0,,Amazing clouds, like in a beautiful dream!
+Dialogue: 0,0:06:27.68,0:06:30.14,Default,,0,0,0,,{\i1}{\1}Ladies and gentlemen, sit down.{\0}{\i0}
+Dialogue: 0,0:06:30.29,0:06:34.48,Default,,0,0,0,,{\i1}The noise that you will hear results \Nout of arriving in Earth's atmosphere.{\i0}
+Dialogue: 0,0:06:39.28,0:06:41.67,Default,,0,0,0,,{\i1}Under us is the Atlantic Ocean, -{\i0}
+Dialogue: 0,0:06:41.86,0:06:45.59,Default,,0,0,0,,{\i1}Italy... France...{\i0}
+Dialogue: 0,0:06:46.93,0:06:49.02,Default,,0,0,0,,{\i1}We will now circle back.{\i0}
+Dialogue: 0,0:06:49.21,0:06:52.33,Default,,0,0,0,,{\i1}Ladies and gentlemen, we will land\Nvery soon.{\i0}
+Dialogue: 0,0:06:53.64,0:06:56.48,Default,,0,0,0,,{\i1}Anti-gravitational device will start now.{\i0}
+Dialogue: 0,0:06:57.34,0:06:59.77,Default,,0,0,0,,{\i1}Prepare for landing, thank you.{\i0}
+Dialogue: 0,0:07:06.65,0:07:08.03,Default,,0,0,0,,Hey, they arrive!
+Dialogue: 0,0:07:08.42,0:07:09.73,Default,,0,0,0,,Hooray!
+Dialogue: 0,0:07:09.79,0:07:11.35,Default,,0,0,0,,Welcome!
+Dialogue: 0,0:07:11.52,0:07:12.97,Default,,0,0,0,,Heyyy!
+Dialogue: 0,0:07:13.13,0:07:15.16,Default,,0,0,0,,Welcome!
+Dialogue: 0,0:07:24.55,0:07:27.09,Default,,0,0,0,,My friends!\NMy dear friends from Omega!
+Dialogue: 0,0:07:27.16,0:07:30.21,Default,,0,0,0,,Yeah, now I can tell our whole deal.
+Dialogue: 0,0:07:30.26,0:07:33.91,Default,,0,0,0,,We asked Omega to give you some holiday\Ntime here on Earth.
+Dialogue: 0,0:07:33.97,0:07:36.53,Default,,0,0,0,,Of course we wanted it to be a surprise.
+Dialogue: 0,0:07:36.55,0:07:39.49,Default,,0,0,0,,It truly was. The secret stayed \Nwell-hidden.
+Dialogue: 0,0:07:39.68,0:07:42.15,Default,,0,0,0,,No one revealed, not even in Port Doppler.
+Dialogue: 0,0:07:42.19,0:07:44.99,Default,,0,0,0,,Yeah. For a short while we thought\Nwe were prisoners!
+Dialogue: 0,0:07:45.56,0:07:48.37,Default,,0,0,0,,Oh dear, I feel like really tired.
+Dialogue: 0,0:07:48.52,0:07:49.98,Default,,0,0,0,,I should probably sleep.
+Dialogue: 0,0:07:50.28,0:07:54.28,Default,,0,0,0,,There's been rush, I know.\NBut tomorrow we'll leave the city!
+Dialogue: 0,0:07:54.33,0:07:57.27,Default,,0,0,0,,You're the famous saviours of Earth.
+Dialogue: 0,0:07:57.30,0:08:00.13,Default,,0,0,0,,You'd be known, you would get nowhere.
+Dialogue: 0,0:08:00.18,0:08:03.69,Default,,0,0,0,,And of course, when you have seen one city,\Nyou have seen them all.
+Dialogue: 0,0:08:03.75,0:08:08.08,Default,,0,0,0,,So, tomorrow we'll go to the countryside.\NThen even Psi will be her old self in short time!
+Dialogue: 0,0:08:22.27,0:08:27.18,Default,,0,0,0,,It's really beautiful out here.\NLike it continues to infinity.
+Dialogue: 0,0:08:29.56,0:08:30.74,Default,,0,0,0,,What are those?
+Dialogue: 0,0:08:31.11,0:08:33.82,Default,,0,0,0,,Cows, of course!\NThat's what they look like!
+Dialogue: 0,0:08:33.85,0:08:38.92,Default,,0,0,0,,Oh yeah, you haven't seen them. There's none\Nin Omega. Your knowledge might have a lot of holes.
+Dialogue: 0,0:08:40.24,0:08:42.91,Default,,0,0,0,,They aren't dangerous, right?
+Dialogue: 0,0:08:43.22,0:08:47.24,Default,,0,0,0,,No, no, this is an excellent unit, look!
+Dialogue: 0,0:08:48.21,0:08:51.40,Default,,0,0,0,,
+Dialogue: 0,0:08:51.88,0:08:53.72,Default,,0,0,0,,
+Dialogue: 0,0:08:55.03,0:08:56.46,Default,,0,0,0,,
+Dialogue: 0,0:08:56.53,0:08:58.65,Default,,0,0,0,,Don't stand around, go!
+Dialogue: 0,0:08:58.93,0:09:01.26,Default,,0,0,0,,It would be nice to see the dangerous ones.
+Dialogue: 0,0:09:03.98,0:09:06.10,Default,,0,0,0,,True. Omega has nothing like this.
+Dialogue: 0,0:09:06.14,0:09:08.48,Default,,0,0,0,,There's nothing like this on {\i1}any{\i0} planet!
+Dialogue: 0,0:09:09.06,0:09:11.10,Default,,0,0,0,,Look, there's a house!
+Dialogue: 0,0:09:13.76,0:09:16.56,Default,,0,0,0,,Ho! Yo-hoo!
+Dialogue: 0,0:09:17.75,0:09:20.34,Default,,0,0,0,,Aah, there she is.\N- Aah!
+Dialogue: 0,0:09:20.45,0:09:24.35,Default,,0,0,0,,She is an old and faithful servant of mine,\Nor I mean, she is younger than me.
+Dialogue: 0,0:09:24.46,0:09:26.32,Default,,0,0,0,,Isn't that other one dangerous?
+Dialogue: 0,0:09:26.38,0:09:27.98,Default,,0,0,0,,Doesn't feel that dangerous.
+Dialogue: 0,0:09:28.77,0:09:30.22,Default,,0,0,0,,Down!
+Dialogue: 0,0:09:30.39,0:09:32.37,Default,,0,0,0,,It could swallow you as a snack.
+Dialogue: 0,0:09:32.54,0:09:37.98,Default,,0,0,0,,Well, finally there are our heroes.\NHeroes or not, let's make some things clear first.
+Dialogue: 0,0:09:38.10,0:09:41.50,Default,,0,0,0,,We have our manners. Breakfast at 6, \Nbedtime right at evening.
+Dialogue: 0,0:09:41.53,0:09:44.68,Default,,0,0,0,,Chickens too have an early breakfast.\NWe will live like chickens, get that?
+Dialogue: 0,0:09:44.77,0:09:46.44,Default,,0,0,0,,Do we have to lay eggs as well?
+Dialogue: 0,0:09:46.56,0:09:51.40,Default,,0,0,0,,You will drink our own stock's fresh milk, \Nand eat fresh honey. It's delicious!
+Dialogue: 0,0:09:51.63,0:09:55.33,Default,,0,0,0,,How beautiful the Earth is, like a\Nbeautiful dream!
+Dialogue: 0,0:09:55.43,0:09:58.15,Default,,0,0,0,,Everyone talks about Earth's\Nviolent past.
+Dialogue: 0,0:09:58.42,0:10:00.60,Default,,0,0,0,,Here it is hard to believe.
+Dialogue: 0,0:10:00.99,0:10:05.71,Default,,0,0,0,,Well, it's true. And it's more violent \Nthan you think!
+Dialogue: 0,0:10:05.88,0:10:10.34,Default,,0,0,0,,Humans took centuries to grow up \Nand to learn to settle their disputes, -
+Dialogue: 0,0:10:10.39,0:10:12.69,Default,,0,0,0,,But that might be too long of a story.
+Dialogue: 0,0:10:13.00,0:10:16.03,Default,,0,0,0,,- No, please, tell us!\N- It would be interesting!\N- I would be interested!
+Dialogue: 0,0:10:16.37,0:10:19.45,Default,,0,0,0,,Really? Where I'd begin...
+Dialogue: 0,0:10:19.50,0:10:23.92,Default,,0,0,0,,{\i1}Towards the end of the 20th century\Nthings started to go south.{\i0}
+Dialogue: 0,0:10:24.01,0:10:29.16,Default,,0,0,0,,{\i1}Industrialization sped up. Production\Ngrew and grew. And why?{\i0}
+Dialogue: 0,0:10:29.20,0:10:34.14,Default,,0,0,0,,{\i1}So that humans could get\Nvain, consumable, -{\i0}
+Dialogue: 0,0:10:34.16,0:10:37.38,Default,,0,0,0,,{\i1}one-time-use, \Nthrowaway products.{\i0}
+Dialogue: 0,0:10:37.41,0:10:39.59,Default,,0,0,0,,{\i1}States downright competed with each other.{\i0}
+Dialogue: 0,0:10:39.67,0:10:44.02,Default,,0,0,0,,{\i1}The matters of the world interested\Nless than the customers themselves.{\i0}
+Dialogue: 0,0:10:44.12,0:10:47.73,Default,,0,0,0,,Wasteful consumption led to \Nresources running out.
+Dialogue: 0,0:10:47.75,0:10:53.19,Default,,0,0,0,,{\i1}For example, when my own ship left\Nduring the year 2023, -{\i0}
+Dialogue: 0,0:10:53.22,0:10:57.73,Default,,0,0,0,,{\i1}resources were in so low supply, \Nthat old junk was melted down.{\i0}
+Dialogue: 0,0:10:57.80,0:11:01.39,Default,,0,0,0,,{\i1}Garbage yards were full of old cars.{\i0}
+Dialogue: 0,0:11:01.41,0:11:05.13,Default,,0,0,0,,{\i1}After gasoline ran out, people\Nstarted to use coal, then wood.{\i0}
+Dialogue: 0,0:11:08.06,0:11:11.95,Default,,0,0,0,,{\i1}And when wood ran out as well,\Npeople could only look to the sky.{\i0}
+Dialogue: 0,0:11:12.07,0:11:15.90,Default,,0,0,0,,The people of course relied on the sun, \Nso during the time of my departure, -
+Dialogue: 0,0:11:15.93,0:11:19.17,Default,,0,0,0,,the great solar panel ring \Nwas started to be built.
+Dialogue: 0,0:11:32.13,0:11:36.00,Default,,0,0,0,,Yes, and also during that time\Nhuge radio telescopes were built -
+Dialogue: 0,0:11:36.08,0:11:40.04,Default,,0,0,0,,for listening outer space, for \Nthe purpose of finding extraterrestrial life.
+Dialogue: 0,0:11:40.90,0:11:45.05,Default,,0,0,0,,It was learned that they needed \Nto be placed above the ionosphere -
+Dialogue: 0,0:11:45.07,0:11:48.02,Default,,0,0,0,,since long radio waves couldn't penetrate it.
+Dialogue: 0,0:11:48.04,0:11:50.57,Default,,0,0,0,,Then Omega was discovered,\Nand the rest.
+Dialogue: 0,0:11:50.63,0:11:55.96,Default,,0,0,0,,And especially poor peoples' population\Ngrew exponentially.
+Dialogue: 0,0:11:56.01,0:11:59.63,Default,,0,0,0,,{\i1}In the year 2000 there were 8 billion people.{\i0}
+Dialogue: 0,0:11:59.66,0:12:02.69,Default,,0,0,0,,{\i1}A hundred years later, over 30 billion!{\i0}
+Dialogue: 0,0:12:02.76,0:12:06.72,Default,,0,0,0,,{\i1}Can you imagine, endless suffering \Nand despair!{\i0}
+Dialogue: 0,0:12:07.05,0:12:10.92,Default,,0,0,0,,{\i1}Wars were used to defuse tensions and\Nfrustration, -{\i0}
+Dialogue: 0,0:12:10.95,0:12:16.32,Default,,0,0,0,,{\i1}since when one was miserable, it was comfortable\Nto know that the other side had it worse.{\i0}
+Dialogue: 0,0:12:16.36,0:12:18.39,Default,,0,0,0,,{\i1}Preferably the enemy.{\i0}
+Dialogue: 0,0:12:18.54,0:12:21.35,Default,,0,0,0,,{\i1}But that leads into total destruction.{\i0}
+Dialogue: 0,0:12:22.55,0:12:25.45,Default,,0,0,0,,{\i1}Sometimes, the idea of the bomb\Nwas played around with.{\i0}
+Dialogue: 0,0:12:25.59,0:12:28.72,Default,,0,0,0,,{\i1}A couple megatons would make millions\Nof victims.{\i0}
+Dialogue: 0,0:12:28.82,0:12:32.56,Default,,0,0,0,,{\i1}And finally, there were thousands\Nof times more powerful weapons.{\i0}
+Dialogue: 0,0:12:33.50,0:12:37.96,Default,,0,0,0,,{\i1}Yes, not weapons but genetic \Nmodification was what caused the collapse.{\i0}
+Dialogue: 0,0:12:38.02,0:12:42.82,Default,,0,0,0,,{\i1}It began innocently by empowering\Ncancer-resistant genes.{\i0}
+Dialogue: 0,0:12:42.86,0:12:46.43,Default,,0,0,0,,All for the good of humanity,\Nthat's how it always begins.
+Dialogue: 0,0:12:46.50,0:12:51.04,Default,,0,0,0,,{\i1}Then the parents were able to choose \Ntheir baby's sex, -{\i0}
+Dialogue: 0,0:12:51.06,0:12:55.11,Default,,0,0,0,,{\i1}the colour of their eyes, and size too, \Neven the child's intelligence.{\i0}
+Dialogue: 0,0:12:55.19,0:13:00.95,Default,,0,0,0,,{\i1}At that point genetic research became\Ntop secret government business.{\i0}
+Dialogue: 0,0:13:01.06,0:13:03.72,Default,,0,0,0,,{\i1}There were supermen, and \Ntop women -{\i0}
+Dialogue: 0,0:13:03.75,0:13:06.60,Default,,0,0,0,,{\i1}blue, green, orange people, -{\i0}
+Dialogue: 0,0:13:06.72,0:13:10.62,Default,,0,0,0,,{\i1}but the making of geniuses\Nbegan an intense arms race.{\i0}
+Dialogue: 0,0:13:10.67,0:13:16.17,Default,,0,0,0,,All the leaders wanted to themselves genes\Nthat would grant intelligence and long life.
+Dialogue: 0,0:13:16.34,0:13:23.39,Default,,0,0,0,,{\i1}They created an elite dynasty.\NTheir descendants would rule forever.{\i0}
+Dialogue: 0,0:13:23.46,0:13:26.38,Default,,0,0,0,,{\i1}The common people began to rebel.{\i0}
+Dialogue: 0,0:13:26.45,0:13:31.18,Default,,0,0,0,,{\i1}Then, in order to try and spare their\Nprivileged position, -{\i0}
+Dialogue: 0,0:13:31.26,0:13:34.38,Default,,0,0,0,,{\i1}the rulers used an old method:\Nthe scapegoat.{\i0}
+Dialogue: 0,0:13:34.44,0:13:40.70,Default,,0,0,0,,{\i1}Everything was the fault of others or of their enemies, and thus began the button-pressing.{\i0}
+Dialogue: 0,0:13:40.78,0:13:45.36,Default,,0,0,0,,The Great War of 2183.
+Dialogue: 0,0:13:45.42,0:13:49.87,Default,,0,0,0,,Yeah, of course, it was\N"limited action somewhere in space".
+Dialogue: 0,0:13:54.96,0:14:01.90,Default,,0,0,0,,Our Earth was not pretty to look at,\Nor what remained of it in the 2300's.
+Dialogue: 0,0:14:02.00,0:14:06.94,Default,,0,0,0,,{\i1}It was the Middle Ages again,\Nwhen the strong oppressed the weak.{\i0}
+Dialogue: 0,0:14:08.08,0:14:11.67,Default,,0,0,0,,{\i1}Then a new age dawned!\NSimilar sort of rise was in Greece, -{\i0}
+Dialogue: 0,0:14:11.70,0:14:13.25,Default,,0,0,0,,{\i1}Pericles, Socrates...{\i0}
+Dialogue: 0,0:14:13.68,0:14:16.33,Default,,0,0,0,,{\i1}Back then man was the measure\Nof everything.{\i0}
+Dialogue: 0,0:14:16.65,0:14:20.09,Default,,0,0,0,,{\i1}Another rise began 2000 years later.{\i0}
+Dialogue: 0,0:14:20.14,0:14:24.24,Default,,0,0,0,,{\i1}The Italian Renaissance, Da Vinci,\Nand the other, who was it, -{\i0}
+Dialogue: 0,0:14:24.42,0:14:25.96,Default,,0,0,0,,{\i1}Michelangelo.{\i0}
+Dialogue: 0,0:14:26.17,0:14:31.17,Default,,0,0,0,,{\i1}In the 25th century, the third renaissance!{\i0}
+Dialogue: 0,0:14:31.35,0:14:36.68,Default,,0,0,0,,{\i1}Man could not be manipulated anymore,\Nhis happiness became incorrupt!{\i0}
+Dialogue: 0,0:14:36.77,0:14:40.71,Default,,0,0,0,,{\i1}War was forbidden, resources\Nwere regulated thoroughly, -{\i0}
+Dialogue: 0,0:14:40.80,0:14:43.38,Default,,0,0,0,,{\i1}and the world government was finally\Nformed!{\i0}
+Dialogue: 0,0:14:43.43,0:14:47.19,Default,,0,0,0,,{\i1}It was remembered well that\Ntechnology was a tool of war.{\i0}
+Dialogue: 0,0:14:47.46,0:14:51.88,Default,,0,0,0,,{\i1}First negotiations began with the other\Nstar groups.{\i0}
+Dialogue: 0,0:14:51.94,0:14:56.80,Default,,0,0,0,,{\i1}The existence of the Omega Confederacy was \Nunveiled, likewise for its members.{\i0}
+Dialogue: 0,0:14:57.02,0:15:01.33,Default,,0,0,0,,{\i1}Rules were agreed upon.\NOther planets could not be exploited.{\i0}
+Dialogue: 0,0:15:08.09,0:15:13.40,Default,,0,0,0,,{\i1}Our space trains brought from uninhabited \Nworlds only mandated minerals and water.{\i0}
+Dialogue: 0,0:15:13.53,0:15:16.25,Default,,0,0,0,,Really, water?\N- Exactly, water.
+Dialogue: 0,0:15:16.33,0:15:19.10,Default,,0,0,0,,It's really needed here on Earth.
+Dialogue: 0,0:15:19.44,0:15:22.39,Default,,0,0,0,,And then everything went well?\N- Unfortunately not.
+Dialogue: 0,0:15:22.46,0:15:27.02,Default,,0,0,0,,Things were not so easy.\NPoor old Earth had its own problems.
+Dialogue: 0,0:15:27.04,0:15:32.40,Default,,0,0,0,,One of them was the spread of AI and\Ncomputers, which led into overblows.
+Dialogue: 0,0:15:39.89,0:15:45.24,Default,,0,0,0,,{\i1}Good day, 7312. Your last week's result\Nwas in a decline of 17%.{\i0}
+Dialogue: 0,0:15:45.42,0:15:49.28,Default,,0,0,0,,Yeah, but I couldn't work.\NI was mostly sick!
+Dialogue: 0,0:15:49.47,0:15:52.55,Default,,0,0,0,,{\i1}All of your goods and services will be \Nreduced accordingly, -{\i0}
+Dialogue: 0,0:15:52.57,0:15:54.09,Default,,0,0,0,,{\i1}until your results are corrected.{\i0}
+Dialogue: 0,0:15:54.13,0:15:57.70,Default,,0,0,0,,{\i1}Food, clothes, leisure -17%.{\i0}
+Dialogue: 0,0:15:57.72,0:15:58.76,Default,,0,0,0,,{\i1}It's logical.{\i0}
+Dialogue: 0,0:15:58.83,0:16:03.68,Default,,0,0,0,,{\i1}Unfortunately the marriage count\Nhas reached the critical point of 7.8%.{\i0}
+Dialogue: 0,0:16:03.89,0:16:07.32,Default,,0,0,0,,{\i1}The situation will be returned to normal\Nin seven months, two weeks.{\i0}
+Dialogue: 0,0:16:07.36,0:16:09.35,Default,,0,0,0,,{\i1}Act accordingly, thank you!{\i0}
+Dialogue: 0,0:16:11.27,0:16:14.70,Default,,0,0,0,,Computers were in charge of everything, -
+Dialogue: 0,0:16:14.74,0:16:20.70,Default,,0,0,0,,births, deaths, marriages, until the people\Nhad enough and began an uprising!
+Dialogue: 0,0:16:27.97,0:16:34.38,Default,,0,0,0,,{\i1}Old Mother Earth also suffered from people,\N who wanted to control weather and climate.{\i0}
+Dialogue: 0,0:16:34.52,0:16:37.96,Default,,0,0,0,,{\i1}For some time now weather was regulated\Nwith satellites -{\i0}
+Dialogue: 0,0:16:37.98,0:16:43.47,Default,,0,0,0,,{\i1}that gave sunshine, clouds, rain, snow,\Nwherever it was needed.{\i0}
+Dialogue: 0,0:16:44.13,0:16:48.65,Default,,0,0,0,,{\i1}And one day people of the north wanted\Nto discipline the south.{\i0}
+Dialogue: 0,0:16:48.69,0:16:54.28,Default,,0,0,0,,{\i1}For some reason they took away sunshine and \Nrain from others, and otherwise messed around.{\i0}
+Dialogue: 0,0:16:56.43,0:17:01.37,Default,,0,0,0,,{\i1}But the Earth is a small planet,\Nand its ecological system is one.{\i0}
+Dialogue: 0,0:17:09.67,0:17:14.85,Default,,0,0,0,,{\i1}After a few horrible disasters the satellite toys \Nwere taken away from the magician's apprentices!{\i0}
+Dialogue: 0,0:17:17.61,0:17:20.92,Default,,0,0,0,,We had learnt our lesson. Child's plays had\N no more place in our world.
+Dialogue: 0,0:17:20.94,0:17:24.11,Default,,0,0,0,,Humanity gained more adult traits.
+Dialogue: 0,0:17:24.34,0:17:28.87,Default,,0,0,0,,Of course, there will always be more \Npower-hungry maniacs, isn't that right?
+Dialogue: 0,0:17:29.30,0:17:34.30,Default,,0,0,0,,Maniacs...\NYeah, but we musn't give power to them.
+Dialogue: 0,0:17:35.05,0:17:39.41,Default,,0,0,0,,Look around you.\NWe have returned to basics.
+Dialogue: 0,0:17:39.54,0:17:42.69,Default,,0,0,0,,Just like in the 19th century.
+Dialogue: 0,0:17:50.43,0:17:54.82,Default,,0,0,0,,Yes, my young friends, I will show\Neverything you want to see and more!
+Dialogue: 0,0:17:56.65,0:17:58.35,Default,,0,0,0,,What's over there?
+Dialogue: 0,0:17:58.53,0:18:01.85,Default,,0,0,0,,The Ring. We will visit there later.
+Dialogue: 0,0:18:01.98,0:18:06.40,Default,,0,0,0,,Look over there first!\NThose great balloons are our water storages.
+Dialogue: 0,0:18:06.43,0:18:08.77,Default,,0,0,0,,They come from other planets.
+Dialogue: 0,0:18:08.85,0:18:11.61,Default,,0,0,0,,We will fill the large, durable plastic\Ncontainers.
+Dialogue: 0,0:18:11.68,0:18:16.03,Default,,0,0,0,,Of course, transporting these large\Nballoons is not hard in space.
+Dialogue: 0,0:18:16.11,0:18:18.91,Default,,0,0,0,,They're weightless, and of course,\Nfrozen.
+Dialogue: 0,0:18:19.05,0:18:22.30,Default,,0,0,0,,When needed, we pull one such balloon\Ntowards Earth.
+Dialogue: 0,0:18:22.49,0:18:27.23,Default,,0,0,0,,At the height of a few thousand meters\Nit melts, and we collect the water we need.
+Dialogue: 0,0:18:27.32,0:18:30.80,Default,,0,0,0,,Great! Was that the reason we couldn't\Nfigure out what they were?
+Dialogue: 0,0:18:31.06,0:18:32.76,Default,,0,0,0,,That way!
+Dialogue: 0,0:18:32.80,0:18:39.72,Default,,0,0,0,,We're, let's see, 35 860 km above Earth,\Ndo you know what that means?
+Dialogue: 0,0:18:39.78,0:18:42.42,Default,,0,0,0,,Yes, we do. This is the geosynchronous\Norbit, -
+Dialogue: 0,0:18:42.45,0:18:45.15,Default,,0,0,0,,where items look stationary \Nwhen looked at from Earth.
+Dialogue: 0,0:18:45.29,0:18:49.03,Default,,0,0,0,,Exactly! And that is why all the junk\Nfloats around here.
+Dialogue: 0,0:18:49.09,0:18:54.32,Default,,0,0,0,,The old radio telescopes work still.\NThey just don't find anything new these days.
+Dialogue: 0,0:18:54.72,0:19:01.33,Default,,0,0,0,,As you know, the area of five billion wave-\Nlengths squared receives signals -
+Dialogue: 0,0:19:01.36,0:19:04.23,Default,,0,0,0,,all the way from 100 trillion kilometers.
+Dialogue: 0,0:19:04.29,0:19:07.15,Default,,0,0,0,,Which is really just 10 000 lightyears, -
+Dialogue: 0,0:19:07.22,0:19:11.75,Default,,0,0,0,,which is a drop in the ocean,\Nand that is why we should also consider...
+Dialogue: 0,0:19:11.79,0:19:13.46,Default,,0,0,0,,Excuse me, what is over there?
+Dialogue: 0,0:19:13.55,0:19:16.48,Default,,0,0,0,,There? Ah, there's a story!
+Dialogue: 0,0:19:16.50,0:19:20.85,Default,,0,0,0,,Starting from the 21st century, the rich\Nwanted to the buried in space, -
+Dialogue: 0,0:19:20.87,0:19:22.64,Default,,0,0,0,,closer to Heaven.
+Dialogue: 0,0:19:22.75,0:19:25.22,Default,,0,0,0,,Well, if they wanted to, so why not?
+Dialogue: 0,0:19:25.26,0:19:28.40,Default,,0,0,0,,But, as years went by, there\Nstarted to be congestion.
+Dialogue: 0,0:19:28.46,0:19:33.17,Default,,0,0,0,,And so it was decided to assemble all the\Ndeparted here to this floating graveyard.
+Dialogue: 0,0:19:33.54,0:19:37.04,Default,,0,0,0,,Space centers,\Nmainly for space station crew.
+Dialogue: 0,0:19:37.29,0:19:39.83,Default,,0,0,0,,What is that floating big plate\Nabove the center?
+Dialogue: 0,0:19:39.91,0:19:44.09,Default,,0,0,0,,Their solar panel, my boy!\NEverything comes from the Sun.
+Dialogue: 0,0:19:44.14,0:19:48.62,Default,,0,0,0,,Yes, life, energy, oil, wood,\Neverything comes from the Sun!
+Dialogue: 0,0:19:48.67,0:19:51.69,Default,,0,0,0,,Do you know how much energy\Nit sends continuously?
+Dialogue: 0,0:19:51.77,0:19:55.85,Default,,0,0,0,,An incredible amount, \N250 quintillion horsepower!
+Dialogue: 0,0:19:55.88,0:19:58.80,Default,,0,0,0,,That amount. And what did we do with it\Nbefore?
+Dialogue: 0,0:19:58.84,0:20:00.95,Default,,0,0,0,,Hey, is that where we're going?
+Dialogue: 0,0:20:01.21,0:20:05.56,Default,,0,0,0,,Yes, I think you'd know.\NLandfill for wrecks and garbage.
+Dialogue: 0,0:20:05.59,0:20:06.76,Default,,0,0,0,,You wanted to see it.
+Dialogue: 0,0:20:06.79,0:20:11.98,Default,,0,0,0,,As early as the year 2000, \Nthere were 400 objects in the sky.
+Dialogue: 0,0:20:12.08,0:20:15.85,Default,,0,0,0,,But, as usual, a tragedy was needed\Nbefore anything was done.
+Dialogue: 0,0:20:15.89,0:20:19.81,Default,,0,0,0,,Man needs a catastrophe\Nin order for any firm decisions.
+Dialogue: 0,0:20:19.83,0:20:22.89,Default,,0,0,0,,It could be said that the future is \Nlearned the hard way.
+Dialogue: 0,0:20:23.04,0:20:26.66,Default,,0,0,0,,One day, a ship was returning to Earth -
+Dialogue: 0,0:20:26.74,0:20:31.53,Default,,0,0,0,,on autopilot. At that time, the crew\Nstill traveled in a state of sleep.
+Dialogue: 0,0:20:31.59,0:20:36.41,Default,,0,0,0,,Well, it crashed into one of those wrecks,\Nthat had somehow ended on the way.
+Dialogue: 0,0:20:37.90,0:20:43.05,Default,,0,0,0,,And so it was decided to clean up space,\Nand move all the junk to this one place.
+Dialogue: 0,0:20:45.83,0:20:49.57,Default,,0,0,0,,{\i1}Ladies and gentlemen, we are now\Nflying past the Indivisible, -{\i0}
+Dialogue: 0,0:20:49.66,0:20:53.29,Default,,0,0,0,,{\i1}the remains of the heroic defense \Nmachine of the Great War.{\i0}
+Dialogue: 0,0:21:03.30,0:21:07.44,Default,,0,0,0,,The area is popular with tourists.\NThey come here for pilgrimage, salvage, -
+Dialogue: 0,0:21:07.79,0:21:10.79,Default,,0,0,0,,and there's also a leisure center here.
+Dialogue: 0,0:21:10.96,0:21:16.37,Default,,0,0,0,,There's an amusement park full of strange \Ndevices, there's fast food pills and shows.
+Dialogue: 0,0:21:17.03,0:21:19.60,Default,,0,0,0,,Well, shall we continue?\N- Mhm.
+Dialogue: 0,0:21:19.63,0:21:21.21,Default,,0,0,0,,To the solar panel ring!
+Dialogue: 0,0:21:34.97,0:21:40.68,Default,,0,0,0,,I'd like to emphasize, my friends, that the Sun\N is not only the source of all energy on Earth.
+Dialogue: 0,0:21:40.76,0:21:43.43,Default,,0,0,0,,It is also the source of life itself!
+Dialogue: 0,0:21:44.90,0:21:48.38,Default,,0,0,0,,Everything that you see works \Nthanks to the Sun!
+Dialogue: 0,0:21:49.09,0:21:51.64,Default,,0,0,0,,Is the course correct?\N- Over there!
+Dialogue: 0,0:21:52.07,0:21:54.69,Default,,0,0,0,,Take us to the solar panel ring!
+Dialogue: 0,0:22:01.50,0:22:04.68,Default,,0,0,0,,The panel ring. And over there, the Sun.
+Dialogue: 0,0:22:04.76,0:22:11.17,Default,,0,0,0,,Have you ever wondered, what would happen\Nif all the rays of the Sun hitting Earth weren't scattered, -
+Dialogue: 0,0:22:11.19,0:22:13.46,Default,,0,0,0,,but focused on one place?
+Dialogue: 0,0:22:13.82,0:22:17.84,Default,,0,0,0,,Well, it's top secret, but you should \Nreally know this, -
+Dialogue: 0,0:22:17.89,0:22:20.67,Default,,0,0,0,,in case Earth is threatened ever again.
+Dialogue: 0,0:22:20.70,0:22:26.04,Default,,0,0,0,,We have a method to confront all attacks,\Nbut it's not operational yet.
+Dialogue: 0,0:22:31.14,0:22:34.52,Default,,0,0,0,,{\i1}Once it is finished,\Nnothing can withstand it.{\i0}
+Dialogue: 0,0:22:34.54,0:22:38.25,Default,,0,0,0,,{\i1}The hardest metals will melt like butter\Nand glow white!{\i0}
+Dialogue: 0,0:22:41.17,0:22:46.64,Default,,0,0,0,,{\i1}Even whole planets will melt and be \Ndestroyed, scattered into space dust!{\i0}
+Dialogue: 0,0:22:46.72,0:22:49.98,Default,,0,0,0,,{\i1}Such a weapon will protect Earth\Nfrom neighbouring stations.{\i0}
+Dialogue: 0,0:22:50.93,0:22:52.51,Default,,0,0,0,,We'll be unbeatable!
+Dialogue: 0,0:22:53.29,0:22:56.22,Default,,0,0,0,,Are you not at all scared of the creation\Nof such a weapon?
+Dialogue: 0,0:22:56.32,0:22:59.07,Default,,0,0,0,,But didn't I say that it was for defense?
+Dialogue: 0,0:22:59.99,0:23:03.10,Default,,0,0,0,,You wouldn't think for a moment\Nthat we would...
+Dialogue: 0,0:23:04.25,0:23:07.59,Default,,0,0,0,,Yes, you're right.\NThat's how it always begins.
+Dialogue: 0,0:23:07.87,0:23:12.23,Default,,0,0,0,,It has its risks, of course, but the tests\Nhaven't been successful, either.
+Dialogue: 0,0:23:12.28,0:23:15.42,Default,,0,0,0,,Something always goes wrong.\NSome suspect sabotage.
+Dialogue: 0,0:23:15.45,0:23:18.99,Default,,0,0,0,,Who'd you know?\NWho would do that? Tell me!
+Dialogue: 0,0:23:19.04,0:23:23.12,Default,,0,0,0,,The guys at Cassiopeia. Who else?\NThink about their position.
+Dialogue: 0,0:23:23.17,0:23:25.90,Default,,0,0,0,,If your solar weapon was ready\Nwhen their rocket arrived...
+Dialogue: 0,0:23:25.92,0:23:27.67,Default,,0,0,0,,Are there any Cassiopeians?
+Dialogue: 0,0:23:27.75,0:23:31.94,Default,,0,0,0,,Some work as space technicians,\Nbut they are trustworthy and faithful.
+Dialogue: 0,0:23:31.97,0:23:33.57,Default,,0,0,0,,I don't suspect any of them.
+Dialogue: 0,0:23:33.60,0:23:34.84,Default,,0,0,0,,I wouldn't be so sure.
+Dialogue: 0,0:23:34.87,0:23:38.83,Default,,0,0,0,,We've had a lot of experiences, and \NI can say that I wouldn't trust any of them.
+Dialogue: 0,0:23:38.87,0:23:41.76,Default,,0,0,0,,As always, there are good and bad people,\Nbut Grouchy is crazy.
+Dialogue: 0,0:23:41.97,0:23:45.17,Default,,0,0,0,,What's going on over there?\NSomething has happened!
+Dialogue: 0,0:23:45.25,0:23:47.15,Default,,0,0,0,,True. Let's go look.
+Dialogue: 0,0:23:52.45,0:23:53.97,Default,,0,0,0,,Over there.
+Dialogue: 0,0:23:55.18,0:23:58.59,Default,,0,0,0,,Police, spread out.\NThere's nothing to see.
+Dialogue: 0,0:23:58.62,0:24:01.17,Default,,0,0,0,,Oh, sorry sir, I didn't recognize you \Nin the suit.
+Dialogue: 0,0:24:01.95,0:24:05.11,Default,,0,0,0,,As you can see, one of our colleagues\Nmet their death.
+Dialogue: 0,0:24:05.17,0:24:07.30,Default,,0,0,0,,Thrown away from his ship.
+Dialogue: 0,0:24:07.39,0:24:08.48,Default,,0,0,0,,Was he alone?
+Dialogue: 0,0:24:08.76,0:24:11.44,Default,,0,0,0,,Yes, in a routine flight in this sector.
+Dialogue: 0,0:24:11.74,0:24:13.26,Default,,0,0,0,,Has his ship been found?
+Dialogue: 0,0:24:13.29,0:24:16.19,Default,,0,0,0,,Yes, Lieutenant. It's circling\Nand will return in 10 minutes.
+Dialogue: 0,0:24:17.99,0:24:21.75,Default,,0,0,0,,So it has been programmed.\NHurry, we don't have much time!
+Dialogue: 0,0:24:25.32,0:24:27.91,Default,,0,0,0,,Master, stay in the shuttle.\N- Alright.
+Dialogue: 0,0:24:32.77,0:24:36.28,Default,,0,0,0,,Let's split up. He can't be that far.
+Dialogue: 0,0:24:36.30,0:24:38.30,Default,,0,0,0,,Closer than you think!
+Dialogue: 0,0:24:38.37,0:24:41.64,Default,,0,0,0,,Look at what happens from curiosity!\NHas no one told you before -
+Dialogue: 0,0:24:41.70,0:24:44.08,Default,,0,0,0,,that one shouldn't push their nose\Non others' matters?
+Dialogue: 0,0:24:44.20,0:24:47.51,Default,,0,0,0,,Aah, education is not like it was before.\NYou'll need a good lesson!
+Dialogue: 0,0:24:47.61,0:24:51.31,Default,,0,0,0,,Alright, you won.\NBut I would want to know what's going on.
+Dialogue: 0,0:24:51.42,0:24:55.47,Default,,0,0,0,,Well, I could tell you, since you'll\Nbe dying next.
+Dialogue: 0,0:24:55.62,0:24:59.83,Default,,0,0,0,,{\i1}Police surprised me in some small\Nsabotage attempt.{\i0}
+Dialogue: 0,0:25:00.60,0:25:03.33,Default,,0,0,0,,{\i1}He tried to get me into his ship.{\i0}
+Dialogue: 0,0:25:03.43,0:25:08.86,Default,,0,0,0,,{\i1}Well, we began arguing and he lost his\Nhelmet, probably got too hot, heh.{\i0}
+Dialogue: 0,0:25:08.97,0:25:11.23,Default,,0,0,0,,{\i1}In any case the guy didn't survive.{\i0}
+Dialogue: 0,0:25:11.26,0:25:14.61,Default,,0,0,0,,And I took a round with the ship and\Ndropped off here.
+Dialogue: 0,0:25:15.07,0:25:16.72,Default,,0,0,0,,Sweet dreams.
+Dialogue: 0,0:25:16.95,0:25:22.10,Default,,0,0,0,,Hey, wait... Aren't you those Omegan dweebs,\N"the great heroes"?
+Dialogue: 0,0:25:22.16,0:25:23.88,Default,,0,0,0,,Yes, you are!
+Dialogue: 0,0:25:23.91,0:25:28.73,Default,,0,0,0,,Now Boss will be really pleased, hah-haa!\NAlright guys, your time has come!
+Dialogue: 0,0:25:30.57,0:25:33.47,Default,,0,0,0,,You will face a heroic fate!
+Dialogue: 0,0:25:37.98,0:25:39.55,Default,,0,0,0,,Watch out, behind you!
+Dialogue: 0,0:25:40.09,0:25:43.70,Default,,0,0,0,,Ancient trick! I didn't fall for that\Neven as a child!
+Dialogue: 0,0:25:43.78,0:25:46.25,Default,,0,0,0,,AHAHAH- AAAAAAGGGGHHH!
+Dialogue: 0,0:25:58.59,0:26:01.03,Default,,0,0,0,,Subtitles and translation: \NLiskomato
+Dialogue: 0,0:26:01.49,0:26:04.35,Default,,0,0,0,,Based on the PAN Vision Finnish Dub (2000's)\Nof Once Upon a Time... Space
+Dialogue: 0,0:26:05.15,0:26:08.41,Default,,0,0,0,,This is an unofficial fan-translation,\Nand is not associated with any of the creators.
+Dialogue: 0,0:26:11.87,0:26:15.81,Default,,0,0,0,,Made in: 24th April 2023

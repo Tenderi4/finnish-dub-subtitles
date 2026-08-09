@@ -1,0 +1,288 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.41,0:00:43.99,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:01:44.42,0:01:46.89,Default,,0,0,0,,Episode 18: Atlantis
+Dialogue: 0,0:01:53.41,0:01:55.55,Default,,0,0,0,,So, you don't have to do anything.
+Dialogue: 0,0:01:55.61,0:01:58.49,Default,,0,0,0,,I got the report that our ship is now on the\Ndeck of the {\i1}Cosmopolitan{\i0}.
+Dialogue: 0,0:01:58.55,0:01:59.64,Default,,0,0,0,,Excellent!
+Dialogue: 0,0:02:01.39,0:02:05.72,Default,,0,0,0,,So, your home trip to Omega will be a\Npleasure cruise. That's good!
+Dialogue: 0,0:02:05.99,0:02:09.55,Default,,0,0,0,,Well, I guess so. But I would've wanted to\Ndo a lot more, -
+Dialogue: 0,0:02:09.57,0:02:11.87,Default,,0,0,0,,such as visiting those undersea cities.
+Dialogue: 0,0:02:11.97,0:02:15.33,Default,,0,0,0,,Well, that's an excellent reason to \Ncome back here to visit!
+Dialogue: 0,0:02:15.17,0:02:19.17,Default,,0,0,0,,You got it lucky when you two got to stay, you and Psi.\NI admit I'm a bit jealous.
+Dialogue: 0,0:02:19.41,0:02:23.04,Default,,0,0,0,,If Psi was fit to travel, we would've come as well, -
+Dialogue: 0,0:02:23.06,0:02:25.38,Default,,0,0,0,,but we will come with the next ship.
+Dialogue: 0,0:02:26.18,0:02:27.98,Default,,0,0,0,,Goodbye, and thousand thanks!
+Dialogue: 0,0:02:28.89,0:02:32.17,Default,,0,0,0,,{\i1}Travellers to Port Doppler,\Nwe are departing immediately.{\i0}
+Dialogue: 0,0:02:34.30,0:02:36.49,Default,,0,0,0,,Hey, take good care of Metro!
+Dialogue: 0,0:02:44.37,0:02:49.92,Default,,0,0,0,,Man took a very long time to notice that to produce a kilogram of tuna needed\Nten kilos of sardines, -
+Dialogue: 0,0:02:50.08,0:02:54.54,Default,,0,0,0,,ten kilos of sardines required \Nhundred kilos of animal plankton, -
+Dialogue: 0,0:02:54.57,0:02:58.16,Default,,0,0,0,,which then needed thousand kilos of\Nplant plankton.
+Dialogue: 0,0:02:58.30,0:03:02.86,Default,,0,0,0,,In desperate times of famine, a thousand \Nkilos of protein was better than one.
+Dialogue: 0,0:03:03.03,0:03:05.09,Default,,0,0,0,,Isn't that clear?
+Dialogue: 0,0:03:06.38,0:03:10.94,Default,,0,0,0,,Those are ancient oil rigs, that were left unused.
+Dialogue: 0,0:03:10.97,0:03:13.12,Default,,0,0,0,,Oil ran out centuries ago.
+Dialogue: 0,0:03:13.14,0:03:15.40,Default,,0,0,0,,Besides, what do we do with oil now?
+Dialogue: 0,0:03:18.37,0:03:21.81,Default,,0,0,0,,There you can see a thermic power plant.
+Dialogue: 0,0:03:22.34,0:03:23.40,Default,,0,0,0,,Thermal power?
+Dialogue: 0,0:03:23.43,0:03:27.69,Default,,0,0,0,,Yes, for every thousand meters of depth,\Nthere is a twenty degrees of difference.
+Dialogue: 0,0:03:27.81,0:03:34.28,Default,,0,0,0,,And transfer of heat produces energy, \Nof course it is an ancient method. Long unused.
+Dialogue: 0,0:03:34.87,0:03:39.31,Default,,0,0,0,,Ther you can see a lot of plant plankton,\Nand over there animal plankton.
+Dialogue: 0,0:03:39.34,0:03:40.91,Default,,0,0,0,,Hey, can we see whales too?
+Dialogue: 0,0:03:41.00,0:03:43.05,Default,,0,0,0,,- Whales like plankton!\N- Whales like plankton!
+Dialogue: 0,0:03:44.60,0:03:47.18,Default,,0,0,0,,Why not? They might even come to the surface!
+Dialogue: 0,0:03:53.05,0:03:56.08,Default,,0,0,0,,The whales seem to think everyone is Jonah.
+Dialogue: 0,0:03:58.78,0:04:00.93,Default,,0,0,0,,This is amazing!
+Dialogue: 0,0:04:00.98,0:04:04.70,Default,,0,0,0,,I've been to many corners of the universe,\Nbut I have never seen anything so big!
+Dialogue: 0,0:04:16.36,0:04:20.98,Default,,0,0,0,,This is great! The best thing I've ever seen!\NAre there many of them here?
+Dialogue: 0,0:04:21.17,0:04:25.99,Default,,0,0,0,,Yes! Hundreds of thousands of them!\NYou could say whales are our model farms.
+Dialogue: 0,0:04:26.02,0:04:29.81,Default,,0,0,0,,Protein storages! You could imagine,\Nhow we take care of them!
+Dialogue: 0,0:04:30.27,0:04:33.42,Default,,0,0,0,,They are conserved well, in perfect freedom!
+Dialogue: 0,0:04:33.33,0:04:35.30,Default,,0,0,0,,- There's movement over there!
+Dialogue: 0,0:04:35.65,0:04:38.27,Default,,0,0,0,,Amazing! Really incredible!
+Dialogue: 0,0:04:39.04,0:04:43.95,Default,,0,0,0,,They're almost like playing!\N- They do play! I could watch for hours, -
+Dialogue: 0,0:04:44.05,0:04:48.51,Default,,0,0,0,,but better not to join them.\NIn that game, {\i1}we{\i0} would be the ball.
+Dialogue: 0,0:04:58.33,0:05:01.63,Default,,0,0,0,,That building is part of the \NPoseidia complex, -
+Dialogue: 0,0:05:01.65,0:05:04.61,Default,,0,0,0,,One of the old underwater cities \NI told you of.
+Dialogue: 0,0:05:04.80,0:05:10.03,Default,,0,0,0,,It is easier to go there via a tunnel in \Nthe seabed, but because we are already here...
+Dialogue: 0,0:05:10.10,0:05:11.48,Default,,0,0,0,,Oh well!
+Dialogue: 0,0:05:14.56,0:05:16.67,Default,,0,0,0,,Out here, all the room one could want!
+Dialogue: 0,0:05:16.72,0:05:20.77,Default,,0,0,0,,Hotels, private apartments,\Nhospitals, everything!
+Dialogue: 0,0:05:20.95,0:05:24.92,Default,,0,0,0,,What you see above the surface\Nis just a fraction of it.
+Dialogue: 0,0:05:24.94,0:05:26.89,Default,,0,0,0,,Everything else is underwater.
+Dialogue: 0,0:05:34.56,0:05:36.87,Default,,0,0,0,,Here is one part of the city.
+Dialogue: 0,0:05:37.13,0:05:41.05,Default,,0,0,0,,For centuries humans have been at sea \Nlike at home.
+Dialogue: 0,0:05:41.32,0:05:43.79,Default,,0,0,0,,We sow it, make use of it, -
+Dialogue: 0,0:05:43.92,0:05:46.33,Default,,0,0,0,,we live in it, and we enjoy it.
+Dialogue: 0,0:05:45.97,0:05:48.08,Default,,0,0,0,,- It's almost like being in outer space!
+Dialogue: 0,0:05:48.10,0:05:50.02,Default,,0,0,0,,Yes, you're absolutely right.
+Dialogue: 0,0:05:50.07,0:05:54.79,Default,,0,0,0,,Besides outer space, the sea was humanity's\Nlast great adventure.
+Dialogue: 0,0:05:54.96,0:05:59.34,Default,,0,0,0,,Out there, man's pioneering spirit\Ncould have free reign for a short while.
+Dialogue: 0,0:05:59.05,0:06:00.00,Default,,0,0,0,,- What are these?
+Dialogue: 0,0:06:00.11,0:06:02.15,Default,,0,0,0,,Abandoned factories.
+Dialogue: 0,0:06:02.23,0:06:06.79,Default,,0,0,0,,Centuries ago fossil fuels were refined here,\Ncrude oil, natural gas, -
+Dialogue: 0,0:06:06.81,0:06:08.73,Default,,0,0,0,,coal, everything was got from the ocean.
+Dialogue: 0,0:06:08.79,0:06:11.25,Default,,0,0,0,,Protein is still being refined here.
+Dialogue: 0,0:06:11.65,0:06:15.16,Default,,0,0,0,,There's metal refineries for cobalt, \Nuranium, nickel, -
+Dialogue: 0,0:06:15.18,0:06:17.25,Default,,0,0,0,,copper, and other minerals from the ocean.
+Dialogue: 0,0:06:17.28,0:06:18.60,Default,,0,0,0,,Come, I'll show you!
+Dialogue: 0,0:06:20.08,0:06:22.20,Default,,0,0,0,,Diamonds from the ocean, like all \Nthe rest.
+Dialogue: 0,0:06:22.27,0:06:24.60,Default,,0,0,0,,Come, Pierrot.\NWe don't want to be late.
+Dialogue: 0,0:06:25.96,0:06:30.13,Default,,0,0,0,,Gold, gold nuggets,\Ninteresting, right?
+Dialogue: 0,0:06:30.18,0:06:32.57,Default,,0,0,0,,It isn't that valuable anymore.
+Dialogue: 0,0:06:32.60,0:06:35.22,Default,,0,0,0,,It is synthesized when needed.
+Dialogue: 0,0:06:35.25,0:06:36.86,Default,,0,0,0,,We have to continue.
+Dialogue: 0,0:06:41.00,0:06:44.41,Default,,0,0,0,,Metals. Amazing, if you think about it.
+Dialogue: 0,0:06:44.52,0:06:50.04,Default,,0,0,0,,But listen, there's a strange fact - \NRecently, the amount has quickly shrunk.
+Dialogue: 0,0:06:50.10,0:06:53.81,Default,,0,0,0,,The rich deposits have depleted quickly, \Nalmost like as being robbed.
+Dialogue: 0,0:06:53.91,0:06:55.79,Default,,0,0,0,,Robbed? Under the sea?
+Dialogue: 0,0:06:55.82,0:06:58.46,Default,,0,0,0,,Yes. A surprising thought, I admit.
+Dialogue: 0,0:06:58.48,0:07:01.74,Default,,0,0,0,,But my friend will tell you more,\Nwhen we meet.
+Dialogue: 0,0:07:02.62,0:07:07.31,Default,,0,0,0,,Did I tell you that this deft young man is\Nthe captain of the underwater police?
+Dialogue: 0,0:07:07.39,0:07:08.54,Default,,0,0,0,,Understand?
+Dialogue: 0,0:07:08.60,0:07:12.16,Default,,0,0,0,,His shoulders have troubled him,\N it is not known why.
+Dialogue: 0,0:07:12.34,0:07:14.55,Default,,0,0,0,,I know, however, that you will get \Nalong well.
+Dialogue: 0,0:07:30.31,0:07:36.35,Default,,0,0,0,,When the ball descends, the inner pressure\Nwill rise to balance out the pressure outside \Nautomatically.
+Dialogue: 0,0:07:36.68,0:07:38.35,Default,,0,0,0,,Now, where is he?
+Dialogue: 0,0:07:43.86,0:07:47.36,Default,,0,0,0,,I'm sorry I'm late. We were at \Nthe moment investigating the lost nuggets.
+Dialogue: 0,0:07:47.44,0:07:49.50,Default,,0,0,0,,Well, the important thing is you're here.
+Dialogue: 0,0:07:49.74,0:07:52.76,Default,,0,0,0,,May I introduce Lieutenant Pierrot \Nfrom Omega?
+Dialogue: 0,0:07:52.86,0:07:56.94,Default,,0,0,0,,It is a great honor to meet the man\Nwho saved the Earth. Good day.
+Dialogue: 0,0:07:57.06,0:08:01.02,Default,,0,0,0,,Yes, Pierrot. This is Captain Euphenos,\NPete to friends.
+Dialogue: 0,0:08:01.09,0:08:04.31,Default,,0,0,0,,One of the best underwater \Nspecialists around.
+Dialogue: 0,0:08:04.40,0:08:08.96,Default,,0,0,0,,He tends to prefer the sea to the ground.\NMaybe you're partly fish, Captain.
+Dialogue: 0,0:08:09.40,0:08:11.34,Default,,0,0,0,,Does the shoulder hurt still?
+Dialogue: 0,0:08:11.49,0:08:14.08,Default,,0,0,0,,Well, it will heal in time.\NAnd speaking of time, -
+Dialogue: 0,0:08:14.11,0:08:16.70,Default,,0,0,0,,we are late from lunch, \Nand at least I'm hungry.
+Dialogue: 0,0:08:22.49,0:08:25.49,Default,,0,0,0,,Well, Pierrot? Lunch at the bottom \Nof the ocean, how do you like it?
+Dialogue: 0,0:08:25.51,0:08:28.60,Default,,0,0,0,,It must be interesting to live in a whole\Nanother world.
+Dialogue: 0,0:08:28.62,0:08:31.54,Default,,0,0,0,,Do you realize that the pressure here is\Nthree tons over one square centimeter?
+Dialogue: 0,0:08:31.57,0:08:34.05,Default,,0,0,0,,- Three tons over one square cent is massive!
+Dialogue: 0,0:08:34.07,0:08:38.44,Default,,0,0,0,,- We're at 7 kilometers. No one can\Ndive this deep without equipment.
+Dialogue: 0,0:08:38.48,0:08:40.34,Default,,0,0,0,,How deep do you usually go while you dive?
+Dialogue: 0,0:08:40.37,0:08:42.52,Default,,0,0,0,,- 150 meters, maybe 200.
+Dialogue: 0,0:08:42.54,0:08:43.56,Default,,0,0,0,,- Pretty well.
+Dialogue: 0,0:08:43.58,0:08:49.11,Default,,0,0,0,,- And most people lose their train of\Nconsciousness in under hundred meters.
+Dialogue: 0,0:08:49.27,0:08:52.38,Default,,0,0,0,,It is called "rapture of the deep".\NYou might have heard of it.
+Dialogue: 0,0:08:52.40,0:08:55.39,Default,,0,0,0,,Of course. How do you survive?\NBy training?
+Dialogue: 0,0:08:55.41,0:08:59.37,Default,,0,0,0,,Our friend is a special case.\NMayhap he could be from Atlantis.
+Dialogue: 0,0:08:59.39,0:09:01.57,Default,,0,0,0,,No, actually I'm from the Canary Islands.
+Dialogue: 0,0:09:01.59,0:09:05.97,Default,,0,0,0,,Our good friend here has got inspiration\Nto develop all sorts of Atlantis theories.
+Dialogue: 0,0:09:06.00,0:09:09.64,Default,,0,0,0,,Hoh, say what you want. My opinion is\Nunchanging.
+Dialogue: 0,0:09:09.69,0:09:13.91,Default,,0,0,0,,It won't change. No more than\Nthat the metal thieves are your kind.
+Dialogue: 0,0:09:13.93,0:09:16.27,Default,,0,0,0,,- You should be hired as a police officer.
+Dialogue: 0,0:09:18.20,0:09:21.42,Default,,0,0,0,,It would be nice to dive with you.\NCan that be arranged?
+Dialogue: 0,0:09:21.45,0:09:23.79,Default,,0,0,0,,Of course, Lieutenant.\NThat can be handled easily.
+Dialogue: 0,0:09:23.94,0:09:26.54,Default,,0,0,0,,We could also do some sea archaeology.
+Dialogue: 0,0:09:26.57,0:09:28.19,Default,,0,0,0,,You would like it.
+Dialogue: 0,0:09:34.37,0:09:37.05,Default,,0,0,0,,My old friend, are you sure you don't \Nwant to join?
+Dialogue: 0,0:09:37.10,0:09:40.64,Default,,0,0,0,,Yeah. I could imagine myself as a fluffy fish.
+Dialogue: 0,0:09:40.67,0:09:44.26,Default,,0,0,0,,My beard would cause so much drag that\N I would go backwards.
+Dialogue: 0,0:09:44.75,0:09:50.66,Default,,0,0,0,,You don't need to go through decompression\Ntraining, CO2 tolerance nor nitrogen narcosis tests.
+Dialogue: 0,0:09:50.69,0:09:53.22,Default,,0,0,0,,You did them as part of your space cadet\Ntraining.
+Dialogue: 0,0:09:53.48,0:09:55.02,Default,,0,0,0,,We won't go too deep.
+Dialogue: 0,0:09:55.04,0:09:58.32,Default,,0,0,0,,If we get separated, don't dive \Nbelow 80 meters.
+Dialogue: 0,0:09:59.03,0:10:01.23,Default,,0,0,0,,Otherwise there's the danger of rapture\Nof the deep.
+Dialogue: 0,0:10:02.22,0:10:07.09,Default,,0,0,0,,{\i1}And take three stages for decompression.\NVery slowly, as you rise to the surface.{\i0}
+Dialogue: 0,0:10:09.51,0:10:13.97,Default,,0,0,0,,{\i1}This is plant plankton. It is the foundation\Nof our whole undersea agriculture, -{\i0}
+Dialogue: 0,0:10:14.00,0:10:17.13,Default,,0,0,0,,{\i1}as well as for our animal plankton, \Nand for our fish stocks.{\i0}
+Dialogue: 0,0:10:17.16,0:10:20.75,Default,,0,0,0,,{\i1}Also, with photosynthesis it cleans\Nthe Earth's atmosphere.{\i0}
+Dialogue: 0,0:10:20.82,0:10:24.04,Default,,0,0,0,,{\i1}It consumes carbon dioxide and \Ngives up oxygen.{\i0}
+Dialogue: 0,0:10:29.44,0:10:31.89,Default,,0,0,0,,{\i1}Keep me always in your sight.{\i0}
+Dialogue: 0,0:10:41.31,0:10:44.07,Default,,0,0,0,,A giant squid, he won't hurt us.
+Dialogue: 0,0:10:47.13,0:10:49.77,Default,,0,0,0,,Come closer to look, he's harmless.
+Dialogue: 0,0:10:59.74,0:11:01.33,Default,,0,0,0,,A sunken city.
+Dialogue: 0,0:11:28.21,0:11:29.55,Default,,0,0,0,,Look.
+Dialogue: 0,0:11:58.88,0:12:02.26,Default,,0,0,0,,{\i1}Do not dive too deep...{\i0}
+Dialogue: 0,0:12:02.31,0:12:07.82,Default,,0,0,0,,{\i1}Or you could face... rapture... of the deep...{\i0}
+Dialogue: 0,0:12:14.25,0:12:15.59,Default,,0,0,0,,{\i1}Am I dreaming?{\i0}
+Dialogue: 0,0:12:17.27,0:12:19.45,Default,,0,0,0,,They are calling me...
+Dialogue: 0,0:12:19.78,0:12:21.23,Default,,0,0,0,,{\i1}Beware!{\i0}
+Dialogue: 0,0:12:23.38,0:12:24.99,Default,,0,0,0,,{\i1}Beware!!{\i0}
+Dialogue: 0,0:12:26.91,0:12:30.21,Default,,0,0,0,,{\i1}Beware the rapture of the deep...{\i0}
+Dialogue: 0,0:12:30.29,0:12:35.99,Default,,0,0,0,,{\i1}You will lose your sense of reality\Nand direction...{\i0}
+Dialogue: 0,0:12:36.02,0:12:38.63,Default,,0,0,0,,{\i1}You will be lost!{\i0}\N- Pete, help!
+Dialogue: 0,0:12:43.83,0:12:50.10,Default,,0,0,0,,And if the Captain hadn't found you in time,\Nin delusion you'd have torn off your mask, -
+Dialogue: 0,0:12:50.13,0:12:51.69,Default,,0,0,0,,and you would be fish food.
+Dialogue: 0,0:12:51.93,0:12:55.95,Default,,0,0,0,,Thank goodness the Captain is the top of\Nhis class, because you were deluded.
+Dialogue: 0,0:12:56.25,0:12:59.91,Default,,0,0,0,,Thanks to him. But it was strange,\Nit almost felt real.
+Dialogue: 0,0:12:59.94,0:13:02.24,Default,,0,0,0,,At that moment it was nothing but a dream.
+Dialogue: 0,0:13:02.79,0:13:07.82,Default,,0,0,0,,It does feel real, but that young captain,\Nhow could he find you?
+Dialogue: 0,0:13:08.40,0:13:09.97,Default,,0,0,0,,Maybe it was telepathy?
+Dialogue: 0,0:13:10.05,0:13:12.68,Default,,0,0,0,,- How would one know?\NI think I'll ask him.
+Dialogue: 0,0:13:12.77,0:13:18.32,Default,,0,0,0,,A real mystery, that guy. He should be here\Nin time, unless he is late yet again.
+Dialogue: 0,0:13:18.52,0:13:20.61,Default,,0,0,0,,Ah, Pete arrived in time!
+Dialogue: 0,0:13:22.45,0:13:26.17,Default,,0,0,0,,Are you feeling better, Lieutenant?\NFeeling good?
+Dialogue: 0,0:13:26.29,0:13:28.26,Default,,0,0,0,,Pete, I'd like to introduce you to -
+Dialogue: 0,0:13:28.45,0:13:30.93,Default,,0,0,0,,my friend, Lieutenant Mercedes.
+Dialogue: 0,0:13:31.15,0:13:34.15,Default,,0,0,0,,Psi among friends.
+Dialogue: 0,0:13:36.11,0:13:38.50,Default,,0,0,0,,I... Uh...
+Dialogue: 0,0:13:39.17,0:13:43.61,Default,,0,0,0,,- Listen, Captain. I feel we might have\Nalready met. Is that how you feel, too?
+Dialogue: 0,0:13:43.83,0:13:47.07,Default,,0,0,0,,- Yes, of course. I know you. Strange...
+Dialogue: 0,0:13:47.25,0:13:49.57,Default,,0,0,0,,You appeared to me in a dream.
+Dialogue: 0,0:13:49.60,0:13:51.71,Default,,0,0,0,,- Have we perhaps known each other in\Nanother life?
+Dialogue: 0,0:13:51.80,0:13:55.43,Default,,0,0,0,,- Yeah... Or I mean... In another life...
+Dialogue: 0,0:14:02.50,0:14:08.72,Default,,0,0,0,,Now I have three convalescents.\NIf you don't feel offended, back in my time\Nwe were much sturdier work.
+Dialogue: 0,0:14:11.06,0:14:13.09,Default,,0,0,0,,- Sorry, one question...
+Dialogue: 0,0:14:13.33,0:14:16.35,Default,,0,0,0,,I would like to know, how did we know \Neach other?
+Dialogue: 0,0:14:16.59,0:14:20.07,Default,,0,0,0,,And when? The knowledge would be\Nreally important for me.
+Dialogue: 0,0:14:21.33,0:14:26.24,Default,,0,0,0,,{\i1}Last time, I saw you in a boat.\NThe world crumbled around us.{\i0}
+Dialogue: 0,0:14:27.06,0:14:32.23,Default,,0,0,0,,{\i1}Yes, of course. A boat. And in\Nfront of us, Poseidonis sunk to the depths.{\i0}
+Dialogue: 0,0:14:32.27,0:14:34.14,Default,,0,0,0,,{\i1}Poseidonis, the capital of Atlantis.{\i0}
+Dialogue: 0,0:14:34.16,0:14:37.58,Default,,0,0,0,,Our current city was built near where it sunk.
+Dialogue: 0,0:14:37.60,0:14:42.91,Default,,0,0,0,,Hence why I came here. I have to finally \Nface my fiction. The dreams are real!
+Dialogue: 0,0:14:42.98,0:14:44.84,Default,,0,0,0,,And I was right.
+Dialogue: 0,0:14:45.39,0:14:49.25,Default,,0,0,0,,{\i1}In the water I can no longer differentiate\Nreality from imagination.{\i0}
+Dialogue: 0,0:14:49.46,0:14:53.08,Default,,0,0,0,,{\i1}I see. I see determined places, people.{\i0}
+Dialogue: 0,0:14:53.10,0:14:55.49,Default,,0,0,0,,- That's what I saw down below!
+Dialogue: 0,0:14:57.20,0:14:59.01,Default,,0,0,0,,- What do we know of our dreams?
+Dialogue: 0,0:14:59.04,0:15:02.72,Default,,0,0,0,,Are they not visions of the future,\Nor memories from the past?
+Dialogue: 0,0:15:03.08,0:15:06.50,Default,,0,0,0,,I think I could tell you what's in my heart.\NI'll try, at least.
+Dialogue: 0,0:15:13.16,0:15:19.14,Default,,0,0,0,,{\i1}The first Atlanteans were from afar,\Nand arrived here over a million years ago.{\i0}
+Dialogue: 0,0:15:23.61,0:15:27.22,Default,,0,0,0,,{\i1}They were by all means perfect and\Npure-hearted.{\i0}
+Dialogue: 0,0:15:27.29,0:15:31.86,Default,,0,0,0,,{\i1}They took a human form to perhaps distinct \Nthemselves from the Australopithecus, -{\i0}
+Dialogue: 0,0:15:31.88,0:15:34.51,Default,,0,0,0,,{\i1}those evolved forms of ape.{\i0}
+Dialogue: 0,0:15:35.00,0:15:38.83,Default,,0,0,0,,{\i1}But life far from the home planet bored them.{\i0}
+Dialogue: 0,0:15:38.85,0:15:43.67,Default,,0,0,0,,{\i1}In any case, they helped Australopithecus\Nto evolve into Homo sapiens.{\i0}
+Dialogue: 0,0:15:56.60,0:15:59.16,Default,,0,0,0,,{\i1}And they also experimented a lot.{\i0}
+Dialogue: 0,0:16:00.27,0:16:01.81,Default,,0,0,0,,{\i1}With varying results.{\i0}
+Dialogue: 0,0:16:11.44,0:16:14.42,Default,,0,0,0,,{\i1}It didn't please those who sent them.{\i0}
+Dialogue: 0,0:16:16.59,0:16:19.98,Default,,0,0,0,,All of the Atlanteans were sent home to be\Npunished, all of them.
+Dialogue: 0,0:16:20.75,0:16:24.75,Default,,0,0,0,,My memories from that time waver.\NI know they came back later.
+Dialogue: 0,0:16:24.90,0:16:29.53,Default,,0,0,0,,Their presence dates to the 5 million years\Nbetween the Neanderthals vanishing, -
+Dialogue: 0,0:16:29.55,0:16:32.36,Default,,0,0,0,,- and the evolution of the Cro-Magnons.
+Dialogue: 0,0:16:32.38,0:16:37.20,Default,,0,0,0,,The Egyptian priests talk of their return\Ntens of thousands of years ago,\Nas distant times.
+Dialogue: 0,0:16:37.23,0:16:39.38,Default,,0,0,0,,I investigated the old scriptures.
+Dialogue: 0,0:16:40.08,0:16:43.33,Default,,0,0,0,,I knew what I was looking for,\Nbefore I even looked.
+Dialogue: 0,0:16:43.88,0:16:48.29,Default,,0,0,0,,I had somehow lived through it.\NPlato also tells of Atlantis.
+Dialogue: 0,0:16:50.22,0:16:54.95,Default,,0,0,0,,"Beyond the Gibraltar, there is a land,\Ngreater than Libya or Asia Minor."
+Dialogue: 0,0:17:34.38,0:17:37.91,Default,,0,0,0,,- My brother and king, our soldiers are lax in idle.
+Dialogue: 0,0:17:38.01,0:17:41.11,Default,,0,0,0,,With one gesture we shall go to new conquests, -
+Dialogue: 0,0:17:41.14,0:17:43.59,Default,,0,0,0,,for the greater glory of Atlantis!
+Dialogue: 0,0:17:43.61,0:17:46.59,Default,,0,0,0,,- Wisdom and harmony have always been\Nour guides.
+Dialogue: 0,0:17:46.65,0:17:50.04,Default,,0,0,0,,We have no care for violence and conquest.
+Dialogue: 0,0:17:50.09,0:17:52.12,Default,,0,0,0,,Do our soldiers really lack the keys\Nto happiness?
+Dialogue: 0,0:17:52.15,0:17:56.02,Default,,0,0,0,,{\i1}That{\i0} is the greatest conquest of\NAtlantis, and every city's virtue.
+Dialogue: 0,0:17:56.57,0:18:00.46,Default,,0,0,0,,- Our men stifle between virtuousness and\Nboredom!
+Dialogue: 0,0:18:00.50,0:18:05.73,Default,,0,0,0,,- Friendship and wisdom have guided our men.\NThose are the treasures of Atlantis.
+Dialogue: 0,0:18:05.75,0:18:09.83,Default,,0,0,0,,Esi, watch what you say, so you do not\Nthreaten the harmony of Atlantis.
+Dialogue: 0,0:18:09.85,0:18:13.87,Default,,0,0,0,,- And you, High Priest, should watch for\Nyour worries about the enemies at our gates.
+Dialogue: 0,0:18:13.96,0:18:18.25,Default,,0,0,0,,You have been struck by the inner beast!\NMy men are restless...
+Dialogue: 0,0:18:28.02,0:18:31.56,Default,,0,0,0,,- No, no, NO!\N- Hopefully this traitor will serve at least as\Nfish food!
+Dialogue: 0,0:18:44.93,0:18:47.91,Default,,0,0,0,,- Well, my brother Osir, have you considered?
+Dialogue: 0,0:18:47.93,0:18:52.29,Default,,0,0,0,,Will you now allow us to go, or do we need\Nmore violence so you understand?
+Dialogue: 0,0:18:52.32,0:18:55.89,Default,,0,0,0,,- Go then, my brother. Learn an important\Nlesson on your journey.
+Dialogue: 0,0:18:56.03,0:19:00.81,Default,,0,0,0,,Greatness lies more on justice than\Ngreat conquests.
+Dialogue: 0,0:19:01.37,0:19:05.09,Default,,0,0,0,,- On measure! And we are really that great?
+Dialogue: 0,0:19:05.82,0:19:07.75,Default,,0,0,0,,You'll have to make your measure!
+Dialogue: 0,0:19:09.11,0:19:12.75,Default,,0,0,0,,- Mom, they're going to war. I want to join!
+Dialogue: 0,0:19:13.58,0:19:18.44,Default,,0,0,0,,- You're just fourteen, Hor.\NYou're still my little son in my eyes, -
+Dialogue: 0,0:19:18.47,0:19:21.30,Default,,0,0,0,,and I cannot allow you join a futile battle.
+Dialogue: 0,0:19:21.53,0:19:25.81,Default,,0,0,0,,- Our glorious army has conquered all of the\Nterritories surrounding the Mediterranean.
+Dialogue: 0,0:19:25.84,0:19:28.10,Default,,0,0,0,,Soon it is the Greeks' turn, \Nthen Egypt's.
+Dialogue: 0,0:19:28.12,0:19:33.31,Default,,0,0,0,,Our army is truly the army of Atlantis, when its \Ngloating surrounds the heavens more than its actions.
+Dialogue: 0,0:19:33.33,0:19:36.56,Default,,0,0,0,,- You were weak, Osir. You haven't been on\Nthe surface of your task.
+Dialogue: 0,0:19:36.59,0:19:40.06,Default,,0,0,0,,Is this the true purity of Atlantis?
+Dialogue: 0,0:19:40.11,0:19:45.79,Default,,0,0,0,,Are we not the chosen ones to caress \Nthis civilization to flourish in this world?
+Dialogue: 0,0:19:45.85,0:19:51.07,Default,,0,0,0,,It starts to be late. Great ruin shall fall \Nover us, and the end of our world is near.
+Dialogue: 0,0:19:55.77,0:19:59.17,Default,,0,0,0,,Our task is to recall the army to Atlantis, milord.
+Dialogue: 0,0:19:59.37,0:20:03.24,Default,,0,0,0,,Otherwise our revered ancestors will fell\Nruin above us.
+Dialogue: 0,0:20:03.46,0:20:04.82,Default,,0,0,0,,My lord!
+Dialogue: 0,0:20:05.25,0:20:07.37,Default,,0,0,0,,...Very well. We shall leave.
+Dialogue: 0,0:20:07.39,0:20:09.84,Default,,0,0,0,,We are no longer responsible for\Nthe matters of the city.
+Dialogue: 0,0:20:09.96,0:20:13.34,Default,,0,0,0,,- At least you, faithful friend, \Nwill stay with me.
+Dialogue: 0,0:20:14.96,0:20:18.28,Default,,0,0,0,,- How could I leave you, my lord? \NSoon it is over.
+Dialogue: 0,0:20:18.31,0:20:20.75,Default,,0,0,0,,It is time to prepare the people for \Ntheir fate.
+Dialogue: 0,0:20:21.27,0:20:25.77,Default,,0,0,0,,Father. If this war is wrong, why do you not \Norder your brother to return?
+Dialogue: 0,0:20:26.67,0:20:29.62,Default,,0,0,0,,Do you think that he would obey me\Nregardless?
+Dialogue: 0,0:20:29.65,0:20:32.70,Default,,0,0,0,,He has always been bothered by the\Nfact that he is not the king.
+Dialogue: 0,0:20:32.76,0:20:37.86,Default,,0,0,0,,At his army's head he is now king,\Nand can wave his sword like a ruler.
+Dialogue: 0,0:20:37.88,0:20:41.09,Default,,0,0,0,,- Isn't the wellbeing of brothers the same\Nas the whole people's?
+Dialogue: 0,0:20:41.75,0:20:44.54,Default,,0,0,0,,- Hor, my son. You speak wise.
+Dialogue: 0,0:20:44.63,0:20:47.43,Default,,0,0,0,,But some are mandated to guide people, -
+Dialogue: 0,0:20:47.46,0:20:51.05,Default,,0,0,0,,and I still believe I do a better job\Nthan he ever could.
+Dialogue: 0,0:20:51.18,0:20:55.89,Default,,0,0,0,,You see, wisdom cannot be enforced\Nwithout power. Wisdom in itself is nothing.
+Dialogue: 0,0:21:00.92,0:21:06.00,Default,,0,0,0,,Those were the words of my father\N9 560 years before our time.
+Dialogue: 0,0:21:07.10,0:21:12.55,Default,,0,0,0,,Then one day we received news. Our army was\Nretreating after being routed by the Greeks.
+Dialogue: 0,0:21:12.65,0:21:17.01,Default,,0,0,0,,Insatiable is the conqueror's appetite,\Nbottomless, unmeasureable, infinite!
+Dialogue: 0,0:21:22.12,0:21:24.18,Default,,0,0,0,,{\i1}My uncle Esi returned.{\i0}
+Dialogue: 0,0:21:24.66,0:21:30.83,Default,,0,0,0,,{\i1}The government hadn't supported him\Nas he hoped. He seethed and raged as he walked.{\i0}
+Dialogue: 0,0:21:36.10,0:21:40.42,Default,,0,0,0,,- I have to talk with Esi. Only that way \Nwe can avert disaster.
+Dialogue: 0,0:21:40.48,0:21:45.49,Default,,0,0,0,,If something bad happens to me, take care of\Nyour mother and our people, by the grace of the Lord.
+Dialogue: 0,0:21:56.83,0:22:00.32,Default,,0,0,0,,- Mortals have no right to step \Nagainst their fate.
+Dialogue: 0,0:22:08.56,0:22:11.72,Default,,0,0,0,,The King... They murdered the King!
+Dialogue: 0,0:22:12.52,0:22:16.92,Default,,0,0,0,,My father's blood calls. I have to go, Mother.\NIt is the price of honor!
+Dialogue: 0,0:22:17.29,0:22:20.31,Default,,0,0,0,,It is a heavy price. Go, my son.
+Dialogue: 0,0:22:21.47,0:22:26.89,Default,,0,0,0,,What use is it to go, when our\Nfate is already at hand?
+Dialogue: 0,0:23:41.96,0:23:44.63,Default,,0,0,0,,Now I'm the king of Atlantis!
+Dialogue: 0,0:23:47.84,0:23:51.23,Default,,0,0,0,,I'm the king! I shall rule for a \Nthousand years!
+Dialogue: 0,0:23:59.75,0:24:05.05,Default,,0,0,0,,Your son lives. He shall live just as long\Nas we all, my lady.
+Dialogue: 0,0:24:17.68,0:24:21.34,Default,,0,0,0,,Quickly. You must leave shore as fast \Nas possible.
+Dialogue: 0,0:24:21.36,0:24:23.23,Default,,0,0,0,,It is your only hope, my queen.
+Dialogue: 0,0:25:09.75,0:25:12.37,Default,,0,0,0,,And ever since my shoulder has hurt.
+Dialogue: 0,0:25:12.53,0:25:16.39,Default,,0,0,0,,Only the wise fled with us.\NThe opposers of evil.
+Dialogue: 0,0:25:24.03,0:25:29.65,Default,,0,0,0,,Their bet shall be remembered. They must still\Nlive in the ocean, by law of the sea.
+Dialogue: 0,0:25:29.78,0:25:34.89,Default,,0,0,0,,If a baby is born in warm water, they can \Nlive in it like in their mother's womb.
+Dialogue: 0,0:25:35.28,0:25:39.01,Default,,0,0,0,,Pierrot and I perhaps saw their\Ndescendants dance.
+Dialogue: 0,0:25:42.68,0:25:45.96,Default,,0,0,0,,Did they perhaps manage to communicate\Nwith those above?
+Dialogue: 0,0:25:49.78,0:25:53.64,Default,,0,0,0,,I believe that one day, a great silver arrow\Nwill rise from the ocean, -
+Dialogue: 0,0:25:53.67,0:25:56.55,Default,,0,0,0,,flying to the sky in tune of \Nan ancient song.
+Dialogue: 0,0:25:56.72,0:26:01.20,Default,,0,0,0,,And on that day, the survivors of Atlantis\Nshall be free from their wet purgatory, -
+Dialogue: 0,0:26:01.22,0:26:04.50,Default,,0,0,0,,and return back to their home in \Nthe universe.
+Dialogue: 0,0:26:13.76,0:26:16.03,Default,,0,0,0,,Subtitles and translation: Liskomato
+Dialogue: 0,0:26:16.79,0:26:19.22,Default,,0,0,0,,Based on the PAN Vision Finnish \Ndub of "Once Upon a Time... Space"
+Dialogue: 0,0:26:20.41,0:26:23.06,Default,,0,0,0,,This is a fansub that has no association with\Nthe original creators.
+Dialogue: 0,0:26:26.08,0:26:30.55,Default,,0,0,0,,Made in: 11th September 2023

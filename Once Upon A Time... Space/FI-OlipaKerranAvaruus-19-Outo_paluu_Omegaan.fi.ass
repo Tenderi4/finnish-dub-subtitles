@@ -1,0 +1,312 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.57,0:00:43.90,Default,,0,0,0,,OLIPA KERRAN... AVARUUS
+Dialogue: 0,0:01:44.35,0:01:47.38,Default,,0,0,0,,Jakso 19: Outo paluu Omegaan
+Dialogue: 0,0:01:58.00,0:02:01.42,Default,,0,0,0,,- Ei ei ei, ei näin sovi käyttäytyä,\Nmihin on noin kiire?
+Dialogue: 0,0:02:01.45,0:02:04.31,Default,,0,0,0,,Ollaan edes kohteliaita!\NHei, hei hei...
+Dialogue: 0,0:02:05.05,0:02:08.49,Default,,0,0,0,,- On kivaa, että tulet mukaamme \NPort Doppleriin. Kiitos.
+Dialogue: 0,0:02:08.51,0:02:13.25,Default,,0,0,0,,- Siitä on aikaa kun olimme {\i1}Cosmopolitan{\i0}in\Nkannella. Silloin olimme avaruuskadetteja.
+Dialogue: 0,0:02:13.34,0:02:16.52,Default,,0,0,0,,Muistatko ne ajat, Psi?\N- Ettekö te sano edes päivää?
+Dialogue: 0,0:02:17.29,0:02:20.78,Default,,0,0,0,,Tulin katsomaan teitä ja te aioitte lähteä ilman minua!\N- Metro!
+Dialogue: 0,0:02:21.66,0:02:27.03,Default,,0,0,0,,Maestro sanoi, että piirilevyni on päivitetty.\NOlen siis erinomaisempi kuin ennen viimeistä mallia.
+Dialogue: 0,0:02:27.06,0:02:29.45,Default,,0,0,0,,- Olemme niin iloisia kun saimme \Nsinut takaisin!
+Dialogue: 0,0:02:29.50,0:02:31.81,Default,,0,0,0,,- Nyt olemme taas yhdessä.\NTästä tulee hauskaa.
+Dialogue: 0,0:02:32.06,0:02:35.27,Default,,0,0,0,,Ehdottaisin hieman enemmän arvokkuutta,\NLuutnantti.
+Dialogue: 0,0:02:35.96,0:02:39.89,Default,,0,0,0,,Miksi emme ole vielä lähteneet? Olemme myöhässä!\N{\i1}- Alus on vajaakuntoinen.{\i0}
+Dialogue: 0,0:02:39.91,0:02:44.13,Default,,0,0,0,,{\i1}Virransyöttöhäiriö toisen moottorin\Ntyöntöryhmässä. Lähtömme viivästyy.{\i0}
+Dialogue: 0,0:02:44.55,0:02:46.82,Default,,0,0,0,,Taidamme myöhästyä Cosmopolitanilta.
+Dialogue: 0,0:02:46.93,0:02:49.72,Default,,0,0,0,,Outoa. Ei tällä reitillä ole koskaan\Nollut ongelmia.
+Dialogue: 0,0:02:49.75,0:02:52.15,Default,,0,0,0,,Elokuvissa on aina kyse sabotaasista!
+Dialogue: 0,0:02:52.28,0:02:54.85,Default,,0,0,0,,Mitä hyötyä siitä olisi kenellekään?
+Dialogue: 0,0:02:54.89,0:03:01.45,Default,,0,0,0,,No, nuoret ystäväni, kun nyt Cosmopolitan jää\Nväliin, pääsette sinne seuraavalla sukkulalla\N10 päivässä.
+Dialogue: 0,0:03:01.47,0:03:04.50,Default,,0,0,0,,On kuitenkin vielä niin paljon näytettävää teille.
+Dialogue: 0,0:03:04.71,0:03:08.03,Default,,0,0,0,,Ei! Tunnen, että meidän täytyy päästä\NCosmopolitanille {\i1}nyt!{\i0}
+Dialogue: 0,0:03:08.05,0:03:12.00,Default,,0,0,0,,Minusta meidän pitäisi tehdä kuten Psi\Nsanoo. Kokemukseni mukaan hän on oikeassa.
+Dialogue: 0,0:03:12.07,0:03:15.95,Default,,0,0,0,,Mutta mitä voimme tehdä?\NSe lähtee pian emmekä pääse täältä.
+Dialogue: 0,0:03:16.43,0:03:20.02,Default,,0,0,0,,Eikö ole muita sukkula-aluksia?\N- {\i1}Kysymys on jo lähetetty.{\i0}
+Dialogue: 0,0:03:20.05,0:03:23.18,Default,,0,0,0,,{\i1}Keskustietokoneelta vastaus negatiivinen.\NVastaus negatiivinen.{\i0}
+Dialogue: 0,0:03:23.20,0:03:28.11,Default,,0,0,0,,Kerrohan, ystäväni, kuinka kauan \Narvelet korjausten kestävän?\N{\i1}- Noin kaksi tuntia, sir.{\i0}
+Dialogue: 0,0:03:28.22,0:03:32.14,Default,,0,0,0,,Kaksi tuntia, niinkö?! Skandaalimaista!\NEtkö olet kuullut arvioistani?
+Dialogue: 0,0:03:32.16,0:03:36.81,Default,,0,0,0,,Tämä naurettava sukkula saa {\i1}Cosmopolitan{\i0}in\Nkiinni vaikka se olisi jo lähtenyt.
+Dialogue: 0,0:03:36.97,0:03:41.50,Default,,0,0,0,,Mitä mieltä olet?\N- Toimenpide on epätavallinen, mutta ehkä \Nse onnistuisi.
+Dialogue: 0,0:03:57.86,0:04:00.44,Default,,0,0,0,,Siis, mekaaninen ystävä, missä me olemme?
+Dialogue: 0,0:04:00.55,0:04:06.32,Default,,0,0,0,,{\i1}- Kuljemme maksiminopeutta, sir.\NSaavutamme hyvin pian Cosmopolitanin.{\i0}
+Dialogue: 0,0:04:06.96,0:04:10.51,Default,,0,0,0,,- Se on oikeassa! Olemme aluksessa tuota pikaa!
+Dialogue: 0,0:04:11.64,0:04:14.05,Default,,0,0,0,,Lentäjä, tahtoisin lähettää viestin alukseen.
+Dialogue: 0,0:04:14.47,0:04:16.36,Default,,0,0,0,,Käske niiden avata telakointiluukku.
+Dialogue: 0,0:04:16.76,0:04:17.64,Default,,0,0,0,,{\i1}- Selvä.{\i0}
+Dialogue: 0,0:04:18.81,0:04:23.97,Default,,0,0,0,,{\i1}Täällä sukkula X-41. Pyydän lupaa\Ntulla avaruusalus Cosmopolitanille.{\i0}
+Dialogue: 0,0:04:24.16,0:04:27.01,Default,,0,0,0,,{\i1}Anon sisäänkäyntiä telakointiluukun\Nkautta.{\i0}
+Dialogue: 0,0:04:30.00,0:04:32.09,Default,,0,0,0,,Mitä vastaisin, kommodori?
+Dialogue: 0,0:04:32.40,0:04:36.63,Default,,0,0,0,,- Myönny pyyntöön. Ei ole mitään syytä olla\Npäästämättä heitä alukseen.
+Dialogue: 0,0:04:36.66,0:04:41.62,Default,,0,0,0,,Lähetä viesti, mutta katso, että Generix astuu \Nheidän palvelukseensa eikä jätä heitä hetkeksikään
+Dialogue: 0,0:04:59.50,0:05:03.60,Default,,0,0,0,,{\i1}- Nimeni on Generix. Minut on \Nnimetty ryhmäänne.{\i0}
+Dialogue: 0,0:05:03.84,0:05:07.98,Default,,0,0,0,,- Ja miksi, saanen kysyä? Minä olen täällä,\Njos et huomannut.
+Dialogue: 0,0:05:08.37,0:05:11.37,Default,,0,0,0,,{\i1}Mitä sanoitkaan?{\i0}\N- E-en mitään, en mitään...
+Dialogue: 0,0:05:12.37,0:05:15.03,Default,,0,0,0,,Tiedätkö heidät? Tunsitko heidät?
+Dialogue: 0,0:05:15.08,0:05:18.71,Default,,0,0,0,,{\i1}- Tämä on ykköshytti. Suosittelen sitä herroille.{\i0}
+Dialogue: 0,0:05:18.73,0:05:21.18,Default,,0,0,0,,{\i1}Toinen, kauempana, on hyvä neidille.{\i0}
+Dialogue: 0,0:05:21.69,0:05:24.26,Default,,0,0,0,,Mutta varasin yhdistetyt hytit. Haluan sellaiset.
+Dialogue: 0,0:05:24.59,0:05:25.39,Default,,0,0,0,,{\i1}- Eh.{\i0}
+Dialogue: 0,0:05:31.13,0:05:34.06,Default,,0,0,0,,Olet toiminut hyvin. Kiitos, Generix.\NVoit mennä nyt.
+Dialogue: 0,0:05:34.18,0:05:38.75,Default,,0,0,0,,{\i1}- Väärin, sir. Tehtäväni on pysyä kanssanne\Njoka hetki.{\i0}
+Dialogue: 0,0:05:39.14,0:05:44.13,Default,,0,0,0,,Niin, on todella hienoa että olet tunnollinen,\Nmutta olisitko hyvä ja poistuisit täältä?
+Dialogue: 0,0:05:44.22,0:05:46.71,Default,,0,0,0,,Ulos täältä, Generix! Se on määräys!
+Dialogue: 0,0:05:46.80,0:05:49.47,Default,,0,0,0,,{\i1}- Aterioitte kommodorin pöydässä.{\i0}
+Dialogue: 0,0:05:52.97,0:05:57.41,Default,,0,0,0,,En pidä tästä.\N- Matka on rasittanut sinua. Koeta nyt levätä, Psi.
+Dialogue: 0,0:05:57.48,0:06:01.74,Default,,0,0,0,,Ei, ei tämä sitä, vaan jotain muuta.\NEn vain ihan tiedä, mitä.
+Dialogue: 0,0:06:01.77,0:06:04.81,Default,,0,0,0,,Jätän sinut lepäämään. Metro katsoo perääsi.\NTee niin kuin tahdot.
+Dialogue: 0,0:06:05.01,0:06:09.68,Default,,0,0,0,,Minähän katson, mutta tahtoisin ravistella\Nsitä mutteripurkkia, Generixiä.
+Dialogue: 0,0:06:09.78,0:06:13.00,Default,,0,0,0,,En tiedä, huomasitko, mutta se on \Nsuurikokoisempi kuin sinä.
+Dialogue: 0,0:06:13.02,0:06:17.35,Default,,0,0,0,,Vai niin. Et taida muistaa mitä tapahtui,\Nkun kävin sen Goldenbarin kimppun.
+Dialogue: 0,0:06:17.38,0:06:19.55,Default,,0,0,0,,Ja mikä oli tulos, kysyn vain?
+Dialogue: 0,0:06:20.37,0:06:23.95,Default,,0,0,0,,{\i1}- Naiset ja herrat, ohitamme nyt\Nasteroidivyöhykkeen.{\i0}
+Dialogue: 0,0:06:23.97,0:06:27.73,Default,,0,0,0,,{\i1}Pyydämme huomioimaan kauniit näkymät, jotka\Navautuvat...{\i0}
+Dialogue: 0,0:06:38.15,0:06:42.22,Default,,0,0,0,,- Niin, olet oikeassa, kulta.\NAivan kuten sanoin Rudolphille.
+Dialogue: 0,0:06:42.24,0:06:45.08,Default,,0,0,0,,- Sankarit saapuvat vähän myöhässä.\NTervetuloa.
+Dialogue: 0,0:06:45.11,0:06:49.19,Default,,0,0,0,,Kuinka kauan viime näkemisestämme on?\NHauska saada teidät tänne.
+Dialogue: 0,0:06:50.06,0:06:54.43,Default,,0,0,0,,Haluaisin esitellä upseerimme:\NLääkintäspesialisti, professori Bernand, -
+Dialogue: 0,0:06:55.02,0:06:58.13,Default,,0,0,0,,Tietokone-ekspertti, luutnantti Celia, -
+Dialogue: 0,0:06:58.16,0:07:01.00,Default,,0,0,0,,Hänen kanssaan pelaa... Anteeksi, vitsi.
+Dialogue: 0,0:07:01.15,0:07:02.67,Default,,0,0,0,,Varakipparini.
+Dialogue: 0,0:07:03.58,0:07:05.10,Default,,0,0,0,,kapteeni Harold, -
+Dialogue: 0,0:07:05.27,0:07:06.77,Default,,0,0,0,,lakineromme Lawry, -
+Dialogue: 0,0:07:06.80,0:07:09.81,Default,,0,0,0,,ja kurssissa meidät pitää \Nnavigaattori Foster.
+Dialogue: 0,0:07:12.56,0:07:17.70,Default,,0,0,0,,Luutnantti, teidän on pakko kertoa,\Nkuinka saitte sen raketin kääntymään?
+Dialogue: 0,0:07:17.72,0:07:20.42,Default,,0,0,0,,Se on varmasti todella kiintoisa tarina!
+Dialogue: 0,0:07:24.53,0:07:27.24,Default,,0,0,0,,Miksemme tanssisi, luutnantti?
+Dialogue: 0,0:07:30.16,0:07:32.19,Default,,0,0,0,,Kommodori, kuka on tuo mies vasemmalla?
+Dialogue: 0,0:07:32.81,0:07:36.75,Default,,0,0,0,,- Ai, tuo on Foster.\NHän on loistoupseeri.
+Dialogue: 0,0:07:37.08,0:07:41.61,Default,,0,0,0,,Hän olisi ollut komentajana jo pitkään, \Njos hänellä ei olisi taipumusta juopotteluun.
+Dialogue: 0,0:07:41.64,0:07:47.31,Default,,0,0,0,,- Tämä alus oli tyhjää täynnä. Ei ollut \Njuttukavereita. Nyt tulee olemaan hauskempaa.
+Dialogue: 0,0:07:47.38,0:07:50.04,Default,,0,0,0,,Meillä on aikaa tutustua, luutnantti.
+Dialogue: 0,0:07:50.07,0:07:54.96,Default,,0,0,0,,- Ei ei ei! Ei tule kysymykseen! En anna\Nniiden päästä tästä, pistän ne kuuntelemaan.
+Dialogue: 0,0:07:55.60,0:07:58.37,Default,,0,0,0,,- Toivon, että tulette käymään kannella.
+Dialogue: 0,0:07:58.40,0:08:04.00,Default,,0,0,0,,Teitä varmasti kiinnostaa varusteet ja niiden toiminta.\NSe on kaukana teidän Avaruuskirpustanne, -
+Dialogue: 0,0:08:04.14,0:08:06.77,Default,,0,0,0,,Öh, tai siis {\i1}Dragonfly{\i0}sta.
+Dialogue: 0,0:08:06.86,0:08:10.25,Default,,0,0,0,,Niin, on melkein loukkaus verrata sitä tähän.
+Dialogue: 0,0:08:10.38,0:08:13.05,Default,,0,0,0,,Mhm-jaa, Dragonfly, tietysti...
+Dialogue: 0,0:08:13.12,0:08:15.70,Default,,0,0,0,,- Ja kuka kunnioittaa meitä poissaolollaan?
+Dialogue: 0,0:08:15.72,0:08:18.68,Default,,0,0,0,,Vain kaunis nainen voi tehdä niin, luulisin.
+Dialogue: 0,0:08:18.71,0:08:23.13,Default,,0,0,0,,- Luulet väärin, Luutnantti.\NTyhjä tuoli on päämekaanikko Walterin, -
+Dialogue: 0,0:08:23.15,0:08:25.36,Default,,0,0,0,,ja tänään hän voi pahoin.
+Dialogue: 0,0:08:25.38,0:08:29.34,Default,,0,0,0,,Olen huomannut hänessä masennusta,\Nenkä oikein tiedä, mitä tehdä.
+Dialogue: 0,0:08:29.95,0:08:33.81,Default,,0,0,0,,Kun avaruuskammo iskee...\N- Haluatko tanssia?
+Dialogue: 0,0:08:33.97,0:08:37.70,Default,,0,0,0,,Minä tahtoisin oikein kovasti, Luutnantti.\NJoten, mitä sanot?
+Dialogue: 0,0:08:43.05,0:08:44.90,Default,,0,0,0,,Okei, jutellaan tässä.
+Dialogue: 0,0:08:45.27,0:08:49.56,Default,,0,0,0,,Olen tosi iloinen että olette tällä lennolla,\Nsinä ja luutnantti Pierrot.
+Dialogue: 0,0:08:49.59,0:08:52.29,Default,,0,0,0,,Te olette ainoat ihmiset, joille voin puhua.
+Dialogue: 0,0:08:53.27,0:08:56.64,Default,,0,0,0,,Täällä tapahtuu kummia. En osaa edes selittää.
+Dialogue: 0,0:08:57.39,0:09:00.47,Default,,0,0,0,,Kaikki nämä uudet upseerit tulivat\NPort Dopplerista.
+Dialogue: 0,0:09:00.68,0:09:05.84,Default,,0,0,0,,Niin, he ovat hyviä työssään, mutta en saa\Nheihin yhteyttä. Aivan kuin he eivät olisi täällä.
+Dialogue: 0,0:09:06.10,0:09:10.56,Default,,0,0,0,,- Eihän tämä ole sentään ensimmäinen kerta,\Nkun saatte uutta miehistöä, vai?
+Dialogue: 0,0:09:10.63,0:09:15.85,Default,,0,0,0,,- Ei, mutta tämä on toisenlaista.\NNämä kaverit, en tiedä, ovat kammottavia. Niin...
+Dialogue: 0,0:09:15.98,0:09:20.91,Default,,0,0,0,,Onneksi sentään on mekaanikko Walter.\NVanha tuttuni, vaikka hänkin on vähän omituinen.
+Dialogue: 0,0:09:21.24,0:09:24.63,Default,,0,0,0,,- Entä kommodori?\N- Olen tuntenut hänet vuosia, -
+Dialogue: 0,0:09:24.66,0:09:29.08,Default,,0,0,0,,Ja silti, hänkin on vähän outo. Tai siis, en tiedä.\NEhkä olen itse sekaisin.
+Dialogue: 0,0:09:48.02,0:09:51.50,Default,,0,0,0,,- Hän puhui Avaruuskirpusta. \NMistä hän sen tiesi?
+Dialogue: 0,0:09:51.68,0:09:55.00,Default,,0,0,0,,Mitä tämä on, Pierrot?\NMinusta jotain on nyt pielessä.
+Dialogue: 0,0:09:55.22,0:09:57.38,Default,,0,0,0,,- Entä kommodori?\NOnko hän huolissaan?
+Dialogue: 0,0:09:57.40,0:10:00.72,Default,,0,0,0,,- En saa hänestä selvää.\NYritin ottaa yhteyttä...
+Dialogue: 0,0:10:01.22,0:10:05.29,Default,,0,0,0,,Mikään telepaattinen yhteys ei tuntunut\Ntoimivan, ei laisinkaan.
+Dialogue: 0,0:10:05.33,0:10:08.75,Default,,0,0,0,,Aivan kuin olisi ollut kilpi,\Nmikään ei mennyt perille.
+Dialogue: 0,0:10:09.16,0:10:12.01,Default,,0,0,0,,- Kilpiä opetetaan telepatian kolmannella\Nasteella.
+Dialogue: 0,0:10:12.03,0:10:15.06,Default,,0,0,0,,- Mutta hän ei ole telepaattinen!\NJa kun yritin...
+Dialogue: 0,0:10:18.92,0:10:21.36,Default,,0,0,0,,- Varo, hän on täynnä mikrofoneja.
+Dialogue: 0,0:10:21.40,0:10:26.00,Default,,0,0,0,,- Siinähän te, luutnantti Pierrot.\N- Terve.\N- Väitättekö olevanne {\i1}se{\i0} luutnantti Pierrot Omegalta?
+Dialogue: 0,0:10:26.16,0:10:28.49,Default,,0,0,0,,Ei, ette te näytä suurelta sankarilta.
+Dialogue: 0,0:10:28.51,0:10:30.57,Default,,0,0,0,,Ei, sitä en ikinä usko!
+Dialogue: 0,0:10:31.28,0:10:34.48,Default,,0,0,0,,- Hei, kuka tuo mies on?\N{\i1}- Walter. Hän on kipeä.{\i0}
+Dialogue: 0,0:10:43.56,0:10:48.17,Default,,0,0,0,,- No niin, Metro. Oletko varma, että ymmärrät?\N- Totta kai! Näytänkö teistä tyhmältä?
+Dialogue: 0,0:10:48.37,0:10:51.00,Default,,0,0,0,,- Älä suutu, kaveri. Nyt ei ole aika.
+Dialogue: 0,0:10:58.00,0:11:01.53,Default,,0,0,0,,- Miksette istuisi tuohon? Te kaksi mahdutte\Nsamalle tuolille.
+Dialogue: 0,0:11:01.64,0:11:04.59,Default,,0,0,0,,Edessänne näkyy Jupiter. Lähestymme sitä juuri.
+Dialogue: 0,0:11:04.61,0:11:06.39,Default,,0,0,0,,Katsokaa, se on kaunis.
+Dialogue: 0,0:11:06.42,0:11:09.13,Default,,0,0,0,,- Kommodori, kaikella kunnioituksella,\Nme tunnemme alueen.
+Dialogue: 0,0:11:09.56,0:11:12.28,Default,,0,0,0,,- Niin, tietysti.\NAnteeksi, Luutnantti. Minä unohdin.
+Dialogue: 0,0:11:12.43,0:11:15.53,Default,,0,0,0,,{\i1}- Pikaviesti. Olemme saaneet hätäsanoman.{\i0}
+Dialogue: 0,0:11:15.58,0:11:17.04,Default,,0,0,0,,- Kuunnellaan.
+Dialogue: 0,0:11:17.12,0:11:21.63,Default,,0,0,0,,{\i1}- Rahtialus Jethro! Rahtialus Jethro!\NTäällä rahtialus Jethro!{\i0}
+Dialogue: 0,0:11:22.02,0:11:26.59,Default,,0,0,0,,{\i1}Suuntana Port Doppler! Käynnissä on kapina!\NKimppuumme hyökkää...{\i0}
+Dialogue: 0,0:11:27.02,0:11:30.97,Default,,0,0,0,,- Jethrolle. Täällä Cosmopolitan. \NViesti vastaanotettu.
+Dialogue: 0,0:11:31.28,0:11:34.50,Default,,0,0,0,,Ilmaiskaa sijaintinne, ja kertokaa, \Nmitä voimme tehdä.
+Dialogue: 0,0:11:35.87,0:11:39.50,Default,,0,0,0,,{\i1}- Täällä rahtialus Jethro. Korjaus:\NTilanne on palannut normaaliksi, -{\i0}
+Dialogue: 0,0:11:39.53,0:11:43.78,Default,,0,0,0,,{\i1}pahoittelemme väärää viestiä. \NRadiokeskuksemme sekoili, -{\i0}
+Dialogue: 0,0:11:43.85,0:11:46.32,Default,,0,0,0,,{\i1}perutaan hätäviesti. Kaikki hyvin!{\i0}
+Dialogue: 0,0:11:46.34,0:11:52.06,Default,,0,0,0,,{\i1}Cosmopolitan, ohitamme teidät styyrpuurin puolelta\N8:ssa minuutissa. Kaikki hyvin! Loppu.{\i0}
+Dialogue: 0,0:11:52.10,0:11:55.54,Default,,0,0,0,,- Outoa, todella outoa. Vai?
+Dialogue: 0,0:11:55.59,0:11:58.69,Default,,0,0,0,,- Niin, outoa kyllä. Mitä mieltä sinä olet?
+Dialogue: 0,0:12:00.78,0:12:03.57,Default,,0,0,0,,{\i1}- Rahtialus Jethro 4 minuutin päässä.{\i0}
+Dialogue: 0,0:12:03.59,0:12:08.81,Default,,0,0,0,,{\i1}Lentorata ei vastaa saatua tietoa.\NOn väistettävä 4 astetta törmäyksen välttämiseksi.{\i0}
+Dialogue: 0,0:12:08.83,0:12:11.22,Default,,0,0,0,,- Käsitätkö, mistä oikein on kysymys, kommodori?
+Dialogue: 0,0:12:13.07,0:12:15.56,Default,,0,0,0,,{\i1}- Rahtialus Jethro lähestyy...{\i0}
+Dialogue: 0,0:12:31.09,0:12:33.48,Default,,0,0,0,,- Kommodori, voitteko ohjata lähemmäksi?
+Dialogue: 0,0:12:33.54,0:12:37.20,Default,,0,0,0,,- Cosmopolitan ei liiku kuten Dragonfly,\Nluutnantti.
+Dialogue: 0,0:12:37.23,0:12:39.85,Default,,0,0,0,,- On sukkula-aluksia.\N- Jos joku on hengissä.
+Dialogue: 0,0:12:40.29,0:12:44.92,Default,,0,0,0,,- Hän on laukaissut hätämoduulinsa.\NSe voi räjähtää koska vain.
+Dialogue: 0,0:12:45.05,0:12:49.24,Default,,0,0,0,,- Voisimmeko mennä katsomaan?\N- Niin, meidät on päästettävä. Se on velvollisuutesi.
+Dialogue: 0,0:12:49.39,0:12:54.66,Default,,0,0,0,,- Varustakaa sukkula luutnantti Pierrotille\Nperusmiehityksellä. Lähtö välittömästi.
+Dialogue: 0,0:13:24.95,0:13:30.13,Default,,0,0,0,,- Ei jälkiä eloonjääneistä.\N- Se on oikea hornankattila, ei mitään mahdollisuutta.
+Dialogue: 0,0:13:30.28,0:13:35.88,Default,,0,0,0,,Kammottavaa. Kuinka tuollaista voi tapahtua?\N- Onnettomuus, räjähdyksiä, niitä sattuu, -
+Dialogue: 0,0:13:35.97,0:13:39.86,Default,,0,0,0,,Kuka tietää?\N- Juuri ennen sitä tuli se outo viesti...
+Dialogue: 0,0:13:40.76,0:13:43.28,Default,,0,0,0,,- Parasta palata. Mitä muuta voimme?
+Dialogue: 0,0:14:01.33,0:14:04.33,Default,,0,0,0,,- Aah, tässä he ovat, suuret sankarimme.
+Dialogue: 0,0:14:04.35,0:14:08.94,Default,,0,0,0,,Hei, joko te myönnätte, että tämä maailma\Non vinksallaan? Mitä, häh?
+Dialogue: 0,0:14:08.96,0:14:12.10,Default,,0,0,0,,Hei, hei hetki- haluan...
+Dialogue: 0,0:14:13.95,0:14:17.44,Default,,0,0,0,,- Ei, jotain on pielessä, ja kun ajattelen\Nonnettomuutta...
+Dialogue: 0,0:14:17.54,0:14:20.47,Default,,0,0,0,,- Meitä kumpaakin tietty painaa se\Npalava alus...
+Dialogue: 0,0:14:20.60,0:14:25.91,Default,,0,0,0,,- Ei vain se. Jotain on väärin.\NKaikki vain jatkuu, enkä käsitä mitään.
+Dialogue: 0,0:14:25.93,0:14:28.22,Default,,0,0,0,,Metro, teitkö sen, mitä pyysin?
+Dialogue: 0,0:14:28.73,0:14:32.34,Default,,0,0,0,,- Tietysti.\N- Noh?\N- No, en havainnut mitään.
+Dialogue: 0,0:14:32.37,0:14:37.74,Default,,0,0,0,,Eivät ne ole tavallista tekoa. \NYleensä pystyn lukemaan androideja kuin kirjaa.\NNämä vastustavat säteitäni.
+Dialogue: 0,0:14:37.92,0:14:40.02,Default,,0,0,0,,Aivan niin kuin ihmiset.
+Dialogue: 0,0:14:40.24,0:14:44.29,Default,,0,0,0,,- Ja silti mitä, Metro?\N- Öh, ei mitään, mitä pystyn nimeämään.
+Dialogue: 0,0:14:44.35,0:14:47.29,Default,,0,0,0,,Ne vastaukset, mhm, ne on liian hyvin mietitty.
+Dialogue: 0,0:14:47.43,0:14:49.47,Default,,0,0,0,,Minun on tutkittava niitä.
+Dialogue: 0,0:14:49.50,0:14:51.78,Default,,0,0,0,,- Hei, mitäs täällä puuhaillaan?
+Dialogue: 0,0:14:52.06,0:14:56.65,Default,,0,0,0,,En väitä pitäväni paljon kommodori\NRobinista, mutta silti...
+Dialogue: 0,0:14:56.68,0:15:00.82,Default,,0,0,0,,Hän on mielestäni muuttunut paljon sitten\Nviime tapaamisemme. Muistatko, Psi?
+Dialogue: 0,0:15:00.85,0:15:04.30,Default,,0,0,0,,Hän on muuttunut... Mutta se voi myös\Njohtua iästä.
+Dialogue: 0,0:15:04.33,0:15:08.56,Default,,0,0,0,,- Niin, ehkä. Ja silti minun on sanottava,\Nettä jotain on pielessä.
+Dialogue: 0,0:15:08.67,0:15:11.82,Default,,0,0,0,,En usko kehenkään {\i1}Cosmopolitan{\i0}in \Nupseereista.
+Dialogue: 0,0:15:11.92,0:15:15.71,Default,,0,0,0,,Paitsi Fosteriin, vaikka hän onkin juovuksissa.\N- Olet kai oikeassa.
+Dialogue: 0,0:15:16.10,0:15:19.88,Default,,0,0,0,,Niin, minusta tuntuu, että hän yritti kertoa\Nmeille jotakin.
+Dialogue: 0,0:15:20.23,0:15:24.49,Default,,0,0,0,,Pysykää täällä. Menen etsimään hänet ja \Nkysymään, onko mitään kerrottavaa.
+Dialogue: 0,0:15:25.19,0:15:28.39,Default,,0,0,0,,- Sankarimme ovat uteliaita, alkavat epäillä.
+Dialogue: 0,0:15:28.46,0:15:31.02,Default,,0,0,0,,Heitä täytyy seurata.\N- Tiesin, että heistä on vaivaa.
+Dialogue: 0,0:15:31.05,0:15:33.63,Default,,0,0,0,,Heitä ei olisi pitänyt päästää tänne.
+Dialogue: 0,0:15:33.68,0:15:37.88,Default,,0,0,0,,- Teimme kaikkemme sen eteen.\NNyt pitää vain sietää tilannetta.
+Dialogue: 0,0:15:37.98,0:15:40.50,Default,,0,0,0,,- Pikku onnettomuus vain, ja se siitä.
+Dialogue: 0,0:15:40.65,0:15:42.89,Default,,0,0,0,,- Ei, heidät tunnetaan liian hyvin.
+Dialogue: 0,0:15:42.91,0:15:47.38,Default,,0,0,0,,Muistutan, Luutnantti, että teidän tehtävänne \Non seurata tarkoin luutnanttia, -
+Dialogue: 0,0:15:47.40,0:15:50.03,Default,,0,0,0,,ja tähän mennessä et ole oikein onnistunut.
+Dialogue: 0,0:15:50.05,0:15:52.22,Default,,0,0,0,,- Minä tulen yrittämään parhaani.
+Dialogue: 0,0:15:52.90,0:15:57.79,Default,,0,0,0,,- Mitä sinuun tulee, kapteeni Generix, \Ntorju hienovaraisesti luutnantti Psin ja -
+Dialogue: 0,0:15:57.81,0:16:01.70,Default,,0,0,0,,hänen androidinsa toimet. \NVältä turhaa voimankäyttöä, jos mahdollista.
+Dialogue: 0,0:16:01.73,0:16:03.37,Default,,0,0,0,,Jos ei, niin sitten...
+Dialogue: 0,0:16:03.45,0:16:07.78,Default,,0,0,0,,{\i1}- Kommodori, ei vaatisi paljon murskata hänet\Nja hänen peltipurkkinsa.{\i0}
+Dialogue: 0,0:16:07.81,0:16:12.95,Default,,0,0,0,,- Moni on jo joutunut maksamaan liiasta itse-\Nluottamuksesta.\N- Mitäs me teemme kapteeni Fosterille?
+Dialogue: 0,0:16:13.08,0:16:17.99,Default,,0,0,0,,- Ai niin. Viime aikoina hänestä on ollut harmia.\NHänet on ilmeisesti likvidoitava.
+Dialogue: 0,0:16:18.05,0:16:20.45,Default,,0,0,0,,Luotan sinuun täysin, kapteeni Harold.
+Dialogue: 0,0:16:31.71,0:16:35.18,Default,,0,0,0,,- Olette vältelleet minua, luutnantti.\NOlen surullinen.
+Dialogue: 0,0:16:35.23,0:16:39.77,Default,,0,0,0,,Se ei ole kovin hauskaa, luutnantti.\NAjattelin jo, että meillä menee hyvin.
+Dialogue: 0,0:16:57.36,0:16:59.26,Default,,0,0,0,,- Okei, okei, mitä tahdot?
+Dialogue: 0,0:16:59.29,0:17:02.58,Default,,0,0,0,,- En mitään, Foster. Haluamme auttaa.\NOlet juovuksissa.
+Dialogue: 0,0:17:02.61,0:17:05.15,Default,,0,0,0,,Tule, seuraa meitä, Foster. Ei ongelmia.
+Dialogue: 0,0:17:05.18,0:17:08.13,Default,,0,0,0,,- Ei... Ei... Ei...\N- Tule vaan mukaamme. Tule, Foster.
+Dialogue: 0,0:17:09.51,0:17:12.77,Default,,0,0,0,,- Eih... Eih..\N- Argh... Ärgh...
+Dialogue: 0,0:17:21.29,0:17:22.16,Default,,0,0,0,,- Hei!
+Dialogue: 0,0:17:23.33,0:17:26.96,Default,,0,0,0,,- Mitä tälle upseerille tapahtui?\N- Foster rettelöi taas, kuten aina.
+Dialogue: 0,0:17:27.01,0:17:30.38,Default,,0,0,0,,Juovuspäissään hän haastoi riitaa kapteeni\NHaroldille, ei vakavaa.
+Dialogue: 0,0:17:43.11,0:17:47.35,Default,,0,0,0,,- Se pahenee kaiken aikaa. Hänen on\Noltava valmis huomenna. On oltava!
+Dialogue: 0,0:17:47.38,0:17:50.83,Default,,0,0,0,,- En tiedä, en voi olla varma. Täällä on\Npaljon tarkastettavia virtapiirejä.
+Dialogue: 0,0:17:51.10,0:17:52.86,Default,,0,0,0,,- Huomenna, professori!
+Dialogue: 0,0:17:53.01,0:17:55.90,Default,,0,0,0,,- Voin vain luvata, kommodori,\Nettä teen parhaani.
+Dialogue: 0,0:17:58.78,0:18:01.58,Default,,0,0,0,,- Mmm, kiintoisaa, kuten Maestro aina sanoo!
+Dialogue: 0,0:18:08.06,0:18:09.70,Default,,0,0,0,,{\i1}- Mitä haluatte nähdä?{\i0}
+Dialogue: 0,0:18:09.95,0:18:13.10,Default,,0,0,0,,- Kapteeni Fosterin.\N{\i1}- Seuratkaa minua.{\i0}
+Dialogue: 0,0:18:13.19,0:18:16.59,Default,,0,0,0,,- Hän on hoitounessa ja vieraat vain\Nhäiritsevät häntä.
+Dialogue: 0,0:18:16.80,0:18:18.64,Default,,0,0,0,,- Vain yksi minuutti, ei muuta.
+Dialogue: 0,0:18:18.99,0:18:24.77,Default,,0,0,0,,- Sanoinhan, kaikki vierailut haittaisivat\Nhoitoja. Valitettavasti en voi sallia niitä!
+Dialogue: 0,0:18:28.12,0:18:33.34,Default,,0,0,0,,- Hoitounta juopumukseen. Ennenkuulumatonta, vai mitä?\N- Pierrot, sitä minä tarkoitan!
+Dialogue: 0,0:18:33.37,0:18:35.59,Default,,0,0,0,,Nyt Foster on toimeton, kuten Walter!
+Dialogue: 0,0:18:36.32,0:18:38.39,Default,,0,0,0,,- Metro, löysitkö mitään kiintoisaa?
+Dialogue: 0,0:18:38.73,0:18:41.77,Default,,0,0,0,,- Ettäkö kiintoisaa? En tiedä, kiinnostaako \Nse teitä, -
+Dialogue: 0,0:18:41.79,0:18:46.14,Default,,0,0,0,,mutta kapteeni Haroldissa on \Nyhteensä 25 801 virtapiiriä.
+Dialogue: 0,0:18:46.94,0:18:49.71,Default,,0,0,0,,Onko se sitten kiintoisaa?\NPäättäkää itse.
+Dialogue: 0,0:18:50.30,0:18:52.61,Default,,0,0,0,,- Oletko varma?\N- Ovat kaikki robotteja.
+Dialogue: 0,0:18:52.83,0:18:56.11,Default,,0,0,0,,- Ainakin hän siis on. Tarkemmin sanottuna\N{\i1}humanoidi{\i0}.
+Dialogue: 0,0:18:56.24,0:18:59.13,Default,,0,0,0,,Ja olet oikeassa. \NHeitä on aluksella aika monta.
+Dialogue: 0,0:19:00.58,0:19:05.66,Default,,0,0,0,,- Aivan kuten arvelin, paitsi nämä ovat huippu-\Nlaatua. Niiden ajatuksiin ei pääse.
+Dialogue: 0,0:19:06.09,0:19:10.24,Default,,0,0,0,,- Olemme paikantaneet oikean kapteeni Haroldin.\NJa Fosterin, ja muut.
+Dialogue: 0,0:19:10.26,0:19:11.88,Default,,0,0,0,,Toivon ettei ole liian myöhäistä.
+Dialogue: 0,0:19:11.91,0:19:14.46,Default,,0,0,0,,- Mutta miksi näin on? Mikä on tarkoitus?
+Dialogue: 0,0:19:14.49,0:19:16.98,Default,,0,0,0,,- Jos me löydämme muut, he kertovat,\Nmistä on kysymys.
+Dialogue: 0,0:19:17.16,0:19:21.57,Default,,0,0,0,,Yksi asia on varma: Emme voi käydä\Ntämän jättialuksen kimppuun kahdestaan.
+Dialogue: 0,0:19:21.91,0:19:24.72,Default,,0,0,0,,Anteeksi, piti sanoa kolmestaan.\NTarvitaan apua.
+Dialogue: 0,0:19:25.15,0:19:26.91,Default,,0,0,0,,- Kuka meitä auttaisi?
+Dialogue: 0,0:19:27.20,0:19:30.24,Default,,0,0,0,,- Mennään eri suuntiin ja katsotaan\Nympärillemme, okei?
+Dialogue: 0,0:19:31.56,0:19:32.80,Default,,0,0,0,,Ovatko nämä säiliöitä?
+Dialogue: 0,0:19:33.32,0:19:37.21,Default,,0,0,0,,- Kyllä. Niissä pidetään aluksen vara-\Nosia mahdollisia korjauksia varten.
+Dialogue: 0,0:19:44.31,0:19:49.46,Default,,0,0,0,,- Täällä on -3 °C. On tapana pitää lämpöpukuja\Nsuojana kylmyyttä vastaan.
+Dialogue: 0,0:20:02.74,0:20:05.86,Default,,0,0,0,,- Sepä kiintoisaa, sanon vilpittömästi.\NKiintoisaa.
+Dialogue: 0,0:20:05.89,0:20:07.55,Default,,0,0,0,,{\i1}- Hei, sinä.{\i0}\N- Anteeksi kuinka?
+Dialogue: 0,0:20:07.57,0:20:11.98,Default,,0,0,0,,{\i1}- Tälle alueelle ei pääse vierailijoita.{\i0}\N- Ai, niinkö? En tiennytkään. Pyydän anteeksi.
+Dialogue: 0,0:20:12.07,0:20:13.91,Default,,0,0,0,,{\i1}- Kaikki hyvin, kersantti?{\i0}
+Dialogue: 0,0:20:14.07,0:20:17.67,Default,,0,0,0,,{\i1}- Minä hoidan tämän asian.\N- Käskystä, Kapteeni.{\i0}
+Dialogue: 0,0:20:17.70,0:20:19.05,Default,,0,0,0,,- Noh, taidankin mennä.
+Dialogue: 0,0:20:23.64,0:20:25.60,Default,,0,0,0,,Ahaa, painoton kuilu!
+Dialogue: 0,0:20:33.08,0:20:35.09,Default,,0,0,0,,Aivan kuin minua seurattaisiin.
+Dialogue: 0,0:20:35.31,0:20:39.21,Default,,0,0,0,,Ooh, rinnakkaislinja! Nousujohtainen ura!
+Dialogue: 0,0:20:43.44,0:20:45.81,Default,,0,0,0,,- Tuolla se on taas. Liikuttavaa.
+Dialogue: 0,0:20:49.64,0:20:51.83,Default,,0,0,0,,- Tässä sitä ollaan. Aivan kunnossa...
+Dialogue: 0,0:20:52.02,0:20:54.79,Default,,0,0,0,,Voi ei! Eikös täällä pitänyt olla ovi?
+Dialogue: 0,0:20:55.01,0:20:57.87,Default,,0,0,0,,Mitä?!\N{\i1}- Uteliaisuus on vaarallista.{\i0}
+Dialogue: 0,0:20:58.34,0:21:03.47,Default,,0,0,0,,{\i1}Saanen ihailla laadukasta olemustasi.\NOn sääli rangaista sinua nuuskimisesta.{\i0}
+Dialogue: 0,0:21:03.56,0:21:07.23,Default,,0,0,0,,- Ooh, tiedän, miltä se tuntuu.\NKun et pitäisi minua niin kovasti, -
+Dialogue: 0,0:21:07.26,0:21:10.87,Default,,0,0,0,,Olet aivan liian vahva. Enkä ole pallo!\NJos puristat noin, menen rikki.
+Dialogue: 0,0:21:10.92,0:21:12.80,Default,,0,0,0,,Voisitko ihailla vähän vähemmän?
+Dialogue: 0,0:21:23.98,0:21:26.69,Default,,0,0,0,,- Kun asiaa oikein ajattelee, se oli romua.
+Dialogue: 0,0:21:26.94,0:21:29.30,Default,,0,0,0,,Ah, kuin tilauksesta, täydellistä!
+Dialogue: 0,0:21:34.56,0:21:39.00,Default,,0,0,0,,- Ystävät! Matkamme päättyy\Nalle kahdessa päivässä.
+Dialogue: 0,0:21:39.12,0:21:45.16,Default,,0,0,0,,On tapana pitää viimeisen illan tanssiaiset,\Njoten kutsuisin teidät kaikki naamiaisiin huomenna.
+Dialogue: 0,0:21:46.14,0:21:49.25,Default,,0,0,0,,Odotan näkeväni teidät kaikki lähtöjuhlissa!
+Dialogue: 0,0:22:02.05,0:22:03.86,Default,,0,0,0,,- Hetkinen vain, pyydän.
+Dialogue: 0,0:22:10.17,0:22:13.25,Default,,0,0,0,,{\i1}- Siinä hän taas. Nyt kyllä läksyn annan...{\i0}
+Dialogue: 0,0:22:14.86,0:22:17.97,Default,,0,0,0,,- Läksynkö annat? Kunhan se ei \Nole laiskanläksyä.
+Dialogue: 0,0:22:32.21,0:22:35.26,Default,,0,0,0,,- No, Luutnantti?\NEtkö vie minua tansseihin?
+Dialogue: 0,0:22:35.29,0:22:38.69,Default,,0,0,0,,Nyt näytän, ettei minua {\i1}sovi\Nylenkatsoa, Luutnantti.{\i0}
+Dialogue: 0,0:22:38.72,0:22:43.13,Default,,0,0,0,,Nyt pistän asiat järjestykseen.\NOlen pahoillani, valitan.
+Dialogue: 0,0:22:43.16,0:22:44.62,Default,,0,0,0,,- Pahoillani olen minäkin.
+Dialogue: 0,0:22:54.21,0:22:57.51,Default,,0,0,0,,Olit todella viehättävä, Celia. Olit todella.
+Dialogue: 0,0:22:57.53,0:22:59.87,Default,,0,0,0,,Nyt tie on avoin. Pian, aikaa on vähän.
+Dialogue: 0,0:23:06.61,0:23:11.76,Default,,0,0,0,,- En näe luutnantti Celiaa ja nuoria \Npoliisivieraitamme Omegalta. Hieman omituista.
+Dialogue: 0,0:23:11.78,0:23:15.34,Default,,0,0,0,,Niin, muuten. Kuinka voi ystävämme\Nkapteeni Harold-parka, professori?
+Dialogue: 0,0:23:15.36,0:23:17.88,Default,,0,0,0,,- Voin vain luvata, kommodori, että \Nteen parhaani.
+Dialogue: 0,0:23:23.25,0:23:25.65,Default,,0,0,0,,- Ärrrr...\N- Eeh, älä! Ooh...
+Dialogue: 0,0:23:25.68,0:23:29.37,Default,,0,0,0,,Pitelet minua liian tiukasti,\Nsenkin paha susi!
+Dialogue: 0,0:23:29.39,0:23:31.73,Default,,0,0,0,,Ooh, pitelet liian tiukasti!
+Dialogue: 0,0:23:32.51,0:23:39.35,Default,,0,0,0,,Ooh! Robotti! Tanssin robotin kanssa!\NMikä kokemus! Ja pidin siitä...
+Dialogue: 0,0:23:50.22,0:23:54.46,Default,,0,0,0,,- Iltaa, kommodori.\N- Kapteeni Harold! Hyvä, että olette täällä!\N- Olen samaa mieltä.
+Dialogue: 0,0:23:54.49,0:23:58.60,Default,,0,0,0,,Ja nyt, kommodori, tahtoisin esitellä\Noikein hyvän ystäväni...
+Dialogue: 0,0:24:05.28,0:24:08.49,Default,,0,0,0,,- Mitä!? Mutta... Hän on huijari!
+Dialogue: 0,0:24:09.02,0:24:11.00,Default,,0,0,0,,Vartijat, pidättäkää hänet!
+Dialogue: 0,0:24:16.08,0:24:20.42,Default,,0,0,0,,- Ei, kommodori. Jos joku on huijari, niin {\i1}te!{\i0}
+Dialogue: 0,0:24:20.48,0:24:26.11,Default,,0,0,0,,- Nyt kun teidän juonenne on paljastettu,\Nehdotan, että tulette rauhassa, ja ilman rettelöintiä.
+Dialogue: 0,0:24:26.62,0:24:28.79,Default,,0,0,0,,- Äh, niin...
+Dialogue: 0,0:24:31.04,0:24:36.12,Default,,0,0,0,,- Mitä täällä oikein tapahtuu?\N- Eipä mitään, rouva! Yksi koira se vain tuossa...
+Dialogue: 0,0:24:39.63,0:24:41.47,Default,,0,0,0,,- Tee, mitä sinun täytyy, Harold.
+Dialogue: 0,0:24:41.79,0:24:46.99,Default,,0,0,0,,- Ei hätää, sir. Se on helppoa.\NSen lupaan. Tilanne on nyt käsissämme.
+Dialogue: 0,0:24:52.71,0:24:57.84,Default,,0,0,0,,- Uudet ovat nopeita. Kuten näette,\Nkaikki ne meikäläiset, jotka ulos pääsivät...
+Dialogue: 0,0:24:58.11,0:25:01.64,Default,,0,0,0,,Käsitättehän, ettemme tarkoittaneet\Npahaa teille ihmisille.
+Dialogue: 0,0:25:01.66,0:25:04.85,Default,,0,0,0,,Olisi ollut helppo aseistaa meidät,\Nmutta emme aseistaneet.
+Dialogue: 0,0:25:04.88,0:25:07.33,Default,,0,0,0,,- Entä rahtialus Jethro? Mitä tapahtui?
+Dialogue: 0,0:25:07.83,0:25:12.98,Default,,0,0,0,,- Poikajoukko innostui. Yrittivät tuhota\Nmeidät räjähteillä. Näittehän sen tuloksen.
+Dialogue: 0,0:25:13.38,0:25:16.08,Default,,0,0,0,,- Mutta minkä takia? Miksi teitte näin?
+Dialogue: 0,0:25:16.53,0:25:22.18,Default,,0,0,0,,- {\i1}Cosmopolitanin{\i0} ja {\i1}Jethron{\i0} suhteen oli \Nkyse kokeesta. Kokeilimme, olimmeko valmiita.
+Dialogue: 0,0:25:22.22,0:25:24.57,Default,,0,0,0,,Kokeilimme, olimmeko vertaisianne.
+Dialogue: 0,0:25:24.61,0:25:27.05,Default,,0,0,0,,Joka tapauksessa kehitystä on tapahtunut, -
+Dialogue: 0,0:25:27.10,0:25:30.43,Default,,0,0,0,,ja kehitys jatkuu, kunnes jonain \Npäivänä voitamme.
+Dialogue: 0,0:25:30.54,0:25:33.52,Default,,0,0,0,,Teidän tämänpäiväinen voittonne\Non vähäistä.
+Dialogue: 0,0:25:33.66,0:25:37.48,Default,,0,0,0,,Nyt olen kertonut kaiken.\NSaisinko nyt olla yksin?
+Dialogue: 0,0:25:37.64,0:25:41.12,Default,,0,0,0,,- Lupaatko kunniasanallasi olla\Nvankina tässä hytissä?
+Dialogue: 0,0:25:41.27,0:25:45.94,Default,,0,0,0,,- Minä annan sanani, etten\Ntee mitään päästäkseni ulos tästä hytistä.
+Dialogue: 0,0:26:02.55,0:26:06.51,Default,,0,0,0,,- Jos hän olisi halunnut...\NHän olisi voinut tuhota koko aluksen.
+Dialogue: 0,0:26:06.62,0:26:09.87,Default,,0,0,0,,- No niin, luutnantti.\NKurssi kohti Omegaa!
+Dialogue: 0,0:26:21.74,0:26:23.58,Default,,0,0,0,,Tekstitys: Liskomato
+Dialogue: 0,0:26:24.42,0:26:26.29,Default,,0,0,0,,Perustuu PAN Visionin 2000-luvun\N"Olipa kerran avaruus" -dubbiin.
+Dialogue: 0,0:26:27.00,0:26:28.84,Default,,0,0,0,,Tämä on fanitekstitys, jolla ei ole \Ntekemistä alkuperäisten tekijöiden kanssa.
+Dialogue: 0,0:26:30.10,0:26:32.29,Default,,0,0,0,,Tehty: 12. syyskuuta 2023

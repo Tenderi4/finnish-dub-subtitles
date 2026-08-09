@@ -1,0 +1,323 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 720
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0.0,0,1,1,1,2,9,9,10,1
+Style: Lyrics,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,-1,0,0,100,100,0.0,0,3,1,1,2,9,9,10,1
+Style: Titles,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0.0,0,1,1,1,2,9,9,10,1
+Style: Credits,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0.0,0,3,1,1,2,9,9,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.39,0:00:12.36,Credits,,0,0,0,,PROCIDIS presents
+Dialogue: 0,0:00:18.84,0:00:21.17,Credits,,0,0,0,,In collaboration with:
+Dialogue: 0,0:00:40.42,0:00:43.93,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:00:47.11,0:00:50.79,Credits,,0,0,0,,Script and Dialogue: Albert Barillé
+Dialogue: 0,0:00:52.49,0:00:54.50,Credits,,0,0,0,,Graphical Design:\NJean Barbaud
+Dialogue: 0,0:00:54.80,0:00:56.69,Credits,,0,0,0,,Environment and Settings:\NPhilippe Bouchet (Manchu)\NAfrula Hadjiyanakis
+Dialogue: 0,0:01:00.07,0:01:03.65,Credits,,0,0,0,,Music: Michel Legrand
+Dialogue: 0,0:01:04.42,0:01:07.01,Credits,,0,0,0,,Arrangement: Armand Midgiani
+Dialogue: 0,0:01:12.38,0:01:16.78,Credits,,0,0,0,,Song: Once upon a Time... Space\NSinger: Virginia Vee (eng.) / Jean-Pierre Savelli (fr.)\NLyrics: Albert Barillé
+Dialogue: 0,0:01:23.25,0:01:26.36,Credits,,0,0,0,,Artistic Direction:\NRené Borg
+Dialogue: 0,0:01:28.72,0:01:32.15,Credits,,0,0,0,,Concept and Planning:\NAlbert Barillé
+Dialogue: 0,0:01:44.21,0:01:48.39,Default,,0,0,0,,Episode 3: The Green Planet
+Dialogue: 0,0:02:05.55,0:02:07.15,Default,,0,0,0,,- Look, what do you think of that?
+Dialogue: 0,0:02:07.43,0:02:10.17,Default,,0,0,0,,- I don't know, Commander.\NI'll report to the computer.
+Dialogue: 0,0:02:15.93,0:02:17.99,Default,,0,0,0,,- Those are Cassiopeia's fighters.
+Dialogue: 0,0:02:20.00,0:02:22.69,Default,,0,0,0,,- They're hailing us, Commander.\NA bit unusual.
+Dialogue: 0,0:02:28.09,0:02:30.27,Default,,0,0,0,,- They aren't hailing us,\Nthey're firing at us!
+Dialogue: 0,0:02:34.04,0:02:36.52,Default,,0,0,0,,- Contact Omega's control base immediately!
+Dialogue: 0,0:02:39.60,0:02:41.87,Default,,0,0,0,,- Commander, what do we do\Nif they come back?
+Dialogue: 0,0:02:43.14,0:02:45.90,Default,,0,0,0,,{\i1}- This is Colonel Pierre, Omega's control room, \NI'm listening.{\i0}
+Dialogue: 0,0:02:47.04,0:02:51.34,Default,,0,0,0,,- This is {\i1}Bluebird{\i0}. Cassiopeia's fighters\Nopened fire. Asking for instructions, over.
+Dialogue: 0,0:02:52.21,0:02:54.64,Default,,0,0,0,,- Try to win time.\NFire warning shots, –
+Dialogue: 0,0:02:54.71,0:02:57.29,Default,,0,0,0,,and {\i1}only{\i0} warnings, no contact, understand?
+Dialogue: 0,0:02:57.45,0:03:00.83,Default,,0,0,0,,No hostilities, stay on contact,\Nreport regularly.
+Dialogue: 0,0:03:00.88,0:03:02.94,Default,,0,0,0,,Contact General Grouchy immediatly.
+Dialogue: 0,0:03:03.03,0:03:06.10,Default,,0,0,0,,{\i1}- What?{\i0}\N- General, two of your fighters are attacking –
+Dialogue: 0,0:03:06.17,0:03:09.45,Default,,0,0,0,,our {\i1}Bluebird{\i0} cruiser\Nthat was on routine patrol.
+Dialogue: 0,0:03:09.61,0:03:14.19,Default,,0,0,0,,Order your ships to withdraw\N{\i1}immediately{\i0}. Out.
+Dialogue: 0,0:03:14.94,0:03:18.26,Default,,0,0,0,,{\i1}{\b1}Idiots!{\b0}{\i0} What are you doing?
+Dialogue: 0,0:03:18.33,0:03:21.90,Default,,0,0,0,,Stop it immediately!\NReturn back to base NOW!
+Dialogue: 0,0:03:38.23,0:03:41.03,Default,,0,0,0,,- They claim that {\i1}Bluebird{\i0} didn't identify itself.
+Dialogue: 0,0:03:41.56,0:03:45.07,Default,,0,0,0,,Almost like nowadays the Pegasus\Nconstellation is full of Sunday drivers.
+Dialogue: 0,0:03:45.14,0:03:48.18,Default,,0,0,0,,- I know but calm down.\NIt doesn't help to get mad about this.
+Dialogue: 0,0:03:48.26,0:03:49.47,Default,,0,0,0,,- Easily said than done.
+Dialogue: 0,0:03:49.57,0:03:52.99,Default,,0,0,0,,I won't allow my ships to be shot at like ducks.\N- My instructions are clear.
+Dialogue: 0,0:03:53.10,0:03:56.16,Default,,0,0,0,,Avoid confrontations with\NCassiopeia at all costs.
+Dialogue: 0,0:03:56.48,0:04:00.30,Default,,0,0,0,,- But these aren't accidents.\NThere's something buried in all of this.
+Dialogue: 0,0:04:00.65,0:04:03.94,Default,,0,0,0,,General Grouchy desires\Nthe worlds of Pegasus.
+Dialogue: 0,0:04:04.13,0:04:07.48,Default,,0,0,0,,Maybe he will just take them over\Nand then tell the Confederacy he owns them.
+Dialogue: 0,0:04:07.69,0:04:10.88,Default,,0,0,0,,It must be stopped!\N- No Pierre, not into question!
+Dialogue: 0,0:04:11.08,0:04:15.05,Default,,0,0,0,,From Cassiopeia and Cepheus he can observe \Nover the Cygnus, Lacerta, Ursa Minor –
+Dialogue: 0,0:04:15.13,0:04:16.72,Default,,0,0,0,,and Draco constellations.
+Dialogue: 0,0:04:16.81,0:04:19.50,Default,,0,0,0,,I have admit, a large chunk of the heavens.
+Dialogue: 0,0:04:19.54,0:04:24.46,Default,,0,0,0,,Impossible to patrol. That's why I'm certain \Nthat the only good tactic is appeasement.
+Dialogue: 0,0:04:24.53,0:04:25.91,Default,,0,0,0,,We cannot threaten anyone.
+Dialogue: 0,0:04:25.93,0:04:29.92,Default,,0,0,0,,Appeasement? Since when has\Nthat been a strategic practice?
+Dialogue: 0,0:04:29.99,0:04:32.84,Default,,0,0,0,,On Pegasus's direction we shall\Nkeep a restrained presence.
+Dialogue: 0,0:04:32.97,0:04:36.27,Default,,0,0,0,,We will avoid provocation\Nand wait for the right moment.
+Dialogue: 0,0:04:36.60,0:04:42.56,Default,,0,0,0,,In the meantime, we can focus our surveillance\Nforces especially on the sensitive frontiers of Andromeda.
+Dialogue: 0,0:04:58.15,0:05:00.89,Default,,0,0,0,,{\i1}- A strategy of restrained presence?{\i0}\NExactly, boss.
+Dialogue: 0,0:05:00.92,0:05:03.33,Default,,0,0,0,,{\i1}- On the direction of Pegasus? Don't make me laugh.{\i0}\NMe?
+Dialogue: 0,0:05:03.61,0:05:06.02,Default,,0,0,0,,{\i1}- We wait for the right moment, get it?{\i0}
+Dialogue: 0,0:05:06.10,0:05:09.57,Default,,0,0,0,,{\i1}Time is on our side. Listen,\Nwe've got stuff to do in Andromeda.{\i0}
+Dialogue: 0,0:05:09.62,0:05:11.18,Default,,0,0,0,,{\i1}Alright, here's your orders.{\i0}
+Dialogue: 0,0:05:11.37,0:05:15.41,Default,,0,0,0,,{\i1}Long-range cruiser ship Nautilus\Nis arriving from Cassiopeia.{\i0}
+Dialogue: 0,0:05:17.04,0:05:19.70,Default,,0,0,0,,{\i1}Flight is on schedule.{\i0}
+Dialogue: 0,0:05:48.12,0:05:51.37,Default,,0,0,0,,What a ship!\NI've never seen a finer one!
+Dialogue: 0,0:05:51.49,0:05:54.48,Default,,0,0,0,,- Do you like it? Yes, it's our\Nlatest model.
+Dialogue: 0,0:05:54.60,0:05:56.58,Default,,0,0,0,,- Do you have more like it?
+Dialogue: 0,0:05:58.30,0:06:00.65,Default,,0,0,0,,- Well, production is well on the move...
+Dialogue: 0,0:06:02.04,0:06:04.02,Default,,0,0,0,,- Madam President!\N- Gentlemen.
+Dialogue: 0,0:06:06.09,0:06:07.79,Default,,0,0,0,,Take your seats.
+Dialogue: 0,0:06:12.21,0:06:13.06,Default,,0,0,0,,- What?
+Dialogue: 0,0:06:15.32,0:06:17.93,Default,,0,0,0,,Good sir, apologies for sitting on you.
+Dialogue: 0,0:06:18.71,0:06:22.20,Default,,0,0,0,,Yes, honourable Consul,\Njudging by your transport ship, –
+Dialogue: 0,0:06:22.26,0:06:26.64,Default,,0,0,0,,The Cassiopeian government keeps\Nyour graceful embassy at great value.
+Dialogue: 0,0:06:26.72,0:06:28.88,Default,,0,0,0,,- Some have what suits them.
+Dialogue: 0,0:06:29.05,0:06:32.93,Default,,0,0,0,,- And so you're leaving us?\N- Of course, madam, that's right.
+Dialogue: 0,0:06:33.60,0:06:36.12,Default,,0,0,0,,I'm going home for \Na well-deserved vacation.
+Dialogue: 0,0:06:36.20,0:06:41.44,Default,,0,0,0,,- The Council assures honourable Consul,\Nthat he will be missed, especially for this voting session.
+Dialogue: 0,0:06:41.47,0:06:44.38,Default,,0,0,0,,Thankfully the Confederation\Nhas no troubles at the moment.
+Dialogue: 0,0:06:44.62,0:06:50.66,Default,,0,0,0,,I'm am convinced that everyone wants to send\Nthe Confederacy's regards to Cassiopeia's leadership, –
+Dialogue: 0,0:06:50.70,0:06:53.32,Default,,0,0,0,,and especially its honourable General.
+Dialogue: 0,0:06:53.65,0:06:56.58,Default,,0,0,0,,- The General, our beloved leader,\Nwill be moved.
+Dialogue: 0,0:06:58.87,0:07:00.72,Default,,0,0,0,,Truly be moved...
+Dialogue: 0,0:07:02.29,0:07:03.94,Default,,0,0,0,,This is starting badly...
+Dialogue: 0,0:07:08.08,0:07:12.79,Default,,0,0,0,,One-two, one-two, one-two,\None-two, one-two, one-two...
+Dialogue: 0,0:07:22.69,0:07:25.30,Default,,0,0,0,,Good galaxies, look at that monster.
+Dialogue: 0,0:07:25.32,0:07:28.20,Default,,0,0,0,,What a demonstration.\NNot even a lord has anything better.
+Dialogue: 0,0:07:28.29,0:07:31.35,Default,,0,0,0,,- It makes a definitive impression\Non the opposing side.
+Dialogue: 0,0:07:31.77,0:07:34.56,Default,,0,0,0,,I have to admit, no expenses were spared.
+Dialogue: 0,0:07:43.86,0:07:46.59,Default,,0,0,0,,- To the General, and fast!
+Dialogue: 0,0:07:48.38,0:07:51.01,Default,,0,0,0,,{\i1}- Ah, it's you. How did it go?{\i0}
+Dialogue: 0,0:07:51.09,0:07:53.85,Default,,0,0,0,,- We did a surprisingly great impression!
+Dialogue: 0,0:07:54.29,0:07:55.72,Default,,0,0,0,,{\i1}- As I expected.{\i0}
+Dialogue: 0,0:07:56.85,0:07:59.86,Default,,0,0,0,,- It is truly an amazing spaceship, General!
+Dialogue: 0,0:07:59.97,0:08:02.93,Default,,0,0,0,,{\i1}- Yeah, not bad!\NBut just wait for the next one!{\i0}
+Dialogue: 0,0:08:04.14,0:08:06.79,Default,,0,0,0,,- Well, what's your orders?\NWhat next?
+Dialogue: 0,0:08:06.93,0:08:09.78,Default,,0,0,0,,{\i1}- Listen, our target is the Green Planet, –{\i0}
+Dialogue: 0,0:08:09.89,0:08:11.84,Default,,0,0,0,,on the edges of Andromeda.
+Dialogue: 0,0:08:11.94,0:08:13.91,Default,,0,0,0,,It is strategically important.
+Dialogue: 0,0:08:13.99,0:08:17.18,Default,,0,0,0,,{\i1}It has a dense oxygen-filled\Natmosphere and lush vegetation.{\i0}
+Dialogue: 0,0:08:17.28,0:08:19.54,Default,,0,0,0,,{\i1}The ship has eight hundred men.{\i0}
+Dialogue: 0,0:08:19.66,0:08:22.89,Default,,0,0,0,,{\i1}Do you understand?\NEight hundred is an army!{\i0}
+Dialogue: 0,0:08:22.97,0:08:25.96,Default,,0,0,0,,- Eight hundred...\N{\i1}- As I said, –{\i0}
+Dialogue: 0,0:08:26.03,0:08:29.31,Default,,0,0,0,,{\i1}enough soldiers, technicians and\Nconstruction materials –{\i0}
+Dialogue: 0,0:08:29.43,0:08:33.50,Default,,0,0,0,,{\i1}for building a large base. When the base \Nis ready, we will send in our occupation forces.{\i0}
+Dialogue: 0,0:08:33.55,0:08:34.69,Default,,0,0,0,,{\i1}Do you get it?{\i0}
+Dialogue: 0,0:08:34.81,0:08:37.08,Default,,0,0,0,,- So that great day is at hand?
+Dialogue: 0,0:08:37.31,0:08:41.02,Default,,0,0,0,,{\i1}- Exactly! You have to follow my\Norders precisely, understood?{\i0}
+Dialogue: 0,0:08:41.16,0:08:44.24,Default,,0,0,0,,- Yes boss! That's right boss! Understood!
+Dialogue: 0,0:08:51.57,0:08:54.71,Default,,0,0,0,,- I hope this coming mission\Nwill be pleasing for you, my son.
+Dialogue: 0,0:08:54.74,0:08:58.39,Default,,0,0,0,,A reconnaisance mission on the \Nedges of Andromeda. Sound interested?
+Dialogue: 0,0:08:58.57,0:09:01.61,Default,,0,0,0,,Right now it's quiet over there.\NWe don't know for how much longer, though.
+Dialogue: 0,0:09:02.04,0:09:06.00,Default,,0,0,0,,You will receive a ship similar to your practice vehicle.\NShould be familar – of the {\i1}Dragonfly{\i0} class.
+Dialogue: 0,0:09:06.07,0:09:07.86,Default,,0,0,0,,But you will only get\None companion.
+Dialogue: 0,0:09:08.08,0:09:10.32,Default,,0,0,0,,- Can I choose them myself, Colonel?
+Dialogue: 0,0:09:10.74,0:09:12.74,Default,,0,0,0,,- Of course, choose whoever you want.
+Dialogue: 0,0:09:12.86,0:09:15.86,Default,,0,0,0,,- Ah, it's so hard.\NWho'd I choose?
+Dialogue: 0,0:09:15.87,0:09:17.85,Default,,0,0,0,,Who would I take with me?
+Dialogue: 0,0:09:19.44,0:09:21.18,Default,,0,0,0,,I'll choose him, okay?
+Dialogue: 0,0:09:22.09,0:09:25.21,Default,,0,0,0,,- What a boring mission,\Nwhen there's no action coming up.
+Dialogue: 0,0:09:25.28,0:09:28.14,Default,,0,0,0,,- That's just what it is.\NA routine mission.
+Dialogue: 0,0:09:28.81,0:09:31.52,Default,,0,0,0,,We don't always need to \Ncome across an enemy group, –
+Dialogue: 0,0:09:31.65,0:09:33.36,Default,,0,0,0,,like those Saurians back then.
+Dialogue: 0,0:09:35.99,0:09:39.53,Default,,0,0,0,,Look, there's a small planet.\NLet's take a closer look.
+Dialogue: 0,0:09:53.08,0:09:56.65,Default,,0,0,0,,It's beautiful.\NLet's call it the Green Planet.
+Dialogue: 0,0:09:56.83,0:09:59.70,Default,,0,0,0,,- It'd be fun to play down there.\NCan we go, okay?
+Dialogue: 0,0:09:59.81,0:10:01.52,Default,,0,0,0,,- Our mission is not to play around.
+Dialogue: 0,0:10:01.73,0:10:04.34,Default,,0,0,0,,- Hey Lieutenant, have you\Nlost your sense of humor?
+Dialogue: 0,0:10:04.44,0:10:06.86,Default,,0,0,0,,- Okay, I understand. Take it easy.
+Dialogue: 0,0:10:07.01,0:10:08.41,Default,,0,0,0,,- Did you see that?!\N- Did you see that?
+Dialogue: 0,0:10:18.98,0:10:21.87,Default,,0,0,0,,- Shall we land?\N- Yes, but first contact Omega.
+Dialogue: 0,0:10:33.11,0:10:35.75,Default,,0,0,0,,- Whatever happens, stay aboard the ship.
+Dialogue: 0,0:10:35.79,0:10:38.79,Default,,0,0,0,,I'll examine the nearby woods.\N{\i1}- OK, have a fun stroll.{\i0}
+Dialogue: 0,0:10:39.06,0:10:40.23,Default,,0,0,0,,{\i1}- Stay in contact.{\i0}
+Dialogue: 0,0:11:04.69,0:11:06.28,Default,,0,0,0,,Wonderful...
+Dialogue: 0,0:11:22.17,0:11:24.33,Default,,0,0,0,,{\i1}- Hey, Lieutenant! Wake up!{\i0}
+Dialogue: 0,0:11:25.08,0:11:27.11,Default,,0,0,0,,You weren't supposed to play around.
+Dialogue: 0,0:11:27.22,0:11:28.96,Default,,0,0,0,,{\i1}- True enough. Just a bit of daydreaming was all.{\i0}
+Dialogue: 0,0:11:29.63,0:11:31.62,Default,,0,0,0,,Look, it's just like a sports field!
+Dialogue: 0,0:11:32.09,0:11:35.00,Default,,0,0,0,,{\i1}- Yeah, it would be nice to join you down there.{\i0}
+Dialogue: 0,0:11:35.26,0:11:40.12,Default,,0,0,0,,{\i1}Hey, you could find a sparring partner,\Nand then set up a real brawl!{\i0}
+Dialogue: 0,0:11:40.98,0:11:42.88,Default,,0,0,0,,{\i1}Yeah!{\i0}
+Dialogue: 0,0:11:46.23,0:11:48.24,Default,,0,0,0,,- There's something strange about this place.
+Dialogue: 0,0:11:51.86,0:11:53.71,Default,,0,0,0,,At least it feels like it.
+Dialogue: 0,0:11:58.97,0:12:01.31,Default,,0,0,0,,- Can you hear me Pierrot?\NI can't see you!
+Dialogue: 0,0:12:01.40,0:12:03.62,Default,,0,0,0,,{\i1}- I'm alright, but it's easy to get lost here.{\i0}
+Dialogue: 0,0:12:04.05,0:12:06.66,Default,,0,0,0,,{\i1}- Keep the contact alive though, okay?{\i0}\N- Roger.
+Dialogue: 0,0:12:14.36,0:12:15.66,Default,,0,0,0,,What...?
+Dialogue: 0,0:12:19.97,0:12:22.09,Default,,0,0,0,,{\i1}- Pierrot, Pierrot, what is it?\NRespond!{\i0}
+Dialogue: 0,0:12:30.43,0:12:34.88,Default,,0,0,0,,{\i1}- Well, my friend, you're awake again! Great!{\i0}\N- What?
+Dialogue: 0,0:12:40.37,0:12:42.13,Default,,0,0,0,,I don't understand.
+Dialogue: 0,0:12:45.10,0:12:46.76,Default,,0,0,0,,Who's talking?
+Dialogue: 0,0:12:49.35,0:12:52.10,Default,,0,0,0,,Petit Gros, is that you?
+Dialogue: 0,0:12:53.49,0:12:56.91,Default,,0,0,0,,Was it you who talked?\NRespond to me now, okay?
+Dialogue: 0,0:13:08.35,0:13:10.37,Default,,0,0,0,,Petit Gros! Can you hear me?
+Dialogue: 0,0:13:15.76,0:13:19.05,Default,,0,0,0,,{\i1}- You have truly walked in circles.{\i0}
+Dialogue: 0,0:13:19.11,0:13:23.31,Default,,0,0,0,,{\i1}Are you convinced now?\NNo longer do you need to search for me.{\i0}
+Dialogue: 0,0:13:23.51,0:13:28.72,Default,,0,0,0,,{\i1}Yes, 'tis I – \NForasi I, the Forest King.{\i0}
+Dialogue: 0,0:13:28.90,0:13:31.90,Default,,0,0,0,,{\i1}The sovereign of this planet.{\i0}
+Dialogue: 0,0:13:34.75,0:13:37.37,Default,,0,0,0,,- What do you want?\N{\i1}- We do not wish to harm you.{\i0}
+Dialogue: 0,0:13:37.45,0:13:40.71,Default,,0,0,0,,{\i1}We have followed your steps\Never since you arrived.{\i0}
+Dialogue: 0,0:13:40.89,0:13:45.08,Default,,0,0,0,,{\i1}You love nature, and if the others\Nwould've behaved like you, –{\i0}
+Dialogue: 0,0:13:45.21,0:13:47.80,Default,,0,0,0,,{\i1}we would've welcomed you all.{\i0}
+Dialogue: 0,0:13:48.03,0:13:50.07,Default,,0,0,0,,- Do you mean the crew of the ship\Nthat blew up?
+Dialogue: 0,0:13:50.26,0:13:55.13,Default,,0,0,0,,{\i1}- Exactly. That ship, or rather,{\i0} the ships.
+Dialogue: 0,0:13:55.53,0:13:58.99,Default,,0,0,0,,- Wait a moment! What exactly happened?\NWhat have you done?
+Dialogue: 0,0:13:59.22,0:14:02.24,Default,,0,0,0,,{\i1}- Patience, my friend. I will tell you.{\i0}
+Dialogue: 0,0:14:02.55,0:14:06.60,Default,,0,0,0,,{\i1}Everything began, when a great vessel\Nlanded ashore...{\i0}
+Dialogue: 0,0:14:29.25,0:14:32.86,Default,,0,0,0,,- No, the General is wrong.\NI completely disagree.
+Dialogue: 0,0:14:33.03,0:14:35.30,Default,,0,0,0,,He says this is a\N{\i1}truly wonderful place!{\i0}
+Dialogue: 0,0:14:36.09,0:14:40.22,Default,,0,0,0,,I only see {\i1}plants, flowers, trees, ew!{\i0}
+Dialogue: 0,0:14:42.25,0:14:44.50,Default,,0,0,0,,What is so nice about such things?\NI'm just asking!
+Dialogue: 0,0:14:44.68,0:14:47.63,Default,,0,0,0,,Horrible, terrible, {\i1}blergh!{\i0}
+Dialogue: 0,0:14:54.78,0:14:57.19,Default,,0,0,0,,Horrible!\NHorrible, horrible, {\i1}horrible!{\i0}
+Dialogue: 0,0:14:57.43,0:14:58.43,Default,,0,0,0,,Attention!
+Dialogue: 0,0:14:58.53,0:15:02.43,Default,,0,0,0,,This is your task: We will build the base\Nand the road as fast as possible.
+Dialogue: 0,0:15:02.49,0:15:05.83,Default,,0,0,0,,You shall carry out a recon mission in the forest.\NAlright, get going!
+Dialogue: 0,0:15:06.07,0:15:07.19,Default,,0,0,0,,By your orders!
+Dialogue: 0,0:15:07.41,0:15:10.27,Default,,0,0,0,,Division! Double march, forward!
+Dialogue: 0,0:15:11.52,0:15:14.46,Default,,0,0,0,,One-two, one-two, one-two...
+Dialogue: 0,0:15:57.67,0:16:01.18,Default,,0,0,0,,- Almost as if the forest is resisting us!\NWe will never make it!
+Dialogue: 0,0:16:02.76,0:16:04.73,Default,,0,0,0,,- Alright, let's show them!
+Dialogue: 0,0:16:04.90,0:16:07.64,Default,,0,0,0,,Take aim! Fire!
+Dialogue: 0,0:16:11.45,0:16:14.99,Default,,0,0,0,,There you have it.\NStupid flowers...
+Dialogue: 0,0:16:17.27,0:16:19.83,Default,,0,0,0,,Strange...\N- Strange, eh?
+Dialogue: 0,0:16:19.91,0:16:21.95,Default,,0,0,0,,- That's what I said: Strange.
+Dialogue: 0,0:16:23.36,0:16:25.68,Default,,0,0,0,,- What's happening?!
+Dialogue: 0,0:16:31.85,0:16:33.67,Default,,0,0,0,,- It's over...
+Dialogue: 0,0:16:35.75,0:16:37.71,Default,,0,0,0,,- Hey, what now?
+Dialogue: 0,0:16:59.76,0:17:01.58,Default,,0,0,0,,- Help!
+Dialogue: 0,0:17:30.52,0:17:34.92,Default,,0,0,0,,- What are they doing now? Two hours in recon\Nand they still aren't back.
+Dialogue: 0,0:17:34.94,0:17:39.15,Default,,0,0,0,,- Head Consul! Radio is receiving distress calls!\NThe division is under attack!
+Dialogue: 0,0:17:39.66,0:17:43.46,Default,,0,0,0,,- Under attack? Is that so?\NWho's attacking there?
+Dialogue: 0,0:17:43.55,0:17:47.96,Default,,0,0,0,,Send more reinforcements\Nand avoid falling into a trap.
+Dialogue: 0,0:17:53.82,0:17:55.79,Default,,0,0,0,,- Well, where those fools are now?
+Dialogue: 0,0:17:55.84,0:17:58.61,Default,,0,0,0,,They left two hours ago.\NAre they completely nuts?
+Dialogue: 0,0:17:58.98,0:18:03.07,Default,,0,0,0,,- Head Consul, Head Consul!\NNot even a word! We don't understand!
+Dialogue: 0,0:18:03.18,0:18:07.44,Default,,0,0,0,,- Go look for them yourself!\NYou're the officer in charge, after all.
+Dialogue: 0,0:18:07.76,0:18:10.10,Default,,0,0,0,,- But you are in command!
+Dialogue: 0,0:18:10.41,0:18:14.83,Default,,0,0,0,,- I know. That's why I command\N{\i1}you{\i0} on your way.
+Dialogue: 0,0:18:15.15,0:18:17.95,Default,,0,0,0,,- Alright! Second Division, on formation!
+Dialogue: 0,0:18:18.55,0:18:21.68,Default,,0,0,0,,- I see the troops' morale is down.
+Dialogue: 0,0:18:21.95,0:18:24.55,Default,,0,0,0,,Let's try long-range artillery.\NLet them fly–
+Dialogue: 0,0:18:24.58,0:18:27.20,Default,,0,0,0,,- But sir, we can't fire towards {\i1}our own!{\i0}
+Dialogue: 0,0:18:27.26,0:18:29.44,Default,,0,0,0,,The first division is still over there!
+Dialogue: 0,0:18:30.21,0:18:32.71,Default,,0,0,0,,- Well, of course we can't. Well, good luck.
+Dialogue: 0,0:18:34.89,0:18:39.85,Default,,0,0,0,,{\i1}- And so even those soldiers walked in turn to our trap.\NAnd then...{\i0}
+Dialogue: 0,0:19:04.19,0:19:07.52,Default,,0,0,0,,- Hey, look, over there!\NFire incoming!
+Dialogue: 0,0:19:08.18,0:19:10.11,Default,,0,0,0,,{\i1}- Oh no!\N- Fire!{\i0}
+Dialogue: 0,0:19:10.42,0:19:13.62,Default,,0,0,0,,{\i1}- Get away!\N- Run away!{\i0}
+Dialogue: 0,0:19:26.17,0:19:28.19,Default,,0,0,0,,- And then what happened to them?
+Dialogue: 0,0:19:28.26,0:19:31.35,Default,,0,0,0,,{\i1}- Do not worry, we are not bloodthirsty.{\i0}
+Dialogue: 0,0:19:31.42,0:19:34.61,Default,,0,0,0,,{\i1}Almost all of them are safe,\Nas prisoners I mean.{\i0}
+Dialogue: 0,0:19:34.75,0:19:38.55,Default,,0,0,0,,{\i1}Yes, some did fall in battles, in both\Nsides of the conflict.{\i0}
+Dialogue: 0,0:19:39.36,0:19:42.45,Default,,0,0,0,,{\i1}You might notice that we will\Nallow ourselves to be torn apart.{\i0}
+Dialogue: 0,0:19:42.47,0:19:46.29,Default,,0,0,0,,{\i1}We have decided to live our own lives, not yours.{\i0}
+Dialogue: 0,0:19:46.97,0:19:49.33,Default,,0,0,0,,- What can I do? Shall I talk to them?
+Dialogue: 0,0:19:49.83,0:19:51.13,Default,,0,0,0,,What do you wish?
+Dialogue: 0,0:19:51.56,0:19:55.30,Default,,0,0,0,,{\i1}- Patience, young man.\NYou haven't heard everything.{\i0}
+Dialogue: 0,0:19:55.50,0:20:02.23,Default,,0,0,0,,{\i1}Perhaps right before the ship's explosion, some \Nmessage might've gone through to their planet, –{\i0}
+Dialogue: 0,0:20:02.32,0:20:03.89,Default,,0,0,0,,{\i1}as quite soon after...{\i0}
+Dialogue: 0,0:20:06.62,0:20:10.08,Default,,0,0,0,,- They'll pay!\NI'll burn everything to the ground!
+Dialogue: 0,0:20:10.20,0:20:13.89,Default,,0,0,0,,I'll crush and mash them,\Nand every living being alongside them!
+Dialogue: 0,0:20:14.17,0:20:17.94,Default,,0,0,0,,Yes, I just first want to know,\Nwho dared to destroy my fabulous –
+Dialogue: 0,0:20:18.03,0:20:21.34,Default,,0,0,0,,and mighty {\i1}Nautilus{\i0},\Nmy fleet's prime!
+Dialogue: 0,0:20:31.62,0:20:34.49,Default,,0,0,0,,{\i1}- And so everything happened once more.{\i0}
+Dialogue: 0,0:20:34.54,0:20:37.61,Default,,0,0,0,,{\i1}But these ones were worse \Nthan their predecessors...{\i0}
+Dialogue: 0,0:20:42.16,0:20:43.42,Default,,0,0,0,,- Go ahead!
+Dialogue: 0,0:20:46.38,0:20:49.20,Default,,0,0,0,,Good! {\i1}Good!{\i0}\NThat's right, {\i1}good!{\i0}
+Dialogue: 0,0:20:50.59,0:20:53.10,Default,,0,0,0,,- Yes, {\i1}just like that! Go ahead!{\i0}
+Dialogue: 0,0:20:53.18,0:20:56.14,Default,,0,0,0,,{\b1}Go ahead!{\b0} Burn everything to a crisp!\NLike that!
+Dialogue: 0,0:20:56.16,0:20:59.23,Default,,0,0,0,,{\b1}{\i1}Excellent{\i0}{\b0}, just like {\i1}{\b1}that{\b0}{\i0}!
+Dialogue: 0,0:21:08.31,0:21:11.42,Default,,0,0,0,,- Good! Now we can advance.\NMove out!
+Dialogue: 0,0:21:12.44,0:21:13.99,Default,,0,0,0,,What?!
+Dialogue: 0,0:21:14.06,0:21:17.41,Default,,0,0,0,,What's now happening?\N{\i1}What's happening?!{\i0}
+Dialogue: 0,0:21:39.67,0:21:40.91,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:21:43.43,0:21:47.01,Default,,0,0,0,,{\i1}- And once the one who called himself\N"supreme leader" came before me...{\i0}
+Dialogue: 0,0:21:48.19,0:21:51.41,Default,,0,0,0,,- Listen up! You don't seem to know\N{\i1}who I am.{\i0}
+Dialogue: 0,0:21:51.49,0:21:54.54,Default,,0,0,0,,I am the supreme leader of Cassiopeia, so...
+Dialogue: 0,0:21:54.71,0:21:57.81,Default,,0,0,0,,I shall destroy all of you,\Nso {\i1}{\b1}don't piss me off!{\b0}{\i0}
+Dialogue: 0,0:21:57.97,0:22:01.00,Default,,0,0,0,,{\i1}- Haven't you already done enough harm?{\i0}
+Dialogue: 0,0:22:01.04,0:22:05.52,Default,,0,0,0,,- Let me down! I...\NDoomsday weapons! {\b1}I have them!{\b0}
+Dialogue: 0,0:22:05.99,0:22:08.38,Default,,0,0,0,,I shall blow this whole planet to pieces!
+Dialogue: 0,0:22:08.42,0:22:11.35,Default,,0,0,0,,The weapons are in my ship, \Nand once I give the order...
+Dialogue: 0,0:22:11.43,0:22:14.20,Default,,0,0,0,,{\i1}- This is Salamander,\Nthis is Salamander, awaiting orders.{\i0}
+Dialogue: 0,0:22:14.28,0:22:17.55,Default,,0,0,0,,- This is your General!\NI command immediate firing of...
+Dialogue: 0,0:22:17.59,0:22:20.36,Default,,0,0,0,,{\i1}- This is Salamander,\Nawaiting your orders, General.{\i0}
+Dialogue: 0,0:22:21.26,0:22:25.21,Default,,0,0,0,,- Let me go, you overgrown reed, or I'll...\Nwarn you...
+Dialogue: 0,0:22:25.32,0:22:28.72,Default,,0,0,0,,This... insult... you will pay dearly!\NJust you wait!
+Dialogue: 0,0:22:32.41,0:22:36.69,Default,,0,0,0,,{\i1}- In your blind anger you were ready\Nto produce your own doom.{\i0}
+Dialogue: 0,0:22:37.40,0:22:41.18,Default,,0,0,0,,{\i1}Now order your men to leave their ship\Nand come to the forest.{\i0}
+Dialogue: 0,0:22:41.23,0:22:43.78,Default,,0,0,0,,{\i1}We are asking this for their own good.{\i0}
+Dialogue: 0,0:22:43.68,0:22:46.08,Default,,0,0,0,,- Well, if it's for their own good, then...
+Dialogue: 0,0:22:46.23,0:22:49.99,Default,,0,0,0,,{\i1}- And as soon as everyone was out,\Nwe destroyed that ship as well.{\i0}
+Dialogue: 0,0:22:50.07,0:22:51.62,Default,,0,0,0,,- What can I do?
+Dialogue: 0,0:22:51.74,0:22:57.01,Default,,0,0,0,,{\i1}- For centuries our ancestors\Nhave tried to live in peace with mankind.{\i0}
+Dialogue: 0,0:22:57.09,0:23:02.00,Default,,0,0,0,,{\i1}We gave you fresh water, beauty,\Nand life itself.{\i0}
+Dialogue: 0,0:23:03.06,0:23:05.17,Default,,0,0,0,,{\i1}And what did you always give us in return?{\i0}
+Dialogue: 0,0:23:05.26,0:23:09.00,Default,,0,0,0,,{\i1}You have abused us, sliced us.{\i0}
+Dialogue: 0,0:23:09.11,0:23:13.07,Default,,0,0,0,,{\i1}In many countries ancient trees\Nwere cut down and destroyed.{\i0}
+Dialogue: 0,0:23:13.11,0:23:16.38,Default,,0,0,0,,{\i1}All in the name of this so-called "progress".{\i0}
+Dialogue: 0,0:23:16.78,0:23:19.48,Default,,0,0,0,,{\i1}Not even the flowers gained any mercy.{\i0}
+Dialogue: 0,0:23:19.86,0:23:25.71,Default,,0,0,0,,{\i1}You killed them and placed them in vases,\Ndestroying a world of energy and life in the process.{\i0}
+Dialogue: 0,0:23:25.93,0:23:30.45,Default,,0,0,0,,{\i1}Flowers are also living beings,\Nworthy of love and respect.{\i0}
+Dialogue: 0,0:23:30.53,0:23:32.88,Default,,0,0,0,,{\i1}But that you did not see.{\i0}
+Dialogue: 0,0:23:33.96,0:23:37.05,Default,,0,0,0,,{\i1}You only feel jealousy, hate and wanton destruction.{\i0}
+Dialogue: 0,0:23:37.12,0:23:40.46,Default,,0,0,0,,{\i1}For centuries have we lived here in peace.{\i0}
+Dialogue: 0,0:23:40.55,0:23:45.78,Default,,0,0,0,,{\i1}We have sleeping scents, vibrations\Nthat tear your eardrums apart.{\i0}
+Dialogue: 0,0:23:45.96,0:23:49.45,Default,,0,0,0,,{\i1}We do not like warfare.\NWe'd rather take prisoners.{\i0}
+Dialogue: 0,0:23:49.82,0:23:54.04,Default,,0,0,0,,{\i1}But you must solemnly swear, that you will\Nnever come back here again.{\i0}
+Dialogue: 0,0:23:54.16,0:23:58.84,Default,,0,0,0,,- Your Highness, I'm not in charge.\NI have not the authority to promise that.
+Dialogue: 0,0:23:59.16,0:24:04.23,Default,,0,0,0,,{\i1}- Go, then. Talk to your leaders.\NTell them my conditions.{\i0}
+Dialogue: 0,0:24:05.17,0:24:07.25,Default,,0,0,0,,{\i1}- Pierrot, Pierrot, are you alright!?{\i0}
+Dialogue: 0,0:24:07.63,0:24:10.35,Default,,0,0,0,,- Yes... Not that loud,\Nno need to scream.
+Dialogue: 0,0:24:10.41,0:24:13.44,Default,,0,0,0,,I'm alright.\NCalm down, everything's good.
+Dialogue: 0,0:24:13.59,0:24:15.29,Default,,0,0,0,,{\i1}I have a lot to tell.{\i0}
+Dialogue: 0,0:24:15.44,0:24:20.25,Default,,0,0,0,,- Good thing that I listened to Omega. They told \Nme to stay in the ship while you weren't heard of.
+Dialogue: 0,0:24:20.51,0:24:22.89,Default,,0,0,0,,Leaving the ship would've \Nbeen serious.
+Dialogue: 0,0:24:39.21,0:24:41.00,Default,,0,0,0,,Look, there they come!
+Dialogue: 0,0:25:02.52,0:25:05.33,Default,,0,0,0,,Hey dad, Dad! Hi!\N- Hey, here we are!
+Dialogue: 0,0:25:10.53,0:25:11.43,Default,,0,0,0,,- Colonel.
+Dialogue: 0,0:25:12.25,0:25:13.39,Default,,0,0,0,,- Pierrot.\N- Father.
+Dialogue: 0,0:25:14.98,0:25:16.88,Default,,0,0,0,,Father, here's where everything began.
+Dialogue: 0,0:25:17.04,0:25:21.09,Default,,0,0,0,,Look, they can't do anything.\NThey're prisoners, all of them.
+Dialogue: 0,0:25:21.50,0:25:23.38,Default,,0,0,0,,- Well, there you are!
+Dialogue: 0,0:25:37.58,0:25:41.70,Default,,0,0,0,,- As the Constitution of the\NInterstellar Confederacy of Omega says, –
+Dialogue: 0,0:25:42.22,0:25:45.74,Default,,0,0,0,,all life is to be respected, however\Nthey are shaped like, –
+Dialogue: 0,0:25:45.76,0:25:47.97,Default,,0,0,0,,and their desires for independence\Nwill be honoured.
+Dialogue: 0,0:25:48.04,0:25:52.39,Default,,0,0,0,,My government has, with a majority decision,\Nauthorized the necessary actions to be decreed.
+Dialogue: 0,0:25:52.51,0:25:57.69,Default,,0,0,0,,With a united, unrelenting decision,\Nour aim is to honour the Green Planet.
+Dialogue: 0,0:25:57.96,0:26:00.34,Default,,0,0,0,,- Lots of beautiful words. Nothing else.
+Dialogue: 0,0:26:00.39,0:26:05.19,Default,,0,0,0,,- And thus we will swear, that no member of \Nthe Confederation shall ever return here!
+Dialogue: 0,0:26:11.23,0:26:15.14,Default,,0,0,0,,- I'll show this planet's folks,\Nwho exactly it is they are dealing with!
+Dialogue: 0,0:26:15.29,0:26:17.54,Default,,0,0,0,,That's right!\N- Of course, boss!
+Dialogue: 0,0:26:17.67,0:26:20.56,Default,,0,0,0,,I'll peel them like an apple!\N- That's right!
+Dialogue: 0,0:26:21.31,0:26:23.28,Default,,0,0,0,,- Those kinds of talks must end.
+Dialogue: 0,0:26:23.37,0:26:26.76,Default,,0,0,0,,We made a clear agreement to liberate\Nyou, and {\i1}you know it.{\i0}
+Dialogue: 0,0:26:26.85,0:26:30.22,Default,,0,0,0,,- I made no agreement, \Nit doesn't bind us at all!
+Dialogue: 0,0:26:30.29,0:26:32.26,Default,,0,0,0,,Do as you wish.
+Dialogue: 0,0:26:35.80,0:26:40.56,Default,,0,0,0,,- But the agreement was made in the name of\Nthe Confederacy, {\i1}and you are its member{\i0}, General.
+Dialogue: 0,0:26:40.82,0:26:42.60,Default,,0,0,0,,- We didn't participate in the vote!
+Dialogue: 0,0:26:42.64,0:26:46.05,Default,,0,0,0,,- That's only a technicality.\NI would remind the General of the fact, –
+Dialogue: 0,0:26:46.06,0:26:50.71,Default,,0,0,0,,that you were away because of your \Nrepresentative's decision to hold a vacation \Nin the middle of the voting session.
+Dialogue: 0,0:26:51.06,0:26:55.54,Default,,0,0,0,,And the approval of the proposal\Nleaves you with no choice, General.
+Dialogue: 0,0:26:55.79,0:27:01.18,Default,,0,0,0,,If you attack against planet, you\Nshall face the whole fleet of Omega, General.
+Dialogue: 0,0:27:01.24,0:27:04.83,Default,,0,0,0,,Now then, if you would be so kind as\Nto board the ship that will bring you home.
+Dialogue: 0,0:27:48.51,0:27:49.82,Credits,,0,0,0,,CAST (French dub):
+Dialogue: 0,0:27:49.86,0:27:51.79,Credits,,0,0,0,,Roger Carel (Maestro, Pierre, Metro, Consul Nabot/Dwarf)
+Dialogue: 0,0:27:52.53,0:27:55.11,Credits,,0,0,0,,Annie Balestra (Psi, Pierrette)\NAlain Dorval (Gros, General Grouchy/Pest)\NVincent Ropion (Pierrot)\NWilliam Coryn, etc.
+Dialogue: 0,0:27:55.46,0:27:57.20,Credits,,0,0,0,,CAST (Finnish dub):
+Dialogue: 0,0:27:57.37,0:27:59.95,Credits,,0,0,0,,Petri Hanttu\NJyrki Kovaleff (Metro, Consul Nabot/Dwarf)\NRalf Öhberg\NKari Tamminen
+Dialogue: 0,0:28:00.10,0:28:02.95,Credits,,0,0,0,,Petteri Halmela\NSamuel Harjanne (Petit Gros)\NHeljä Heikkinen (Psi, Petite Pierrette)\NKatja Sirkiä (Pierrette)
+Dialogue: 0,0:28:05.78,0:28:08.18,Default,,0,0,0,,Subtitles made by Liskomato, 2026

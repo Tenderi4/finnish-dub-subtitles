@@ -1,0 +1,293 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.37,0:00:43.85,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:01:44.57,0:01:48.36,Default,,0,0,0,,Episode 23: The City in Flight
+Dialogue: 0,0:01:57.84,0:02:02.16,Default,,0,0,0,,Don't fool me, Murdoch! Don't tell me\Nthat this ship can reach outer space!
+Dialogue: 0,0:02:02.20,0:02:03.90,Default,,0,0,0,,It won't work with this.
+Dialogue: 0,0:02:05.49,0:02:08.34,Default,,0,0,0,,Listen, I happen to be a fully competent\Nspace pilot.
+Dialogue: 0,0:02:08.37,0:02:11.33,Default,,0,0,0,,- And a pilot who knows space like his pockets.
+Dialogue: 0,0:02:12.84,0:02:18.44,Default,,0,0,0,,Hey, that's the sort of brick that hit our\Nancestor's spaceship and made it crash to our planet.
+Dialogue: 0,0:02:18.74,0:02:22.80,Default,,0,0,0,,We're close to our destination, but\Nthis is just the first leg of the journey.
+Dialogue: 0,0:02:49.69,0:02:52.02,Default,,0,0,0,,Captain, now we're on our way to Yama.
+Dialogue: 0,0:02:53.53,0:02:55.77,Default,,0,0,0,,- But they would notice us here, wouldn't they?
+Dialogue: 0,0:02:56.10,0:02:58.76,Default,,0,0,0,,- Maybe not. The area has a lot of asteroids.
+Dialogue: 0,0:02:58.80,0:03:02.78,Default,,0,0,0,,One dot more or less doesn't grab the attention\Nof any single radar person.
+Dialogue: 0,0:03:02.86,0:03:05.54,Default,,0,0,0,,At least not on this journey.\NWe may have a chance.
+Dialogue: 0,0:03:05.58,0:03:09.00,Default,,0,0,0,,- On this journey? But sooner than later we\Nhave to land!
+Dialogue: 0,0:03:10.21,0:03:15.34,Default,,0,0,0,,- You know, I've been wondering something.\NWhat is laughing? How do your circuits work?
+Dialogue: 0,0:03:16.21,0:03:19.20,Default,,0,0,0,,- Aah, that, my little friend, is a question!
+Dialogue: 0,0:03:19.25,0:03:23.03,Default,,0,0,0,,Laughter is what separates mankind from\Neverything else in creation.
+Dialogue: 0,0:03:25.20,0:03:27.43,Default,,0,0,0,,So you want to learn about landing?
+Dialogue: 0,0:03:27.50,0:03:32.36,Default,,0,0,0,,We're not going straight to Yama, since if we tried,\Nwe would be destroyed before you could say -
+Dialogue: 0,0:03:32.38,0:03:34.08,Default,,0,0,0,,"Greetings, it's nice to meet you!"
+Dialogue: 0,0:03:34.98,0:03:39.61,Default,,0,0,0,,Near Yama, among the asteroids, I have a\Nsecond, fully operational base, -
+Dialogue: 0,0:03:39.65,0:03:42.24,Default,,0,0,0,,and another heliocar hidden away from the enemy.
+Dialogue: 0,0:03:42.32,0:03:45.16,Default,,0,0,0,,Patrol squads seldom go there. \NI know the area well.
+Dialogue: 0,0:03:45.94,0:03:49.14,Default,,0,0,0,,When we are ready, we sit still in peace, -
+Dialogue: 0,0:03:49.21,0:03:51.39,Default,,0,0,0,,until their heliopatrol goes past.
+Dialogue: 0,0:03:57.08,0:03:59.41,Default,,0,0,0,,It requires a lot of patience.
+Dialogue: 0,0:04:00.37,0:04:03.80,Default,,0,0,0,,Okay, when their patrol goes down,\Nwe join them.
+Dialogue: 0,0:04:12.09,0:04:14.53,Default,,0,0,0,,This way we get to the planet's atmosphere.
+Dialogue: 0,0:04:18.78,0:04:23.68,Default,,0,0,0,,Aah, good. Their cars accelerate.\NNow we can jam circuits.
+Dialogue: 0,0:04:24.24,0:04:28.38,Default,,0,0,0,,This has its risks, but usually this works.\NWe hit in the strong point.
+Dialogue: 0,0:04:28.78,0:04:31.75,Default,,0,0,0,,After all, they are naught less than junk.
+Dialogue: 0,0:04:35.99,0:04:40.99,Default,,0,0,0,,When surrounded by wolves, the safest place\Nis often among the wolves. \NIf you can't beat them, join them!
+Dialogue: 0,0:04:41.70,0:04:44.46,Default,,0,0,0,,- From a distance that almost looks like a\Nman's head.
+Dialogue: 0,0:04:45.77,0:04:51.21,Default,,0,0,0,,That it is. It's the tribute to their god,\Ntheir master, their creator:
+Dialogue: 0,0:04:51.36,0:04:54.43,Default,,0,0,0,,To Doctor Shiva. He was mad.
+Dialogue: 0,0:05:00.04,0:05:02.29,Default,,0,0,0,,Unbelievable, no one notices us!
+Dialogue: 0,0:05:09.46,0:05:11.02,Default,,0,0,0,,- Hurry!\N- Yeah!
+Dialogue: 0,0:05:30.92,0:05:34.20,Default,,0,0,0,,-- Hh-heh, yeah! If I can say, this is a \Nfirst class ship!
+Dialogue: 0,0:05:34.24,0:05:38.02,Default,,0,0,0,,A journey like that, and I feel fresh\Nas a butterfly! Don't you agree, Pierre?
+Dialogue: 0,0:05:38.15,0:05:41.32,Default,,0,0,0,,- Of course, Maestro. I agree. The design\Nwas top-notch.
+Dialogue: 0,0:05:41.36,0:05:45.80,Default,,0,0,0,,But we're not here on a pleasure cruise.\NUnfortunately a more important task awaits us.
+Dialogue: 0,0:06:00.42,0:06:04.29,Default,,0,0,0,,- In my opinion nothing else helps in this \Naction but outside help.
+Dialogue: 0,0:06:05.06,0:06:08.90,Default,,0,0,0,,- And I assure you that we don't doubt\Nyour and your men's bravery.
+Dialogue: 0,0:06:09.07,0:06:12.39,Default,,0,0,0,,I agree with my young friend here,\NCommander Powers.
+Dialogue: 0,0:06:12.42,0:06:15.00,Default,,0,0,0,,- Inside the Fortress is a lot of\Nwell-equipped people, -
+Dialogue: 0,0:06:15.01,0:06:19.72,Default,,0,0,0,,but here, our forces are stronger than the\Nlittle cells spread over Apis.
+Dialogue: 0,0:06:19.76,0:06:22.31,Default,,0,0,0,,That's the sort of cell that found you, too.
+Dialogue: 0,0:06:22.82,0:06:24.62,Default,,0,0,0,,- And what is the attack plan?
+Dialogue: 0,0:06:24.78,0:06:28.18,Default,,0,0,0,,- Some day, a great part of the Humanoids' \Ntroops will depart to carry out a mission.
+Dialogue: 0,0:06:28.33,0:06:32.07,Default,,0,0,0,,Then we will take over the Fort and destroy it.\N- And then? They'll be back.
+Dialogue: 0,0:06:32.46,0:06:35.96,Default,,0,0,0,,We destroy them.\N- You won't destroy all of them. A futile dream, -
+Dialogue: 0,0:06:36.06,0:06:38.72,Default,,0,0,0,,they will build a new Fort.\NThey won't be rid of that easily.
+Dialogue: 0,0:06:39.27,0:06:42.30,Default,,0,0,0,,- Maybe not, but our current work is \Nnot a final victory, -
+Dialogue: 0,0:06:42.32,0:06:44.61,Default,,0,0,0,,but keeping hope in men's hearts.
+Dialogue: 0,0:06:44.87,0:06:47.73,Default,,0,0,0,,Otherwise mankind will fall into barbarism.
+Dialogue: 0,0:06:47.91,0:06:51.53,Default,,0,0,0,,- Good. Powers, our young friend has come\Nhere to add hope.
+Dialogue: 0,0:06:52.03,0:06:55.17,Default,,0,0,0,,Will you help?\N- Yes, Omega...
+Dialogue: 0,0:06:55.56,0:06:59.56,Default,,0,0,0,,If it is true, we have a chance to crush\Nthose monsters completely.
+Dialogue: 0,0:06:59.79,0:07:04.10,Default,,0,0,0,,Captain, we're with you.\NWe bid you welcome to our base.
+Dialogue: 0,0:07:07.62,0:07:11.73,Default,,0,0,0,,- And you refused to talk with Cassiopeia's\Nspecial representative. Why?
+Dialogue: 0,0:07:11.95,0:07:14.10,Default,,0,0,0,,He is a human, after all, as are you.
+Dialogue: 0,0:07:14.50,0:07:18.42,Default,,0,0,0,,- Yes, I refused. Telepathy is a matter of\Nsensitivity, nothing else.
+Dialogue: 0,0:07:18.72,0:07:22.76,Default,,0,0,0,,I saw so much evil in him, so much corruption,\Nthat I even trembled.
+Dialogue: 0,0:07:23.19,0:07:26.03,Default,,0,0,0,,He is full of anger, jealousy, evil...
+Dialogue: 0,0:07:26.07,0:07:29.88,Default,,0,0,0,,I'd rather be telepathically blind than\Nlook at what I saw in him.
+Dialogue: 0,0:07:30.08,0:07:32.44,Default,,0,0,0,,- Why did you then refuse to help us?
+Dialogue: 0,0:07:32.90,0:07:37.26,Default,,0,0,0,,We want to avoid hardhandedness towards\Nyou. We admire you greatly.
+Dialogue: 0,0:07:37.31,0:07:38.42,Default,,0,0,0,,You understand that, at least?
+Dialogue: 0,0:07:38.56,0:07:44.07,Default,,0,0,0,,- So tell us, where do your powers lie?\NHow is it learned? What training leads to it?
+Dialogue: 0,0:07:44.58,0:07:47.84,Default,,0,0,0,,- I already told you what I know.\NI can't tell you anything else.
+Dialogue: 0,0:07:48.02,0:07:51.27,Default,,0,0,0,,- I do not know where my powers come from.\NWhy don't you understand?
+Dialogue: 0,0:07:51.49,0:07:56.37,Default,,0,0,0,,- How could we understand?\NYou said it was a matter of sensitivity.
+Dialogue: 0,0:07:56.39,0:08:00.96,Default,,0,0,0,,We have analyzed the human brain, and we\Nhaven't located the center of emotions.
+Dialogue: 0,0:08:01.24,0:08:05.52,Default,,0,0,0,,Knowledge is stored in large crystals\Nmade of carbon molecules.
+Dialogue: 0,0:08:05.54,0:08:09.49,Default,,0,0,0,,- For that reason, it is essential that humanoids\Nof similar make must correspond humans in this as well.
+Dialogue: 0,0:08:09.58,0:08:14.92,Default,,0,0,0,,- I will say the same as before. The skills that \Ninterest you aren't learned or mechanical.
+Dialogue: 0,0:08:15.00,0:08:17.47,Default,,0,0,0,,It is about sensitivity. \NPerhaps it is a gift.
+Dialogue: 0,0:08:19.17,0:08:24.51,Default,,0,0,0,,Mass-produced units out of conveyor belts\Nor the chemically civilized can never achieve it.
+Dialogue: 0,0:08:25.24,0:08:30.14,Default,,0,0,0,,- We would like to know, why.\N- I couldn't possibly help you to get real feelings.
+Dialogue: 0,0:08:30.21,0:08:33.92,Default,,0,0,0,,- We don't believe you.\N- We believe you are hiding your knowledge from us.
+Dialogue: 0,0:08:42.50,0:08:46.31,Default,,0,0,0,,- Fruits, vegetables, fresh fruits \Nfrom the garden!
+Dialogue: 0,0:08:59.25,0:09:04.10,Default,,0,0,0,,- Alright, you wretch, give it here!\NOr do you want me to get mad, huh?
+Dialogue: 0,0:09:20.10,0:09:22.01,Default,,0,0,0,,- It's like the Middle Ages here.
+Dialogue: 0,0:09:22.66,0:09:26.52,Default,,0,0,0,,You see? Old skills.\NWe have no permission for anything else.
+Dialogue: 0,0:09:26.62,0:09:29.27,Default,,0,0,0,,The unknowing commonfolk\Nis easier to control.
+Dialogue: 0,0:09:29.51,0:09:33.56,Default,,0,0,0,,These robots come as faulty from the factory.\NPeople fix them.
+Dialogue: 0,0:09:33.60,0:09:38.66,Default,,0,0,0,,Watch out for that little one.\NIt's one of the spies I told you of. \NSees everything. Watch out for it.
+Dialogue: 0,0:10:02.51,0:10:05.78,Default,,0,0,0,,- I think I'll get rid of this \Nstraitjacket.
+Dialogue: 0,0:10:07.67,0:10:12.58,Default,,0,0,0,,- Now we have knowledge. Your friend\NPsi really is prisoner in the Fortress.
+Dialogue: 0,0:10:12.78,0:10:18.05,Default,,0,0,0,,Look into the penetrascope, and with good\Nluck you can see her every so often.
+Dialogue: 0,0:10:18.26,0:10:20.12,Default,,0,0,0,,- Psi! She's alive!
+Dialogue: 0,0:10:20.80,0:10:22.57,Default,,0,0,0,,How can we get her out of there, Commander?
+Dialogue: 0,0:10:22.80,0:10:26.26,Default,,0,0,0,,- We can't, I'm sorry.\NYou can see for yourself.
+Dialogue: 0,0:10:31.66,0:10:35.50,Default,,0,0,0,,Oh no. A Nautilus. From Cassiopeia. No wonder.
+Dialogue: 0,0:10:35.88,0:10:40.92,Default,,0,0,0,,- Yeah. They're only visitors from the\Noutside world. Only them. Allies of the machines.
+Dialogue: 0,0:10:41.43,0:10:46.00,Default,,0,0,0,,Do you see that large building next to\Nthe spaceport? It's their factory.
+Dialogue: 0,0:10:46.07,0:10:48.30,Default,,0,0,0,,And next to it is the control room, \Nthe headquarters.
+Dialogue: 0,0:10:49.53,0:10:50.99,Default,,0,0,0,,That we must destroy.
+Dialogue: 0,0:10:51.41,0:10:55.40,Default,,0,0,0,,The protective wall is defended by a strong,\Nhigh voltage force field.
+Dialogue: 0,0:10:56.65,0:10:59.90,Default,,0,0,0,,Do you see those? Mechanical guard dogs,\Noctopods.
+Dialogue: 0,0:11:00.03,0:11:04.43,Default,,0,0,0,,Their rays kill mercilessly any who \Ndares to go to the forbidden zone immediately.
+Dialogue: 0,0:11:04.56,0:11:08.22,Default,,0,0,0,,And if their tentacles hit, it's worse than death:\Neternal paralysis.
+Dialogue: 0,0:11:08.67,0:11:12.30,Default,,0,0,0,,- Is the power never turned off?\NIs the gate in the wall never opened?
+Dialogue: 0,0:11:12.33,0:11:13.92,Default,,0,0,0,,- Yes, sometimes it is.
+Dialogue: 0,0:11:14.06,0:11:17.95,Default,,0,0,0,,They shut off power and open the gates\Nwhen patrols go to town for riot control.
+Dialogue: 0,0:11:18.00,0:11:19.51,Default,,0,0,0,,It only takes a moment.
+Dialogue: 0,0:11:19.75,0:11:22.47,Default,,0,0,0,,- Aah, in that case the answer is easy.
+Dialogue: 0,0:11:22.55,0:11:27.11,Default,,0,0,0,,The gates of the wall. The force field.\NAll of it must be programmed and coded precisely.
+Dialogue: 0,0:11:27.14,0:11:30.01,Default,,0,0,0,,Of course. Well, we must just decode\Nthe whole business.
+Dialogue: 0,0:11:30.03,0:11:32.76,Default,,0,0,0,,Then we can just close the field and open\Nthe gates.
+Dialogue: 0,0:11:32.82,0:11:34.18,Default,,0,0,0,,- How do we do that?
+Dialogue: 0,0:11:34.37,0:11:38.44,Default,,0,0,0,,- Child's play! Those humans, no imagination!\NUnbelievable!
+Dialogue: 0,0:11:38.50,0:11:42.32,Default,,0,0,0,,Sometimes I wonder, how did they even\Nmanage to invent {\i1}me?{\i0}
+Dialogue: 0,0:11:42.74,0:11:45.46,Default,,0,0,0,,Well, to business! I suggest the following:
+Dialogue: 0,0:11:45.68,0:11:50.21,Default,,0,0,0,,First, they must come out. And then the \Nforce field must be turned off.
+Dialogue: 0,0:11:51.94,0:11:56.62,Default,,0,0,0,,- You will be pleased to learn that you are\Nto receive a guest. He is a human, like you.
+Dialogue: 0,0:11:57.65,0:12:00.97,Default,,0,0,0,,- We'd like to entertain. I'm sure you will enjoy.
+Dialogue: 0,0:12:04.23,0:12:05.71,Default,,0,0,0,,- You're from Cassiopeia!
+Dialogue: 0,0:12:06.64,0:12:07.97,Default,,0,0,0,,A mind reader!
+Dialogue: 0,0:12:08.57,0:12:13.15,Default,,0,0,0,,- Discussion with him must certainly be\Nworth more than with us.
+Dialogue: 0,0:12:13.23,0:12:17.01,Default,,0,0,0,,- I'm sure this will lead into a preferable outcome.\NI won't hide it, -
+Dialogue: 0,0:12:17.11,0:12:20.34,Default,,0,0,0,,I'm from the special unit of ESP students,\Nif you'd like.
+Dialogue: 0,0:12:20.42,0:12:24.06,Default,,0,0,0,,At Cassiopeia's highest degree.\NI command four categories, how about you?
+Dialogue: 0,0:12:24.09,0:12:27.50,Default,,0,0,0,,- Me? Uh, I don't know about categories,\NI haven't studied this.
+Dialogue: 0,0:12:38.02,0:12:41.32,Default,,0,0,0,,I see. You're trying to submit me to your will.
+Dialogue: 0,0:12:41.57,0:12:44.37,Default,,0,0,0,,- You have good skills for an amateur,\Nwe'll see about that!
+Dialogue: 0,0:12:49.91,0:12:52.54,Default,,0,0,0,,{\i1}You aren't scared of mice, mhm?{\i0}
+Dialogue: 0,0:13:04.35,0:13:06.43,Default,,0,0,0,,{\i1}But you hate snakes!{\i0}
+Dialogue: 0,0:13:22.31,0:13:26.54,Default,,0,0,0,,{\i1}We're even, but now the bets will be off.\NBe ready!{\i0}
+Dialogue: 0,0:13:36.53,0:13:39.40,Default,,0,0,0,,{\i1}Yes. You can defend yourself, good.{\i0}
+Dialogue: 0,0:13:39.49,0:13:41.92,Default,,0,0,0,,We will soon meet again, very soon!
+Dialogue: 0,0:13:47.86,0:13:51.17,Default,,0,0,0,,{\i1}- If you don't want evil to win, it won't.{\i0}
+Dialogue: 0,0:13:51.28,0:13:54.02,Default,,0,0,0,,{\i1}Your suffering shall end soon. Soon!{\i0}
+Dialogue: 0,0:13:54.86,0:13:57.30,Default,,0,0,0,,I can't. I can't withstand this any longer.
+Dialogue: 0,0:13:57.79,0:14:01.78,Default,,0,0,0,,{\i1}- Your friends are close. I wouldn't betray you.{\i0}
+Dialogue: 0,0:14:08.20,0:14:09.18,Default,,0,0,0,,- There!
+Dialogue: 0,0:14:12.34,0:14:13.61,Default,,0,0,0,,- Look! There they are!
+Dialogue: 0,0:14:13.63,0:14:15.97,Default,,0,0,0,,- Let's not let them show us, shall we?
+Dialogue: 0,0:14:26.09,0:14:27.71,Default,,0,0,0,,- Soldier robots! Go!
+Dialogue: 0,0:14:29.16,0:14:30.84,Default,,0,0,0,,Metro will take care of things from the roof.
+Dialogue: 0,0:14:34.85,0:14:38.72,Default,,0,0,0,,- Well, that didn't work out. How could it?\NThe force field didn't turn off.
+Dialogue: 0,0:14:38.74,0:14:42.34,Default,,0,0,0,,They used heliocars and flied over.\NBad luck.
+Dialogue: 0,0:14:42.69,0:14:46.19,Default,,0,0,0,,- We have to think of another plan, so they\Nwill come from the gate.
+Dialogue: 0,0:14:56.79,0:15:01.31,Default,,0,0,0,,- Good job, that! In the name of Cassiopeia,\Nvictory is at hand!
+Dialogue: 0,0:15:09.02,0:15:13.54,Default,,0,0,0,,Now, gentlemen, what comes to \Nthat Omegan troublemaker,\NI'll leave things in your hands.
+Dialogue: 0,0:15:13.57,0:15:16.31,Default,,0,0,0,,- Honored Consul, I assure you that the girl\Nwill be taken care of.
+Dialogue: 0,0:15:16.39,0:15:19.35,Default,,0,0,0,,- Cassiopeia will give you full authority. Hail!
+Dialogue: 0,0:15:19.58,0:15:20.47,Default,,0,0,0,,- Hail!
+Dialogue: 0,0:15:24.33,0:15:26.71,Default,,0,0,0,,Idiot. Now is our turn.
+Dialogue: 0,0:16:06.21,0:16:08.45,Default,,0,0,0,,- For now everything goes as planned.
+Dialogue: 0,0:16:08.54,0:16:11.14,Default,,0,0,0,,It looks like our people is getting back to safety.
+Dialogue: 0,0:16:11.60,0:16:15.53,Default,,0,0,0,,I hope your friend did on the roof what\Nhe promised, so he isn't all talk.
+Dialogue: 0,0:16:16.40,0:16:20.61,Default,,0,0,0,,- Mhm, mhm. Well that's it.\NAs I thought, easy peasy.
+Dialogue: 0,0:16:20.93,0:16:24.62,Default,,0,0,0,,It's just a shame that I have to play\NSanta Claus to join them.
+Dialogue: 0,0:16:24.65,0:16:26.20,Default,,0,0,0,,Oh well. Ho ho ho!
+Dialogue: 0,0:16:27.00,0:16:29.64,Default,,0,0,0,,Actually my life is difficult.
+Dialogue: 0,0:16:29.73,0:16:32.46,Default,,0,0,0,,The force field is of subnucleonic type.
+Dialogue: 0,0:16:32.52,0:16:36.46,Default,,0,0,0,,Particle vibration, the matter's stability\Nis modified, pretty easy technique.
+Dialogue: 0,0:16:37.12,0:16:38.49,Default,,0,0,0,,Pretty easy technique...
+Dialogue: 0,0:16:38.85,0:16:41.02,Default,,0,0,0,,- Yeah... Easy... Right...
+Dialogue: 0,0:16:41.06,0:16:43.60,Default,,0,0,0,,But did you figure out the code to disable\Nthe force field?
+Dialogue: 0,0:16:44.36,0:16:47.41,Default,,0,0,0,,- Haven't we known for long enough that\Nyou could trust me?
+Dialogue: 0,0:16:47.43,0:16:49.87,Default,,0,0,0,,I could've sworn you'd know I'd be successful.
+Dialogue: 0,0:16:49.90,0:16:54.24,Default,,0,0,0,,Naturally, there's only one small problem –\Nthose ridiculous tentacle ray machines.
+Dialogue: 0,0:16:54.93,0:16:59.42,Default,,0,0,0,,- I can't think of anything else. Let's attack them.\NAre you ready to risk your men's lives?
+Dialogue: 0,0:16:59.54,0:17:01.96,Default,,0,0,0,,- My men are ready for everything.
+Dialogue: 0,0:17:02.13,0:17:06.36,Default,,0,0,0,,- Mine are trained to fight whenever and\Nwherever is necessary.
+Dialogue: 0,0:17:06.40,0:17:08.58,Default,,0,0,0,,What's the plan, Captain?
+Dialogue: 0,0:17:08.67,0:17:12.90,Default,,0,0,0,,Once we have gotten the octopods out of the way,\NMetro and I go through the force field.
+Dialogue: 0,0:17:12.94,0:17:15.40,Default,,0,0,0,,Then we jump over the wall and\Nenter the Fortress.
+Dialogue: 0,0:17:15.44,0:17:18.92,Default,,0,0,0,,Everything has to happen so fast that they\Njust think it was a short circuit.
+Dialogue: 0,0:17:19.00,0:17:22.10,Default,,0,0,0,,When we're in, Metro and I will know what to do.
+Dialogue: 0,0:17:22.19,0:17:24.38,Default,,0,0,0,,- I have another idea as well...
+Dialogue: 0,0:17:35.01,0:17:37.21,Default,,0,0,0,,That'd be easy!
+Dialogue: 0,0:17:37.96,0:17:42.44,Default,,0,0,0,,- Let's not fool around, Metro. They would \Nsee you and shoot. That wouldn't help us.
+Dialogue: 0,0:17:42.63,0:17:44.07,Default,,0,0,0,,Alright, let's recap:
+Dialogue: 0,0:17:44.28,0:17:47.95,Default,,0,0,0,,If everything goes well, we flee via\Na subterranean passageway to our ship.
+Dialogue: 0,0:17:48.58,0:17:51.45,Default,,0,0,0,,Then we ask Omega to send reinforcements here.
+Dialogue: 0,0:17:51.47,0:17:54.92,Default,,0,0,0,,- Yes, but on the condition that I come\Nwith you to the Fortress.
+Dialogue: 0,0:17:54.99,0:17:59.38,Default,,0,0,0,,- But Murdoch, we two...\NPsi and I can fly on Metro, if we must.
+Dialogue: 0,0:17:59.41,0:18:01.58,Default,,0,0,0,,It wouldn't work at all with three.
+Dialogue: 0,0:18:01.93,0:18:06.32,Default,,0,0,0,,- It's time for you to learn, young captain, \Nthat I take care of myself. Take or leave!
+Dialogue: 0,0:18:06.83,0:18:09.75,Default,,0,0,0,,- And what if something happens to you?\NWho flies the ship away?
+Dialogue: 0,0:18:09.53,0:18:12.90,Default,,0,0,0,,- You of course, Captain. I remember\Nyou were a fully competent space pilot.
+Dialogue: 0,0:18:20.07,0:18:23.00,Default,,0,0,0,,- Ohh, this journey is endless, it takes forever.
+Dialogue: 0,0:18:23.04,0:18:26.36,Default,,0,0,0,,With a Hummingbird class cruiser\Nwe would already be there, Maestro.
+Dialogue: 0,0:18:26.40,0:18:31.15,Default,,0,0,0,,- Good sir! This new ship corresponds to at\Nleast 100 Hummingbirds, if not 1000.
+Dialogue: 0,0:18:31.29,0:18:35.47,Default,,0,0,0,,Don't you understand? You're on this impenetrable\Nfortress, and even Pierrot said –
+Dialogue: 0,0:18:34.42,0:18:35.49,Default,,0,0,0,,- Of course.
+Dialogue: 0,0:18:35.77,0:18:38.05,Default,,0,0,0,,- Colonel, Nebula 6188.
+Dialogue: 0,0:18:38.16,0:18:41.62,Default,,0,0,0,,- I just received the report that we're\Napproaching nebula 6188.
+Dialogue: 0,0:18:41.64,0:18:44.10,Default,,0,0,0,,It means that there's still 8 hours left.
+Dialogue: 0,0:18:44.66,0:18:47.92,Default,,0,0,0,,You should sleep. You might need the strength.
+Dialogue: 0,0:18:48.13,0:18:51.04,Default,,0,0,0,,- But I'm not tired! A little voyage\Nand a comfortable ship!
+Dialogue: 0,0:18:51.11,0:18:55.57,Default,,0,0,0,,Believe it or not, this might be the world's\Nfinest spacecraft! You will notice!
+Dialogue: 0,0:18:55.59,0:18:57.30,Default,,0,0,0,,As long as it is good in battle.
+Dialogue: 0,0:18:57.33,0:19:00.74,Default,,0,0,0,,It must be, if Pierrot's report is true.
+Dialogue: 0,0:19:00.77,0:19:02.90,Default,,0,0,0,,He spoke of six massive ships.
+Dialogue: 0,0:19:04.60,0:19:09.56,Default,,0,0,0,,- Must be youthful excitement. Think about it,\Nmonstrous ship weighing millions of tons!
+Dialogue: 0,0:19:09.62,0:19:11.91,Default,,0,0,0,,What machine could even lift it?
+Dialogue: 0,0:19:12.04,0:19:14.14,Default,,0,0,0,,- Yes, that's what bothers me as well...
+Dialogue: 0,0:19:14.58,0:19:19.41,Default,,0,0,0,,Even if Grouchly is preparing for a\Ngrand assault, his technology isn't enough.
+Dialogue: 0,0:19:19.59,0:19:22.87,Default,,0,0,0,,Well, who would make it? Some foreign people\Nfrom an unknown planet?
+Dialogue: 0,0:19:22.91,0:19:26.89,Default,,0,0,0,,Somewhere out there, in the Scorpio constellation...\NIt's hard to believe, but who knows.
+Dialogue: 0,0:19:27.22,0:19:31.10,Default,,0,0,0,,I don't believe it. You know what\Nhe is like, Maestro.
+Dialogue: 0,0:19:31.14,0:19:33.34,Default,,0,0,0,,Pierrot doesn't have a habit to exaggerate.
+Dialogue: 0,0:19:33.36,0:19:36.66,Default,,0,0,0,,No, this must be something really serious.
+Dialogue: 0,0:19:37.79,0:19:41.36,Default,,0,0,0,,- And remember, Commander: those\Noctopods' range is wide, -
+Dialogue: 0,0:19:41.42,0:19:45.59,Default,,0,0,0,,so we must take two of them out.\NOtherwise we will fail.
+Dialogue: 0,0:19:49.36,0:19:51.06,Default,,0,0,0,,- True. So what are we waiting for?
+Dialogue: 0,0:19:51.70,0:19:54.77,Default,,0,0,0,,- Calm down, Captain. Four hours to zero hour.
+Dialogue: 0,0:19:55.14,0:19:58.96,Default,,0,0,0,,All preparations must be in place.\N- Yes, true. I know.
+Dialogue: 0,0:19:58.99,0:20:02.26,Default,,0,0,0,,But I must remind you that speed is our ally\Nin rescuing Psi.
+Dialogue: 0,0:20:02.39,0:20:05.07,Default,,0,0,0,,- We do understand what you feel towards\Nthe young lady.
+Dialogue: 0,0:20:05.40,0:20:10.78,Default,,0,0,0,,- No you don't understand at all! She supports\Nus, resists all actions as long as she can!
+Dialogue: 0,0:20:10.95,0:20:14.77,Default,,0,0,0,,She knows that if her secret is figured out,\Nwe would never win against them.
+Dialogue: 0,0:20:15.42,0:20:19.52,Default,,0,0,0,,Think about it! They would always know where\Nwe are, what our firepower is, -
+Dialogue: 0,0:20:19.70,0:20:23.64,Default,,0,0,0,,and then form up superior firepower, everywhere,\Nat every time, as far as they like.
+Dialogue: 0,0:20:23.74,0:20:27.17,Default,,0,0,0,,Don't be mistaken, sirs! Those are the bets\Nwe're playing with here, -
+Dialogue: 0,0:20:27.20,0:20:30.15,Default,,0,0,0,,and they know it as well.\NThis is their great fight.
+Dialogue: 0,0:20:30.42,0:20:33.74,Default,,0,0,0,,Who knows what all they are prepared\Nto do in order to win...
+Dialogue: 0,0:20:34.39,0:20:37.10,Default,,0,0,0,,{\i1}- Your report, professor Otto IV?{\i0}
+Dialogue: 0,0:20:36.89,0:20:42.86,Default,,0,0,0,,- The target resists us still, Great Computer.\NHer resistance weakens, but very slowly.
+Dialogue: 0,0:20:43.10,0:20:45.39,Default,,0,0,0,,{\i1}- How long still, professor?{\i0}
+Dialogue: 0,0:20:45.86,0:20:50.53,Default,,0,0,0,,- It's hard to say about humans, it varies.\NDays or weeks.
+Dialogue: 0,0:20:50.90,0:20:54.67,Default,,0,0,0,,{\i1}- You tried hypnosis on her as well?\NWell, what were the results?{\i0}
+Dialogue: 0,0:20:55.57,0:20:58.85,Default,,0,0,0,,- She was too much for Cassiopeia's best specialist.
+Dialogue: 0,0:20:59.86,0:21:01.78,Default,,0,0,0,,{\i1}- What are your estimates?{\i0}
+Dialogue: 0,0:21:01.98,0:21:07.80,Default,,0,0,0,,- In time we can finally crush her personality.\NWe can {\i1}command{\i0} her.
+Dialogue: 0,0:21:08.65,0:21:12.22,Default,,0,0,0,,{\i1}- In time... You're the best specialists of the industry.{\i0}
+Dialogue: 0,0:21:12.25,0:21:15.44,Default,,0,0,0,,{\i1}You've tried our best methods on that girl.{\i0}
+Dialogue: 0,0:21:15.93,0:21:19.07,Default,,0,0,0,,{\i1}And the response is that – It takes too long.{\i0}
+Dialogue: 0,0:21:19.51,0:21:24.38,Default,,0,0,0,,{\i1}Operation Deva is already underway, and we\Nneed all possible weapons in order to succeed.{\i0}
+Dialogue: 0,0:21:24.49,0:21:27.67,Default,,0,0,0,,{\i1}Professor ADS, what is your plan?{\i0}
+Dialogue: 0,0:21:28.82,0:21:32.21,Default,,0,0,0,,- We are ready to connect her brains to a A-class\Ncomputer.
+Dialogue: 0,0:21:32.38,0:21:34.73,Default,,0,0,0,,I have personally tuned it for this purpose.
+Dialogue: 0,0:21:34.79,0:21:39.11,Default,,0,0,0,,I assure you that no spare thought in her\Nbrain will escape its scanning circuits.
+Dialogue: 0,0:21:39.80,0:21:45.18,Default,,0,0,0,,{\i1}- Because everything else has failed, you can\Nexecute professor ADS's plan.{\i0}
+Dialogue: 0,0:21:44.99,0:21:47.74,Default,,0,0,0,,- Great Computer, sir. Your will is our law.\NIt will happen.
+Dialogue: 0,0:21:51.30,0:21:56.02,Default,,0,0,0,,- Will this do, Captain? Now my men have been\Ninformed that if something happens to me, -
+Dialogue: 0,0:21:56.04,0:21:58.91,Default,,0,0,0,,as you said, you will take my ship under your command.
+Dialogue: 0,0:21:58.94,0:22:01.50,Default,,0,0,0,,I feel that spy robot is following us.
+Dialogue: 0,0:22:05.29,0:22:06.57,Default,,0,0,0,,Don't turn.
+Dialogue: 0,0:22:13.35,0:22:14.99,Default,,0,0,0,,- I'll deal with it! Go!
+Dialogue: 0,0:22:24.72,0:22:27.96,Default,,0,0,0,,- A large battlecruiser from Omega has\Njust arrived to our nebula.
+Dialogue: 0,0:22:27.98,0:22:31.17,Default,,0,0,0,,Great Computer, situation critical.\NWhat are your instructions?
+Dialogue: 0,0:22:31.50,0:22:37.04,Default,,0,0,0,,{\i1}- So they received the message? Excellent.\NThis will spare us the long demonstrative voyage.{\i0}
+Dialogue: 0,0:22:37.08,0:22:39.56,Default,,0,0,0,,{\i1}Operation Deva, phase IV{\i0}
+Dialogue: 0,0:22:40.17,0:22:44.40,Default,,0,0,0,,{\i1}Phase IV to be executed in three hours.{\i0}
+Dialogue: 0,0:22:44.43,0:22:48.71,Default,,0,0,0,,- By your order, Great Computer.\NOperation Deva's phase IV in three hours.
+Dialogue: 0,0:22:49.05,0:22:53.16,Default,,0,0,0,,- And what now?\N- No worries, this was expected.
+Dialogue: 0,0:22:53.31,0:22:57.33,Default,,0,0,0,,We have our methods against then,\Nand secret ways to leave if needed.
+Dialogue: 0,0:22:57.54,0:23:00.00,Default,,0,0,0,,We can't delay the operation any further.
+Dialogue: 0,0:23:00.18,0:23:03.19,Default,,0,0,0,,We'll move all time coordinates by three hours.
+Dialogue: 0,0:23:07.18,0:23:09.90,Default,,0,0,0,,By the secret universe! Their robots\Nare surrounding them.
+Dialogue: 0,0:23:09.99,0:23:13.81,Default,,0,0,0,,Alert! Attack! The enemy's approaching. \NYour mission is to destroy them!
+Dialogue: 0,0:23:13.86,0:23:17.81,Default,,0,0,0,,Halt their advance by all means!\NThen move back and spread out!
+Dialogue: 0,0:23:17.84,0:23:21.89,Default,,0,0,0,,Unit 1, your attack is now earlier than planned.\NTo battle stations, immediately!
+Dialogue: 0,0:23:39.91,0:23:42.36,Default,,0,0,0,,Their attack has already begun.\NIt's underway!
+Dialogue: 0,0:23:47.56,0:23:50.28,Default,,0,0,0,,Open fire! Alright, fire at your will!
+Dialogue: 0,0:23:56.26,0:23:59.28,Default,,0,0,0,,- There's no time to waste! We have to move\Nfast!
+Dialogue: 0,0:24:22.13,0:24:26.24,Default,,0,0,0,,- What are they doing? Why are they\Nslowing down? Don't they know–
+Dialogue: 0,0:24:29.49,0:24:33.07,Default,,0,0,0,,Of course. The force field.\NHow could I forget that?
+Dialogue: 0,0:24:33.11,0:24:35.38,Default,,0,0,0,,Well, I have a lot in my mind now...
+Dialogue: 0,0:24:36.52,0:24:38.50,Default,,0,0,0,,There they come! They made it!
+Dialogue: 0,0:24:38.90,0:24:41.60,Default,,0,0,0,,- Pierrot, go ahead! I'll cover!
+Dialogue: 0,0:24:43.84,0:24:45.48,Default,,0,0,0,,Go, I said!
+Dialogue: 0,0:24:52.20,0:24:53.46,Default,,0,0,0,,- We're too far away.
+Dialogue: 0,0:25:09.70,0:25:11.59,Default,,0,0,0,,- Go, Metro! Try to help him!
+Dialogue: 0,0:25:30.75,0:25:32.45,Default,,0,0,0,,- You do your things quite well.
+Dialogue: 0,0:25:32.48,0:25:34.60,Default,,0,0,0,,- Now is not the time for chitchat!
+Dialogue: 0,0:25:35.59,0:25:39.04,Default,,0,0,0,,- Where are the heliocars? We should've \Nalready seen them by now.
+Dialogue: 0,0:25:40.14,0:25:42.24,Default,,0,0,0,,- It's open! Quickly, quickly!
+Dialogue: 0,0:25:51.83,0:25:52.63,Default,,0,0,0,,- No!
+Dialogue: 0,0:26:17.86,0:26:19.81,Default,,0,0,0,,Subtitles and translation: Liskomato
+Dialogue: 0,0:26:21.32,0:26:24.23,Default,,0,0,0,,Based on PAN Vision's Finnish dub of "Once Upon a Time... Space"
+Dialogue: 0,0:26:25.60,0:26:29.60,Default,,0,0,0,,This is a fansub that has no association with\Nthe original creators.
+Dialogue: 0,0:26:33.25,0:26:35.85,Default,,0,0,0,,Subtitled: 5th October 2023

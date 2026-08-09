@@ -1,0 +1,279 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: Spore,Palatino Sans EA,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.37,0:00:43.92,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:01:44.48,0:01:47.53,Default,,0,0,0,,Episode 25: The Clash of Titans
+Dialogue: 0,0:02:25.29,0:02:28.71,Default,,0,0,0,,- Yes, ladies and gentlemen! With those\Nweapons that I have, –
+Dialogue: 0,0:02:28.74,0:02:31.92,Default,,0,0,0,,and with those that I will get,\Nshall Omega's tale end!
+Dialogue: 0,0:02:32.26,0:02:36.45,Default,,0,0,0,,I will send them an ultimatum,\Nand that'll be my last word.
+Dialogue: 0,0:02:36.50,0:02:40.55,Default,,0,0,0,,I will give them 24 hours to surrender\Nto my governance, or else...
+Dialogue: 0,0:02:40.31,0:02:43.00,Default,,0,0,0,,- But you do know, General,\Nthat they won't surrender?
+Dialogue: 0,0:02:43.19,0:02:46.76,Default,,0,0,0,,- Then it shall be war, and I promise\Nto eat them in one piece!
+Dialogue: 0,0:02:46.78,0:02:49.65,Default,,0,0,0,,- Yeah, the general eats them!
+Dialogue: 0,0:02:49.68,0:02:55.50,Default,,0,0,0,,- According to our intelligence reports, \Ntheir new heavy cruisers are in action and powerful.
+Dialogue: 0,0:02:56.32,0:02:59.93,Default,,0,0,0,,- Their cruisers? HAHAHAHAH!\NThey just have {\i1}four!{\i0}
+Dialogue: 0,0:03:00.15,0:03:02.67,Default,,0,0,0,,Just the {\i1}Nautilus{\i0} can blow them up from\Nthe sky!
+Dialogue: 0,0:03:02.87,0:03:05.78,Default,,0,0,0,,But what are we waiting for? \NI'll bring something else, –
+Dialogue: 0,0:03:05.84,0:03:08.23,Default,,0,0,0,,the eagles of space, {\i1}giants!{\i0}
+Dialogue: 0,0:03:08.30,0:03:11.51,Default,,0,0,0,,Compared to these, their new cruisers\Nare chicks, –
+Dialogue: 0,0:03:11.53,0:03:13.17,Default,,0,0,0,,{\i1}teeny-tiny-little chicks!{\i0}
+Dialogue: 0,0:03:12.92,0:03:17.98,Default,,0,0,0,,- Teeny-tiny-little-eeny-miney-little-wittle chicks!\NTeeny-tiny-eheheheheh!
+Dialogue: 0,0:03:18.21,0:03:22.00,Default,,0,0,0,,- Tell us of those allies who manufacture\Nthe weapons, mister General.
+Dialogue: 0,0:03:22.16,0:03:26.70,Default,,0,0,0,,- The great day is already nearly at hand, I don't see\Nany reason to keep you in excitement, heheh...
+Dialogue: 0,0:03:26.96,0:03:32.03,Default,,0,0,0,,{\i1}Our ally is Nebula NGC-6188,\Nin southern reaches of Scorpio.{\i0}
+Dialogue: 0,0:03:32.07,0:03:34.25,Default,,0,0,0,,{\i1}Their capital city is Yama.{\i0}
+Dialogue: 0,0:03:34.32,0:03:36.68,Default,,0,0,0,,There they manufacture our amazing weapons!
+Dialogue: 0,0:03:36.78,0:03:40.11,Default,,0,0,0,,And they will deliver them as long as we like!
+Dialogue: 0,0:03:40.96,0:03:43.83,Default,,0,0,0,,- And they are of course humans, General?
+Dialogue: 0,0:03:43.86,0:03:46.73,Default,,0,0,0,,- Uh, well, not quite. I wouldn't say it like that...
+Dialogue: 0,0:03:47.26,0:03:50.38,Default,,0,0,0,,- What, then?\N- They are... They are...
+Dialogue: 0,0:03:50.50,0:03:54.00,Default,,0,0,0,,They're machines! Robots! That's what they are!\NAnd why not?
+Dialogue: 0,0:03:54.05,0:03:56.15,Default,,0,0,0,,They are governed by the Great Computer.
+Dialogue: 0,0:03:56.18,0:04:00.48,Default,,0,0,0,,And now the Consul, who spent time there,\Nshall tell you of them.
+Dialogue: 0,0:04:00.52,0:04:04.95,Default,,0,0,0,,- They are unbelievable! So strong,\Nso precise! The best technology ever!
+Dialogue: 0,0:04:05.00,0:04:08.52,Default,,0,0,0,,It's inhuman, t-that's right,\Ninhuman!
+Dialogue: 0,0:04:08.62,0:04:13.15,Default,,0,0,0,,I would say it was Cassiopeia's lucky day\Nwhen they decided to ally with us!
+Dialogue: 0,0:04:13.18,0:04:15.70,Default,,0,0,0,,We were lucky! Ah hah haa!
+Dialogue: 0,0:04:17.43,0:04:20.63,Default,,0,0,0,,- Honoured Consul, if their power is\Nas you described it as, –
+Dialogue: 0,0:04:20.64,0:04:23.53,Default,,0,0,0,,what guarantees have we of their loyalty?
+Dialogue: 0,0:04:23.62,0:04:26.08,Default,,0,0,0,,- Always the joker, aren't you Professor?
+Dialogue: 0,0:04:26.09,0:04:32.58,Default,,0,0,0,,Don't you understand? They are controlled\Nby a manmade computer, so it is always loyal to man!
+Dialogue: 0,0:04:33.12,0:04:36.31,Default,,0,0,0,,- Alright! Now we will vote for the \Nultimatum towards Omega!
+Dialogue: 0,0:04:44.10,0:04:48.85,Default,,0,0,0,,- But they are humans like us.\NIt would be ridiculous to go against them.
+Dialogue: 0,0:04:48.91,0:04:52.79,Default,,0,0,0,,- Six votes, plus mine counted as double.\NProposition approved!
+Dialogue: 0,0:04:56.20,0:05:00.64,Default,,0,0,0,,Send this ultimatum directly to Omega,\Nand make sure they understand!
+Dialogue: 0,0:05:00.67,0:05:03.76,Default,,0,0,0,,I want their response in 24 hours.\NAlright, take it!
+Dialogue: 0,0:05:06.49,0:05:09.69,Default,,0,0,0,,Now you might want to know,\Nhere's my plan.
+Dialogue: 0,0:05:09.71,0:05:12.50,Default,,0,0,0,,When we have taken over Omega,\Nwe will attack Yama.
+Dialogue: 0,0:05:12.55,0:05:15.98,Default,,0,0,0,,Yes, but one fly at a time.\NI have other ideas too.
+Dialogue: 0,0:05:16.98,0:05:19.18,Default,,0,0,0,,What, what now? Who gave the permission\Nto disturb?
+Dialogue: 0,0:05:19.45,0:05:23.10,Default,,0,0,0,,- General, message from the Great\NComputer. Ultra-urgent.
+Dialogue: 0,0:05:26.18,0:05:29.56,Default,,0,0,0,,- He is notifying me of their ships' \Narrival as agreed on.
+Dialogue: 0,0:05:29.92,0:05:33.18,Default,,0,0,0,,H-huh? What?! Who's saying- {\i1}An ultimatum?{\i0}
+Dialogue: 0,0:05:33.26,0:05:37.12,Default,,0,0,0,,{\i1}Unconditional surrender?? {\b1}24 hours to respond?!{\b0}{\i0}
+Dialogue: 0,0:05:37.16,0:05:40.05,Default,,0,0,0,,{\i1}How dare they!{\i0} \NIf they want it, then {\i1}they shall!{\i0}
+Dialogue: 0,0:05:40.24,0:05:43.31,Default,,0,0,0,,I order general mobilization!
+Dialogue: 0,0:05:43.45,0:05:46.64,Default,,0,0,0,,They shall see, {\i1}Grouchly is not to be provoked!{\i0}
+Dialogue: 0,0:05:45.62,0:05:46.65,Default,,0,0,0,,- General.
+Dialogue: 0,0:05:46.73,0:05:52.55,Default,,0,0,0,,Would you calmly explain what's the situation,\Nand let the vote decide before you order anything?
+Dialogue: 0,0:05:53.86,0:05:54.89,Default,,0,0,0,,- General.
+Dialogue: 0,0:05:55.39,0:05:59.66,Default,,0,0,0,,Cancel the ultimatum towards Omega,\Nand ask them to fight on our side.
+Dialogue: 0,0:06:00.93,0:06:04.66,Default,,0,0,0,,- Always sometimes the stupidest believes\Nhimself to be the wisest, –
+Dialogue: 0,0:06:04.70,0:06:09.16,Default,,0,0,0,,and decides to use raw power instead of\Nhis brains.
+Dialogue: 0,0:06:09.20,0:06:14.45,Default,,0,0,0,,- But this is a mutiny! This is a coup! Who's \Nresponsible? Now's the time to figure this out, boss!
+Dialogue: 0,0:06:14.21,0:06:19.29,Default,,0,0,0,,- Guards, arrest them! Arrest them all!\N{\i1}ONLY I COMMAND THE STATE!{\i0}
+Dialogue: 0,0:06:17.73,0:06:19.33,Default,,0,0,0,,- Well said, boss!
+Dialogue: 0,0:06:20.17,0:06:24.02,Default,,0,0,0,,- And as if Yama's threat looming over\Nthe Confederacy wasn't enough, –
+Dialogue: 0,0:06:24.04,0:06:28.37,Default,,0,0,0,,now we have received a harsh-worded\Nultimatum from Cassiopeia.
+Dialogue: 0,0:06:28.52,0:06:33.39,Default,,0,0,0,,To explain it, gentlemen, I have brought\Nthe chief of interstellar police, Colonel Pierre.
+Dialogue: 0,0:06:33.61,0:06:38.48,Default,,0,0,0,,- Against Yama, strategically,\Nwe have no chance of success.
+Dialogue: 0,0:06:39.17,0:06:43.71,Default,,0,0,0,,Against Cassiopeia, our new cruisers\Nmight win even against superior firepower.
+Dialogue: 0,0:06:45.76,0:06:48.53,Default,,0,0,0,,- We all agree on when it comes to Cassiopeia.
+Dialogue: 0,0:06:48.68,0:06:49.67,Default,,0,0,0,,Yes, maybe, but...
+Dialogue: 0,0:06:49.68,0:06:53.03,Default,,0,0,0,,It would be a two-front war.\NTo me that feels absolutely stupid.
+Dialogue: 0,0:06:53.14,0:06:56.27,Default,,0,0,0,,- Why don't we offer up as the General's\Nallies against Yama?
+Dialogue: 0,0:06:56.02,0:06:58.29,Default,,0,0,0,,- That thought came to my mind, Doctor Newman.
+Dialogue: 0,0:06:58.34,0:07:02.14,Default,,0,0,0,,But he thinks Yama as his ally.\NHe would surely decline our suggestion.
+Dialogue: 0,0:07:03.55,0:07:06.57,Default,,0,0,0,,(- We have new information. It is important.)
+Dialogue: 0,0:07:06.64,0:07:08.86,Default,,0,0,0,,We just received very grave news.
+Dialogue: 0,0:07:08.89,0:07:12.64,Default,,0,0,0,,The Great Computer has delivered\Nan ultimatum to General Grouchly.
+Dialogue: 0,0:07:12.94,0:07:15.65,Default,,0,0,0,,- Yes, just like it said it would do...
+Dialogue: 0,0:07:15.91,0:07:20.21,Default,,0,0,0,,- But now he would agree to your suggestion.\N- Grouchly has no choice.
+Dialogue: 0,0:07:20.27,0:07:22.91,Default,,0,0,0,,- And together we could even have a chance.
+Dialogue: 0,0:07:23.01,0:07:25.16,Default,,0,0,0,,- Oh, not even a great chance...
+Dialogue: 0,0:07:25.20,0:07:29.34,Default,,0,0,0,,- Let us make the condition be that Cassiopeia\Nreturns to our Confederacy.
+Dialogue: 0,0:07:29.37,0:07:31.49,Default,,0,0,0,,And then we can propose co-operation.
+Dialogue: 0,0:07:31.54,0:07:36.54,Default,,0,0,0,,- Very well! And I can say that the Colonel's \Nsuggestion has been accepted unilaterally.
+Dialogue: 0,0:07:36.78,0:07:39.42,Default,,0,0,0,,- That I would return to the Confederacy,\Nnow that I am the dictator?
+Dialogue: 0,0:07:39.46,0:07:42.06,Default,,0,0,0,,{\i1}NEVER! Not in a lifetime!{\i0}
+Dialogue: 0,0:07:42.08,0:07:46.58,Default,,0,0,0,,Never! Besides, what use would they be to us?\NWhat matter?
+Dialogue: 0,0:07:46.62,0:07:49.25,Default,,0,0,0,,- Yeah! One, two, three and I will\Ncrush them both!
+Dialogue: 0,0:07:49.29,0:07:53.56,Default,,0,0,0,,The Computer, Yama, Omega, everyone!\NI'm the greatest! {\i1}I will crush them!{\i0}
+Dialogue: 0,0:07:53.56,0:07:57.16,Default,,0,0,0,,- Crush them, just like you said boss!\NAhahahahahahahaa!
+Dialogue: 0,0:07:57.33,0:08:01.46,Default,,0,0,0,,{\i1}- Our fleet is approaching, General.\NThe first ships are joining the formation!{\i0}
+Dialogue: 0,0:08:01.50,0:08:06.09,Default,,0,0,0,,- You know your orders! You shoot without \Nwarning {\i1}anything{\i0} that moves in the sky!
+Dialogue: 0,0:08:06.22,0:08:08.84,Default,,0,0,0,,{\i1}All of{\i0} Omega's ships are your targets!
+Dialogue: 0,0:08:52.43,0:08:56.59,Default,,0,0,0,,- "Unless you cancel your decision, I will\Norder all of our battleships to shoot without warning."
+Dialogue: 0,0:08:56.69,0:08:58.88,Default,,0,0,0,,That was his response. Insanity!
+Dialogue: 0,0:08:59.02,0:09:01.31,Default,,0,0,0,,- There goes mankind's only chance.
+Dialogue: 0,0:09:01.42,0:09:04.55,Default,,0,0,0,,- He is bluffing, surely.\NBut what should we do, do we help still?
+Dialogue: 0,0:09:04.67,0:09:08.26,Default,,0,0,0,,- There's no reason to risk our\Nships during this situation.
+Dialogue: 0,0:09:08.28,0:09:10.16,Default,,0,0,0,,They are needed in real action.
+Dialogue: 0,0:09:10.36,0:09:13.25,Default,,0,0,0,,- What do we then do?\N- I agree with Bighead.
+Dialogue: 0,0:09:13.27,0:09:16.96,Default,,0,0,0,,We must go help regardless of Grouchly.\NIt's our war.
+Dialogue: 0,0:09:17.31,0:09:21.13,Default,,0,0,0,,- Why don't we send some little ships\Nto distract them, –
+Dialogue: 0,0:09:21.19,0:09:23.26,Default,,0,0,0,,if our forces are not enough?
+Dialogue: 0,0:09:27.84,0:09:31.03,Default,,0,0,0,,- In any case we should have intelligence\Nunits at the ready.
+Dialogue: 0,0:09:31.05,0:09:34.35,Default,,0,0,0,,We need to get accurate intelligence\Nreports for review.
+Dialogue: 0,0:09:34.42,0:09:38.46,Default,,0,0,0,,- So I will suggest the following: Two small ships,\N{\i1}Dragonfly{\i0} class, for diversion, –
+Dialogue: 0,0:09:38.50,0:09:43.68,Default,,0,0,0,,and a small fighter unit as an observation\Noutpost from some distance to help in need.
+Dialogue: 0,0:09:46.28,0:09:49.70,Default,,0,0,0,,You are the only crew with knowledge\Nof the enemy.
+Dialogue: 0,0:09:49.85,0:09:53.21,Default,,0,0,0,,You know their reactions. That's why I called you.
+Dialogue: 0,0:09:53.35,0:09:57.17,Default,,0,0,0,,- I agree completely about the subject\Nmatter, Colonel, and we have a bone to pick too.
+Dialogue: 0,0:09:57.36,0:10:00.93,Default,,0,0,0,,But in order to succeed in the mission,\NI will need more crew members.
+Dialogue: 0,0:10:03.93,0:10:07.30,Default,,0,0,0,,One Dragonfly should be enough.\NSo I will suggest the following:
+Dialogue: 0,0:10:07.77,0:10:11.31,Default,,0,0,0,,We approach the enemy, and try\Nto breach their defenses.
+Dialogue: 0,0:10:21.45,0:10:25.65,Default,,0,0,0,,Ready! Fire without warning!\NShoot to kill, let's go!
+Dialogue: 0,0:10:56.81,0:10:58.92,Default,,0,0,0,,Send in the Space Eels!
+Dialogue: 0,0:11:12.23,0:11:15.06,Default,,0,0,0,,What now? That many losses?!
+Dialogue: 0,0:11:15.13,0:11:20.18,Default,,0,0,0,,{\i1}- Cassiopeia. You have no chance. Surrender.{\i0}
+Dialogue: 0,0:11:20.54,0:11:22.44,Default,,0,0,0,,- Contact the General, quickly!
+Dialogue: 0,0:11:24.78,0:11:28.86,Default,,0,0,0,,Bad news. Over half of the fighting\Nforce has already been destroyed –
+Dialogue: 0,0:11:28.89,0:11:32.16,Default,,0,0,0,,and we received the following message:
+Dialogue: 0,0:11:32.39,0:11:35.96,Default,,0,0,0,,{\i1}You have no chance. Surrender.{\i0}
+Dialogue: 0,0:11:35.99,0:11:39.13,Default,,0,0,0,,- What?! Surrender? Never! Get it?\NFor ever!
+Dialogue: 0,0:11:39.15,0:11:42.27,Default,,0,0,0,,Send in reinforcements!\NAlright, show them who we are!
+Dialogue: 0,0:11:42.30,0:11:44.63,Default,,0,0,0,,Alright!\N- Show them who we are!
+Dialogue: 0,0:11:45.16,0:11:50.01,Default,,0,0,0,,- As you command, General. Third\NCruiser Fleet, on you go! Enemy contact!
+Dialogue: 0,0:11:54.53,0:11:56.65,Default,,0,0,0,,- Funny to be side by side like this again.
+Dialogue: 0,0:11:56.80,0:12:00.01,Default,,0,0,0,,In this little bucket, just like \Nthe old times, right?
+Dialogue: 0,0:12:00.06,0:12:03.49,Default,,0,0,0,,- That's right. But our mission isn't funny.
+Dialogue: 0,0:12:03.64,0:12:05.96,Default,,0,0,0,,Maybe we shouldn't think on it too much.
+Dialogue: 0,0:12:06.00,0:12:07.57,Default,,0,0,0,,If everything doesn't go right...
+Dialogue: 0,0:12:08.01,0:12:11.28,Default,,0,0,0,,It is very likely that this is the finale\Nfor everyone.
+Dialogue: 0,0:12:11.30,0:12:15.95,Default,,0,0,0,,- True, but we have seen worse.\NFor example those Saurians, and the Green Planet!
+Dialogue: 0,0:12:16.55,0:12:19.43,Default,,0,0,0,,That was a picnic, compared to this.
+Dialogue: 0,0:12:19.56,0:12:21.93,Default,,0,0,0,,- How about the rocket bomb \Nheading towards Earth?
+Dialogue: 0,0:12:22.37,0:12:27.16,Default,,0,0,0,,{\i1}- This is the commander. We have to leave you here.\NYou will soon contact the enemy.{\i0}
+Dialogue: 0,0:12:28.26,0:12:31.44,Default,,0,0,0,,Good luck to everyone. \NOur thoughts are with you.
+Dialogue: 0,0:12:34.87,0:12:39.32,Default,,0,0,0,,Alright, I will go though the whole thing\None more time. It's important, so listen.
+Dialogue: 0,0:12:39.42,0:12:42.56,Default,,0,0,0,,I assume that they have not been programmed\Nto detect our arrival.
+Dialogue: 0,0:12:42.98,0:12:45.69,Default,,0,0,0,,So the greatest problem is getting\Nphysically in.
+Dialogue: 0,0:12:45.78,0:12:48.52,Default,,0,0,0,,- And also back out, so we can tell everything!
+Dialogue: 0,0:12:48.54,0:12:54.12,Default,,0,0,0,,- If I can see them get open, I will record, \Ndisassemble and by word, get everything back working again like always!
+Dialogue: 0,0:12:54.33,0:12:56.22,Default,,0,0,0,,- True! Metro is top-notch!
+Dialogue: 0,0:12:56.32,0:13:01.59,Default,,0,0,0,,- Yes, it all roots back from the Greeks' Trojan Horse.\NBack in the times of antique there was–
+Dialogue: 0,0:13:02.51,0:13:05.34,Default,,0,0,0,,Yes, alright then. Culture can wait!
+Dialogue: 0,0:13:05.76,0:13:10.00,Default,,0,0,0,,Our only problem is that in order to choose\Nour target, we have to follow them.
+Dialogue: 0,0:13:10.16,0:13:14.06,Default,,0,0,0,,Follow their instructions and do as they say.\NI'll go through it all one last time.
+Dialogue: 0,0:13:24.24,0:13:28.67,Default,,0,0,0,,General, our fighting ships' losses are\N80%. What do we do?
+Dialogue: 0,0:13:28.69,0:13:32.19,Default,,0,0,0,,{\i1}- They have their losses too! \NThey are losing their ships as well!{\i0}
+Dialogue: 0,0:13:32.32,0:13:36.51,Default,,0,0,0,,And we have the best in reserve, too!\NThe {\i1}Nautilus{\i0}! Set them loose!
+Dialogue: 0,0:13:36.60,0:13:40.15,Default,,0,0,0,,{\i1}- Roger. Of course, General!\NBut in actuality, the enemy–{\i0}
+Dialogue: 0,0:13:40.20,0:13:45.27,Default,,0,0,0,,They will all die! You will win in the name\Nof Cassiopeia and your General! You win!
+Dialogue: 0,0:13:45.28,0:13:49.41,Default,,0,0,0,,{\i1}- We will win in the name of Cassiopeia and\Nour General! We win!{\i0}
+Dialogue: 0,0:13:51.69,0:13:56.52,Default,,0,0,0,,Enemy fleet! Ready, set, to battle stations!\NOn we go, let's go.
+Dialogue: 0,0:13:56.57,0:14:01.97,Default,,0,0,0,,- Okay. This is {\i1}Bluebird{\i0}, sending message\Nto Yaman forces. Message to Yama, do you hear?
+Dialogue: 0,0:14:02.23,0:14:08.14,Default,,0,0,0,,I repeat, this is {\i1}Bluebird{\i0} from Omega,\Ncontacting Yama! Do you hear?
+Dialogue: 0,0:14:18.33,0:14:22.03,Default,,0,0,0,,{\i1}- Be rational. Admit already that you cannot win.{\i0}
+Dialogue: 0,0:14:22.04,0:14:24.96,Default,,0,0,0,,{\i1}The reasonable thing would\Nbe to surrender, otherwise you will be destroyed.{\i0}
+Dialogue: 0,0:14:26.04,0:14:31.69,Default,,0,0,0,,Ready! First line! {\i1}Nautilus{\i0}, ready for contact!\NAttack, in the name of Cassiopeia!
+Dialogue: 0,0:14:32.48,0:14:34.56,Default,,0,0,0,,- Message to Yaman forces!
+Dialogue: 0,0:14:34.75,0:14:39.12,Default,,0,0,0,,Hey, have to say it, Pierrot, but I don't\Nthink this idea is going to work.
+Dialogue: 0,0:14:39.32,0:14:43.01,Default,,0,0,0,,- It has to. Otherwise we–\N- They have put some specialist of theirs on the move.
+Dialogue: 0,0:14:43.07,0:14:46.83,Default,,0,0,0,,Top technicians are analyzing the source\Nof our message, where it is coming from.
+Dialogue: 0,0:14:46.88,0:14:51.07,Default,,0,0,0,,They will most likely also notice by probing\Nthat we are alone, unless it is a trap.
+Dialogue: 0,0:14:52.12,0:14:53.89,Default,,0,0,0,,Who knows what's going to happen?
+Dialogue: 0,0:14:54.25,0:14:59.13,Default,,0,0,0,,{\i1}- This is the Yama Attack Force.\NWe received your message. What do you want?{\i0}
+Dialogue: 0,0:15:01.37,0:15:04.74,Default,,0,0,0,,This is {\i1}Bluebird{\i0} from Omega.\NWe have an urgent message.
+Dialogue: 0,0:15:04.78,0:15:08.30,Default,,0,0,0,,Important information. It is necessary\Nto talk to your leader.
+Dialogue: 0,0:15:08.98,0:15:13.58,Default,,0,0,0,,{\i1}What information is it? We will receive \Nthe information. Let it come.{\i0}
+Dialogue: 0,0:15:14.69,0:15:18.39,Default,,0,0,0,,- No, it is secret, top secret.\NWe ask permission to come to your safety.
+Dialogue: 0,0:15:18.41,0:15:22.06,Default,,0,0,0,,We are most likely being followed. \NThis is urgent! I repeat, urgent!
+Dialogue: 0,0:15:22.53,0:15:27.07,Default,,0,0,0,,{\i1}- So be it. Follow instructions.\NOne of our ships will escort you.{\i0}
+Dialogue: 0,0:16:25.64,0:16:27.87,Default,,0,0,0,,{\i1}- You can exit the ship.{\i0}
+Dialogue: 0,0:16:45.14,0:16:49.72,Default,,0,0,0,,- All of our ships destroyed, and not a\Nsingle one hit anywhere! What do we do?
+Dialogue: 0,0:16:49.76,0:16:52.92,Default,,0,0,0,,- The General demanded we fight\Nto the end, so that's what we shall do!
+Dialogue: 0,0:16:53.57,0:16:56.50,Default,,0,0,0,,But Admiral, the war is over! 'Twould be suicide!
+Dialogue: 0,0:16:56.57,0:16:59.36,Default,,0,0,0,,Our magnicifent ships, all of our men! Admiral!
+Dialogue: 0,0:16:59.50,0:17:04.19,Default,,0,0,0,,- Orders are orders, Commodore!\NSecond line of Nautilus, ready for contact!
+Dialogue: 0,0:17:04.21,0:17:05.99,Default,,0,0,0,,In the name of Cassiopeia!
+Dialogue: 0,0:17:23.95,0:17:28.98,Default,,0,0,0,,Two plus two. Four.\NThen remove four from six, two remains.
+Dialogue: 0,0:17:30.34,0:17:31.50,Default,,0,0,0,,Hey!
+Dialogue: 0,0:17:35.92,0:17:37.21,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:17:43.66,0:17:48.22,Default,,0,0,0,,The coast is clear. You can come, but there's\Ntwo more inside.
+Dialogue: 0,0:17:48.38,0:17:52.39,Default,,0,0,0,,Most likely in the cockpit. Well,\Nif the warning is alright, be on your guard.
+Dialogue: 0,0:17:52.51,0:17:55.42,Default,,0,0,0,,Not even a sound. And of course, warn Psi as well.
+Dialogue: 0,0:17:56.39,0:17:58.73,Default,,0,0,0,,Well, not bad, what do you say?
+Dialogue: 0,0:18:23.20,0:18:28.32,Default,,0,0,0,,Oh no, not the Nautilus! Not the Nautilus, they're gone!\N- Into dust!
+Dialogue: 0,0:18:29.33,0:18:32.17,Default,,0,0,0,,- And now... Now... Is our turn, sir...
+Dialogue: 0,0:18:34.46,0:18:37.02,Default,,0,0,0,,{\i1}- This is the Great Computer.{\i0}
+Dialogue: 0,0:18:37.81,0:18:41.05,Default,,0,0,0,,{\i1}It seems stupidity knows no bounds.{\i0}
+Dialogue: 0,0:18:41.26,0:18:46.63,Default,,0,0,0,,{\i1}You are not accepting the obvious truth.\NYou are forcing us into a finishing strike.{\i0}
+Dialogue: 0,0:18:46.75,0:18:51.51,Default,,0,0,0,,{\i1}This is our final message.\NEither you capitulate in one hour, –{\i0}
+Dialogue: 0,0:18:51.55,0:18:56.17,Default,,0,0,0,,{\i1}or we will blow up Cassiopeia itself.\NThe whole planet.{\i0}
+Dialogue: 0,0:18:56.56,0:18:58.20,Default,,0,0,0,,{\i1}Transmission over.{\i0}
+Dialogue: 0,0:18:59.06,0:19:01.40,Default,,0,0,0,,We should contact the General.
+Dialogue: 0,0:19:15.77,0:19:17.40,Default,,0,0,0,,If I'm not mistaken.
+Dialogue: 0,0:19:19.49,0:19:20.57,Default,,0,0,0,,I'm not!
+Dialogue: 0,0:19:22.07,0:19:24.59,Default,,0,0,0,,- Aah, the rockets and torpedos! By the thousands!
+Dialogue: 0,0:19:24.67,0:19:28.03,Default,,0,0,0,,Did you really think I would bring you\Nhere by mistake?
+Dialogue: 0,0:19:30.08,0:19:32.62,Default,,0,0,0,,Half an hour. Do we make it in that time.
+Dialogue: 0,0:19:33.44,0:19:35.94,Default,,0,0,0,,When it blows, we should be as far\Naway from here as possible.
+Dialogue: 0,0:19:35.98,0:19:38.09,Default,,0,0,0,,- Uh-huh.\N- Well, to action.
+Dialogue: 0,0:19:40.53,0:19:42.37,Default,,0,0,0,,We must find the main computer.
+Dialogue: 0,0:19:42.80,0:19:47.61,Default,,0,0,0,,{\i1}- That's what it said. Either you surrender,\Nor we will blow up Cassiopeia itself, the planet!{\i0}
+Dialogue: 0,0:19:48.11,0:19:49.83,Default,,0,0,0,,- What sort of forces remain?
+Dialogue: 0,0:19:49.84,0:19:52.85,Default,,0,0,0,,{\i1}- Not even the tenth of the fleet, General.\NTotal annihilation!{\i0}
+Dialogue: 0,0:19:52.91,0:19:54.68,Default,,0,0,0,,- All ships gone...
+Dialogue: 0,0:19:54.77,0:19:57.83,Default,,0,0,0,,And they're going to destroy our planet...
+Dialogue: 0,0:19:57.87,0:20:00.79,Default,,0,0,0,,{\i1}- It doesn't leave much leeway.{\i0}\N- We have no choice.
+Dialogue: 0,0:20:00.83,0:20:02.35,Default,,0,0,0,,We must surrender.
+Dialogue: 0,0:20:02.93,0:20:07.89,Default,,0,0,0,,Well, when you have to, you have to.\NNotify them, I surrender.
+Dialogue: 0,0:20:16.19,0:20:18.05,Default,,0,0,0,,The brains of the spaceship.
+Dialogue: 0,0:20:32.48,0:20:34.53,Default,,0,0,0,,Getting here took seven minutes.
+Dialogue: 0,0:20:34.55,0:20:38.79,Default,,0,0,0,,Alright. I'll time it to 20 minutes.\NOkay, they don't disturb.
+Dialogue: 0,0:20:39.25,0:20:41.87,Default,,0,0,0,,But it'll only leave us three minutes.\NWhat do you say?
+Dialogue: 0,0:20:43.04,0:20:45.37,Default,,0,0,0,,Okay, now we have to find them again.\NLet's move.
+Dialogue: 0,0:20:54.89,0:20:56.46,Default,,0,0,0,,Let's try this.
+Dialogue: 0,0:20:59.20,0:21:03.06,Default,,0,0,0,,- We lose too much time this way, Metro.\NLet's move. Come on, quickly!
+Dialogue: 0,0:21:04.23,0:21:06.51,Default,,0,0,0,,- Look, I can't do miracles either!
+Dialogue: 0,0:21:06.76,0:21:11.26,Default,,0,0,0,,- Into dust, destroyed, almost like the \N{\i1}Nautilus{\i0} never even existed!
+Dialogue: 0,0:21:11.35,0:21:14.26,Default,,0,0,0,,By the dozens, Colonel, it's breathtaking!
+Dialogue: 0,0:21:14.30,0:21:18.64,Default,,0,0,0,,So stunning! Just like you thought, Colonel,\Nthey were powerless!
+Dialogue: 0,0:21:18.66,0:21:21.64,Default,,0,0,0,,{\i1}- And our children... Any word from them,\NCommander?{\i0}
+Dialogue: 0,0:21:21.87,0:21:26.35,Default,,0,0,0,,{\i1}- No, Colonel. Not a word since \Nthey contacted the enemy.{\i0}
+Dialogue: 0,0:21:27.59,0:21:32.00,Default,,0,0,0,,- Yes, we respect you coming here, but\Nwas the message so important?
+Dialogue: 0,0:21:32.44,0:21:35.04,Default,,0,0,0,,- Don't you realize the importance of the matter?!
+Dialogue: 0,0:21:35.12,0:21:40.83,Default,,0,0,0,,I told you, Omega is not accepting your conditions\Nand is right now preparing its secret weapon!
+Dialogue: 0,0:21:40.86,0:21:43.52,Default,,0,0,0,,- What about us? We don't want to die for Omega.
+Dialogue: 0,0:21:43.56,0:21:47.73,Default,,0,0,0,,We're young. We want to live and build\Nour future with you.
+Dialogue: 0,0:21:47.86,0:21:52.86,Default,,0,0,0,,- Alright. I'll ask instructions for your case.\NWait here in the meantime.
+Dialogue: 0,0:22:03.19,0:22:06.79,Default,,0,0,0,,On the contrary, pray do friendly follow us.
+Dialogue: 0,0:22:07.05,0:22:08.65,Default,,0,0,0,,- Yeah, and quickly!
+Dialogue: 0,0:22:32.23,0:22:37.42,Default,,0,0,0,,{\i1}This is Commander Herring from Nautilus-23!\NAdmiral, do you see this?{\i0}
+Dialogue: 0,0:22:37.52,0:22:41.01,Default,,0,0,0,,{\i1}A star. It's strange, Admiral!\NWhat do we do? Do we shoot it?{\i0}
+Dialogue: 0,0:22:41.64,0:22:45.69,Default,,0,0,0,,No, no no no! Don't shoot it, fool!\NDon't even try!
+Dialogue: 0,0:22:45.89,0:22:48.12,Default,,0,0,0,,- If you haven't noticed, there's another.
+Dialogue: 0,0:22:48.25,0:22:50.98,Default,,0,0,0,,{\i1}Your time is up. How will you respond?{\i0}
+Dialogue: 0,0:22:51.00,0:22:54.90,Default,,0,0,0,,We- We-we-we comply, or I mean, \Nwe beg, we... We surrender!
+Dialogue: 0,0:22:54.91,0:22:57.28,Default,,0,0,0,,{\i1}- Unconditionally?{\i0}\N- Unconditionally.
+Dialogue: 0,0:22:57.54,0:23:03.20,Default,,0,0,0,,{\i1}Very well. Notify the General that we are\Nsending people to govern over Cassiopeia.{\i0}
+Dialogue: 0,0:23:03.24,0:23:05.73,Default,,0,0,0,,{\i1}We will take over your ships.{\i0}
+Dialogue: 0,0:23:15.74,0:23:19.54,Default,,0,0,0,,Only seven minutes left until the computer\Nexplodes and blocks all the ways!
+Dialogue: 0,0:24:10.86,0:24:12.42,Default,,0,0,0,,Engines ready.
+Dialogue: 0,0:24:12.85,0:24:15.46,Default,,0,0,0,,The ship is now ready for lift-off, Captain.
+Dialogue: 0,0:24:15.56,0:24:17.37,Default,,0,0,0,,- Ready. Everyone set!
+Dialogue: 0,0:24:17.37,0:24:19.25,Default,,0,0,0,,- Ready.\N- Ready.
+Dialogue: 0,0:24:20.97,0:24:22.44,Default,,0,0,0,,- Alright. Let's go, Metro.
+Dialogue: 0,0:24:29.44,0:24:30.84,Default,,0,0,0,,{\i1}- Alright, Metro, let's go!{\i0}
+Dialogue: 0,0:24:30.88,0:24:34.92,Default,,0,0,0,,- Now now now. Let's take it calmly,\Nyoung man. I have some trouble.
+Dialogue: 0,0:24:34.97,0:24:41.53,Default,,0,0,0,,I know that I stored the data 422372,\Nbut also 423271. So, uh...
+Dialogue: 0,0:24:41.59,0:24:46.88,Default,,0,0,0,,Well, the multi-factor code 432217 is \Ninfluencing, uh... Let's start over.
+Dialogue: 0,0:24:46.90,0:24:50.59,Default,,0,0,0,,{\i1}- Metro, we have three minutes!\NThen the whole junk is going to explode!{\i0}
+Dialogue: 0,0:24:50.64,0:24:53.42,Default,,0,0,0,,{\i1}Let's go!!{\i0}\N- What a harsh tone, I do my best!
+Dialogue: 0,0:24:55.63,0:25:03.64,Default,,0,0,0,,I could try 42317 or 43217.\NIt's not that hard, I guess.
+Dialogue: 0,0:25:02.36,0:25:03.65,Default,,0,0,0,,{\i1}- Metro, two minutes!{\i0}
+Dialogue: 0,0:25:04.11,0:25:09.00,Default,,0,0,0,,- All of Cassiopeia's forces have now been \Nbeaten. Good news to all the survivors.
+Dialogue: 0,0:25:09.03,0:25:12.04,Default,,0,0,0,,{\i1}- We're in attack readiness,\Nbut what about our children?{\i0}
+Dialogue: 0,0:25:12.22,0:25:17.77,Default,,0,0,0,,- Not a word. The battle has ceased.\NI'm afraid we have to classify them as MIA.
+Dialogue: 0,0:25:31.13,0:25:36.68,Default,,0,0,0,,Of course! 43271, I knew it!\NMaestro can check my memory units.
+Dialogue: 0,0:25:57.22,0:26:01.32,Default,,0,0,0,,Ugh, it's so frustrating to waste\Ntime on frivolities.
+Dialogue: 0,0:26:04.38,0:26:07.53,Default,,0,0,0,,And may I ask, who was forgotten once again?
+Dialogue: 0,0:26:09.93,0:26:12.15,Default,,0,0,0,,Translation and subtitles: Liskomato
+Dialogue: 0,0:26:13.18,0:26:16.37,Default,,0,0,0,,Based on PAN Vision's 2000's Finnish dub of\N"Once Upon a Time... Space"
+Dialogue: 0,0:26:16.90,0:26:20.94,Default,,0,0,0,,This is a fansub that has no relation to\Nthe original creators.
+Dialogue: 0,0:26:22.30,0:26:26.44,Default,,0,0,0,,Subtitles made: 16th October 2023

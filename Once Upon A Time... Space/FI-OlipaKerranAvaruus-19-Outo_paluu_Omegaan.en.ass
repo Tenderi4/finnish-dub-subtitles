@@ -1,0 +1,312 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.57,0:00:43.90,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:01:44.35,0:01:47.38,Default,,0,0,0,,Episode 19: The Strange Return to Omega
+Dialogue: 0,0:01:58.00,0:02:01.42,Default,,0,0,0,,- No, no, no, that's not the way to-\NWhy the rush?
+Dialogue: 0,0:02:01.45,0:02:04.31,Default,,0,0,0,,Try to be at least polite!\NHey, hey, hey...
+Dialogue: 0,0:02:05.05,0:02:08.49,Default,,0,0,0,,- It's nice that you come with us to\NPort Doppler, Master. Thank you.
+Dialogue: 0,0:02:08.51,0:02:13.25,Default,,0,0,0,,- It's been a while since we were on the deck\Nof the {\i1}Cosmopolitan{\i0}. Back then we were space cadets.
+Dialogue: 0,0:02:13.34,0:02:16.52,Default,,0,0,0,,Do you remember those times, Psi?\N- Don't you even say good day?
+Dialogue: 0,0:02:17.29,0:02:20.78,Default,,0,0,0,,I came to see you and you were about to leave\Nwithout me!\N- Metro!
+Dialogue: 0,0:02:21.66,0:02:27.03,Default,,0,0,0,,Maestro said that my circuits have been\Nupdated. So, I'm now better than before the last model.
+Dialogue: 0,0:02:27.06,0:02:29.45,Default,,0,0,0,,- We're so happy to get you back!
+Dialogue: 0,0:02:29.50,0:02:31.81,Default,,0,0,0,,- Now we're together again.\NThis is going to be fun.
+Dialogue: 0,0:02:32.06,0:02:35.27,Default,,0,0,0,,I would suggest more dignity than that, Lieutenant.
+Dialogue: 0,0:02:35.96,0:02:39.89,Default,,0,0,0,,Why haven't we left? We're late!\N{\i1}- The ship is malfunctioning, sir.{\i0}
+Dialogue: 0,0:02:39.91,0:02:44.13,Default,,0,0,0,,{\i1}Power failure in the second engine's propulsion.\NOur departure will be delayed.{\i0}
+Dialogue: 0,0:02:44.55,0:02:46.82,Default,,0,0,0,,We might be late from the {\i1}Cosmopolitan{\i0}.
+Dialogue: 0,0:02:46.93,0:02:49.72,Default,,0,0,0,,Strange. There's never been any issues\Non this route before.
+Dialogue: 0,0:02:49.75,0:02:52.15,Default,,0,0,0,,It's always because of sabotage in the movies!
+Dialogue: 0,0:02:52.28,0:02:54.85,Default,,0,0,0,,Who would benefit from this, anyway?
+Dialogue: 0,0:02:54.89,0:03:01.45,Default,,0,0,0,,Well, my young friends, now that {\i1}Cosmopolitan{\i0}\Nis going to be missed, you can get there with\Nthe next shuttle in ten days.
+Dialogue: 0,0:03:01.47,0:03:04.50,Default,,0,0,0,,There's still so much to show you...
+Dialogue: 0,0:03:04.71,0:03:08.03,Default,,0,0,0,,No! I feel that we must get aboard the\NCosmopolitan {\i1}now.{\i0}
+Dialogue: 0,0:03:08.05,0:03:12.00,Default,,0,0,0,,I think we should do as Psi says.\NMy experience says she is right.
+Dialogue: 0,0:03:12.07,0:03:15.95,Default,,0,0,0,,But what could we do?\NIt's departing soon and we can't take off.
+Dialogue: 0,0:03:16.43,0:03:20.02,Default,,0,0,0,,Aren't there any other shuttles?\N{\i1}- Question has already been sent.{\i0}
+Dialogue: 0,0:03:20.05,0:03:23.18,Default,,0,0,0,,{\i1}Central computer says response negative,\Nresponse negative...{\i0}
+Dialogue: 0,0:03:23.20,0:03:28.11,Default,,0,0,0,,Tell me, my friend, how long do you except\Nthe repairs to last?\N{\i1}- About two hours, sir.{\i0}
+Dialogue: 0,0:03:28.22,0:03:32.14,Default,,0,0,0,,Two hours, really? Scandalous!\NHave you not heard my approximation?
+Dialogue: 0,0:03:32.16,0:03:36.81,Default,,0,0,0,,This ridiculous shuttle can catch up with the\N{\i1}Cosmopolitan{\i0} even if it had departed.
+Dialogue: 0,0:03:36.97,0:03:41.50,Default,,0,0,0,,What do you think?\N- The procedure is unusual but perhaps it could work.
+Dialogue: 0,0:03:57.86,0:04:00.44,Default,,0,0,0,,So, my mechanical friend,\Nwhere are we?
+Dialogue: 0,0:04:00.55,0:04:06.32,Default,,0,0,0,,{\i1}- We are travelling at maximum speed, sir.\NSoon we will approach the Cosmopolitan.{\i0}
+Dialogue: 0,0:04:06.96,0:04:10.51,Default,,0,0,0,,- It's right! We will be at the ship very soon.
+Dialogue: 0,0:04:11.64,0:04:14.05,Default,,0,0,0,,- Pilot, I would like to send a message\Nto the ship.
+Dialogue: 0,0:04:14.47,0:04:16.36,Default,,0,0,0,,Tell them to open the docking bay.
+Dialogue: 0,0:04:16.76,0:04:17.64,Default,,0,0,0,,{\i1}- Roger.{\i0}
+Dialogue: 0,0:04:18.81,0:04:23.97,Default,,0,0,0,,{\i1}This is shuttle X-41 speaking. We request permission to enter the Cosmopolitan.{\i0}
+Dialogue: 0,0:04:24.16,0:04:27.01,Default,,0,0,0,,{\i1}We request entrance through the docking bay.{\i0}
+Dialogue: 0,0:04:30.00,0:04:32.09,Default,,0,0,0,,How should I respond, Commodore?
+Dialogue: 0,0:04:32.40,0:04:36.63,Default,,0,0,0,,- Agree to the request. There's no reason to\Ndeny them entry to the ship.
+Dialogue: 0,0:04:36.66,0:04:41.62,Default,,0,0,0,,Send a message, but watch that Generix\Nenters their service and doesn't leave them\Nfor a second.
+Dialogue: 0,0:04:59.50,0:05:03.60,Default,,0,0,0,,{\i1}- My name is Generix. I have been assigned\Nto your group.{\i0}
+Dialogue: 0,0:05:03.84,0:05:07.98,Default,,0,0,0,,- And why, pray tell? I'm here, if you haven't\Nnoticed.
+Dialogue: 0,0:05:08.37,0:05:11.37,Default,,0,0,0,,{\i1}- What did you say?{\i0}\N- N-nothing, nothing!
+Dialogue: 0,0:05:12.37,0:05:15.03,Default,,0,0,0,,Did you recognize those guys?
+Dialogue: 0,0:05:15.08,0:05:18.71,Default,,0,0,0,,{\i1}- This is the first cabin. I recommend it to sirs.{\i0}
+Dialogue: 0,0:05:18.73,0:05:21.18,Default,,0,0,0,,{\i1}The second, further, is good for the miss.{\i0}
+Dialogue: 0,0:05:21.69,0:05:24.26,Default,,0,0,0,,But I reserved a combined cabin. I want that.
+Dialogue: 0,0:05:24.59,0:05:25.39,Default,,0,0,0,,{\i1}- Eh.{\i0}
+Dialogue: 0,0:05:31.13,0:05:34.06,Default,,0,0,0,,You have done well. Thank you, Generix.\NYou can go now.
+Dialogue: 0,0:05:34.18,0:05:38.75,Default,,0,0,0,,{\i1}- Wrong, sir. My task is to stay with you \Nfor every moment.{\i0}
+Dialogue: 0,0:05:39.14,0:05:44.13,Default,,0,0,0,,Well, I'm glad for your diligence,\Nbut would you be so kind as to leave?
+Dialogue: 0,0:05:44.22,0:05:46.71,Default,,0,0,0,,Get out, Generix. That's an order.
+Dialogue: 0,0:05:46.80,0:05:49.47,Default,,0,0,0,,{\i1}- You will dine with the Commodore.{\i0}
+Dialogue: 0,0:05:52.97,0:05:57.41,Default,,0,0,0,,I don't like this.\N- The journey has exhausted you. Try to rest now, Psi.
+Dialogue: 0,0:05:57.48,0:06:01.74,Default,,0,0,0,,No, not that, but something else.\NI just don't know, what.
+Dialogue: 0,0:06:01.77,0:06:04.81,Default,,0,0,0,,I'll leave you to rest. Metro will watch \Nover you. Do as you wish.
+Dialogue: 0,0:06:05.01,0:06:09.68,Default,,0,0,0,,I shall, but I would like to shake that\Nbolt rack, Generix.
+Dialogue: 0,0:06:09.78,0:06:13.00,Default,,0,0,0,,I don't know if you noticed,\Nbut he's much bigger than you.
+Dialogue: 0,0:06:13.02,0:06:17.35,Default,,0,0,0,,Oh yeah? You might not remember what happened\Nwith my clash with Goldenbar, then.
+Dialogue: 0,0:06:17.38,0:06:19.55,Default,,0,0,0,,And what was the result, pray tell?
+Dialogue: 0,0:06:20.37,0:06:23.95,Default,,0,0,0,,{\i1}- Ladies and gentlemen, we are\Nnow flying past the asteroid belt.{\i0}
+Dialogue: 0,0:06:23.97,0:06:27.73,Default,,0,0,0,,{\i1}- We would like you to notice the beautiful\Nsights that open up...{\i0}
+Dialogue: 0,0:06:38.15,0:06:42.22,Default,,0,0,0,,- Yes, you're right, dear.\NJust like what I said to Rudolph.
+Dialogue: 0,0:06:42.24,0:06:45.08,Default,,0,0,0,,- Our heroes arrive a bit late.\NWelcome.
+Dialogue: 0,0:06:45.11,0:06:49.19,Default,,0,0,0,,How long has it been since our last meeting?\NIt's great to have you here.
+Dialogue: 0,0:06:50.06,0:06:54.43,Default,,0,0,0,,I would like to introduce our officers:\NOur medical specialist, professor Bernand, -
+Dialogue: 0,0:06:55.02,0:06:58.13,Default,,0,0,0,,Our computers expert, lieutenant Celia, -
+Dialogue: 0,0:06:58.16,0:07:01.00,Default,,0,0,0,,With her plays... Sorry, kidding.
+Dialogue: 0,0:07:01.15,0:07:02.67,Default,,0,0,0,,My deputy skipper -
+Dialogue: 0,0:07:03.58,0:07:05.10,Default,,0,0,0,,Captain Harold, -
+Dialogue: 0,0:07:05.27,0:07:06.77,Default,,0,0,0,,Our law expert Lawry, -
+Dialogue: 0,0:07:06.80,0:07:09.81,Default,,0,0,0,,And on course will keep us\NNavigator Foster.
+Dialogue: 0,0:07:12.56,0:07:17.70,Default,,0,0,0,,Lieutenant, you must tell us,\Nhow did you manage to turn that rocket?
+Dialogue: 0,0:07:17.72,0:07:20.42,Default,,0,0,0,,It must be an interesting story!
+Dialogue: 0,0:07:24.53,0:07:27.24,Default,,0,0,0,,Why don't we dance, Lieutenant?
+Dialogue: 0,0:07:30.16,0:07:32.19,Default,,0,0,0,,Commodore, who's that man on the left?
+Dialogue: 0,0:07:32.81,0:07:36.75,Default,,0,0,0,,- Oh, that's Foster.\NHe's an excellent officer.
+Dialogue: 0,0:07:37.08,0:07:41.61,Default,,0,0,0,,He would've been commander for a long time now,\Nif he hadn't the tendency to drink.
+Dialogue: 0,0:07:41.64,0:07:47.31,Default,,0,0,0,,- This ship was so empty. No chatmates. Now,\Nthis is going to be so much fun.
+Dialogue: 0,0:07:47.38,0:07:50.04,Default,,0,0,0,,We have time to acclimate, Lieutenant.
+Dialogue: 0,0:07:50.07,0:07:54.96,Default,,0,0,0,,- No, no, no. Not into question! I can't\Nlet me come here, I'll make them listen!
+Dialogue: 0,0:07:55.60,0:07:58.37,Default,,0,0,0,,- I hope you come to visit the bridge.
+Dialogue: 0,0:07:58.40,0:08:04.00,Default,,0,0,0,,You must be interested in the equipment.\NIt's a far cry from your Spacebug, -
+Dialogue: 0,0:08:04.14,0:08:06.77,Default,,0,0,0,,Uh, I mean Dragonfly.
+Dialogue: 0,0:08:06.86,0:08:10.25,Default,,0,0,0,,Yes, it is almost an insult to compare\Nit to this.
+Dialogue: 0,0:08:10.38,0:08:13.05,Default,,0,0,0,,Mhm-yes, Dragonfly, of course...
+Dialogue: 0,0:08:13.12,0:08:15.70,Default,,0,0,0,,- And who honours us with their absence?
+Dialogue: 0,0:08:15.72,0:08:18.68,Default,,0,0,0,,Only a beautiful woman would do so,\NI guess.
+Dialogue: 0,0:08:18.71,0:08:23.13,Default,,0,0,0,,- You are mistaken, Lieutenant.\N- The empty seat is of Chief Mechanic Walter's, -
+Dialogue: 0,0:08:23.15,0:08:25.36,Default,,0,0,0,,and today he feels ill.
+Dialogue: 0,0:08:25.38,0:08:29.34,Default,,0,0,0,,I have noticed depression in him,\Nand I don't really know, what to do.
+Dialogue: 0,0:08:29.95,0:08:33.81,Default,,0,0,0,,When fear of space strikes...\N- Do you wanna dance?
+Dialogue: 0,0:08:33.97,0:08:37.70,Default,,0,0,0,,I'd really like to, Lieutenant.\NSo, what'd you say?
+Dialogue: 0,0:08:43.05,0:08:44.90,Default,,0,0,0,,Okay, let's chat here.
+Dialogue: 0,0:08:45.27,0:08:49.56,Default,,0,0,0,,I'm really glad you're on this flight,\Nyou and Lieutenant Pierrot.
+Dialogue: 0,0:08:49.59,0:08:52.29,Default,,0,0,0,,You're the only guys I can talk to.
+Dialogue: 0,0:08:53.27,0:08:56.64,Default,,0,0,0,,Something strange's going on.\NI can't even explain.
+Dialogue: 0,0:08:57.39,0:09:00.47,Default,,0,0,0,,All these new officers came from\NPort Doppler.
+Dialogue: 0,0:09:00.68,0:09:05.84,Default,,0,0,0,,Yeah, they're good at their job, but I can't\Ncontact them. Almost like they aren't here.
+Dialogue: 0,0:09:06.10,0:09:10.56,Default,,0,0,0,,- This isn't the first time when you \Nget new crew, right?
+Dialogue: 0,0:09:10.63,0:09:15.85,Default,,0,0,0,,- No, but this is different. These guys,\NI don't know, they're creepy. Yeah...
+Dialogue: 0,0:09:15.98,0:09:20.91,Default,,0,0,0,,Thankfully there's Engineer Walter.\NMy old acquaintance, even though he's a bit weird, too.
+Dialogue: 0,0:09:21.24,0:09:24.63,Default,,0,0,0,,- What about Commodore?\N- I've known him for years, -
+Dialogue: 0,0:09:24.66,0:09:29.08,Default,,0,0,0,,And still, he's a bit weird too. Or I mean, \NI don't know. Maybe I'm messed up.
+Dialogue: 0,0:09:48.02,0:09:51.50,Default,,0,0,0,,- He spoke of Spacebug.\NHow did he know of that ship?
+Dialogue: 0,0:09:51.68,0:09:55.00,Default,,0,0,0,,What's going on, Pierrot?\NI feel something's seriously wrong.
+Dialogue: 0,0:09:55.22,0:09:57.38,Default,,0,0,0,,- What about the Commodore?\NIs he worried?
+Dialogue: 0,0:09:57.40,0:10:00.72,Default,,0,0,0,,- I can't make any sense of him.\NI tried to make contact.
+Dialogue: 0,0:10:01.22,0:10:05.29,Default,,0,0,0,,No telepathical connection seemed to work\Non him, not at all.
+Dialogue: 0,0:10:05.33,0:10:08.75,Default,,0,0,0,,Almost like there was a shield,\Nnothing went through.
+Dialogue: 0,0:10:09.16,0:10:12.01,Default,,0,0,0,,- Mental blocks are taught on the third \Ndegree of telepathy.
+Dialogue: 0,0:10:12.03,0:10:15.06,Default,,0,0,0,,- But he isn't psionic!\NAnd when I tried...
+Dialogue: 0,0:10:18.92,0:10:21.36,Default,,0,0,0,,- Watch out, he's ears full of microphones.
+Dialogue: 0,0:10:21.40,0:10:26.00,Default,,0,0,0,,- There you are, Lieutenant Pierrot!\N- Hi.\N- Do you claim to be {\i1}the{\i0} Lieutenant Pierrot from Omega?
+Dialogue: 0,0:10:26.16,0:10:28.49,Default,,0,0,0,,No, you don't look like a great hero.
+Dialogue: 0,0:10:28.51,0:10:30.57,Default,,0,0,0,,No, not at all!
+Dialogue: 0,0:10:31.28,0:10:34.48,Default,,0,0,0,,- Hey, who was that man?\N{\i1}- Walter. He is ill.{\i0}
+Dialogue: 0,0:10:43.56,0:10:48.17,Default,,0,0,0,,- All right, Metro. Are you sure you understood?\N- Of course! Do I look stupid to you?!
+Dialogue: 0,0:10:48.37,0:10:51.00,Default,,0,0,0,,- Don't get mad, buddy. Now's not the time.
+Dialogue: 0,0:10:58.00,0:11:01.53,Default,,0,0,0,,- Why don't you sit over there? \NYou two could fit on the same chair.
+Dialogue: 0,0:11:01.64,0:11:04.59,Default,,0,0,0,,You can see Jupiter in front of us.\NWe're now approaching it.
+Dialogue: 0,0:11:04.61,0:11:06.39,Default,,0,0,0,,Look. It is beautiful.
+Dialogue: 0,0:11:06.42,0:11:09.13,Default,,0,0,0,,- Commodore, with all due respect,\Nwe know the area.
+Dialogue: 0,0:11:09.56,0:11:12.28,Default,,0,0,0,,- Yes, of course.\NForgive me, Lieutenant. I forgot.
+Dialogue: 0,0:11:12.43,0:11:15.53,Default,,0,0,0,,{\i1}- Emergency message. We have received a distress call.{\i0}
+Dialogue: 0,0:11:15.58,0:11:17.04,Default,,0,0,0,,- Let's listen.
+Dialogue: 0,0:11:17.12,0:11:21.63,Default,,0,0,0,,{\i1}- Cargo ship Jethro! Cargo ship Jethro!\NThis is cargo ship Jethro!{\i0}
+Dialogue: 0,0:11:22.02,0:11:26.59,Default,,0,0,0,,{\i1}Destination: Port Doppler! We have a mutiny! We're under attack!{\i0}
+Dialogue: 0,0:11:27.02,0:11:30.97,Default,,0,0,0,,- To Jethro. This is {\i1}Cosmopolitan{\i0}. \NMessage received.
+Dialogue: 0,0:11:31.28,0:11:34.50,Default,,0,0,0,,Declare your location and tell us,\Nwhat we could do.
+Dialogue: 0,0:11:35.87,0:11:39.50,Default,,0,0,0,,{\i1}- This is cargo ship Jethro. Correction:\NSituation has returned to normal, -{\i0}
+Dialogue: 0,0:11:39.53,0:11:43.78,Default,,0,0,0,,{\i1}forgive us for the wrong message.\NOur radio center was glitching, -{\i0}
+Dialogue: 0,0:11:43.85,0:11:46.32,Default,,0,0,0,,{\i1}cancelling distress call. All's well!{\i0}
+Dialogue: 0,0:11:46.34,0:11:52.06,Default,,0,0,0,,{\i1}Cosmopolitan, we're passing over you from\Nstarboard in 8 minutes. All's well! Out.{\i0}
+Dialogue: 0,0:11:52.10,0:11:55.54,Default,,0,0,0,,- Strange, really strange, isn't it?
+Dialogue: 0,0:11:55.59,0:11:58.69,Default,,0,0,0,,- Yes, strange indeed. What do you think?
+Dialogue: 0,0:12:00.78,0:12:03.57,Default,,0,0,0,,{\i1}- Cargo ship Jethro in four minutes.{\i0}
+Dialogue: 0,0:12:03.59,0:12:08.81,Default,,0,0,0,,{\i1}Flight path doesn't match given information.\NMust evade for four degrees to avoid collision.{\i0}
+Dialogue: 0,0:12:08.83,0:12:11.22,Default,,0,0,0,,- Do you understand, what's going on,\NCommodore?
+Dialogue: 0,0:12:13.07,0:12:15.56,Default,,0,0,0,,{\i1}- Cargo ship Jethro approaching...{\i0}
+Dialogue: 0,0:12:31.09,0:12:33.48,Default,,0,0,0,,- Commodore, can you steer closer?
+Dialogue: 0,0:12:33.54,0:12:37.20,Default,,0,0,0,,- Cosmopolitan doesn't move like Dragonfly,\NLieutenant.
+Dialogue: 0,0:12:37.23,0:12:39.85,Default,,0,0,0,,- There's shuttles.\N- If there are any survivors.
+Dialogue: 0,0:12:40.29,0:12:44.92,Default,,0,0,0,,- She has launched her escape pods.\NShe could explode at any moment.
+Dialogue: 0,0:12:45.05,0:12:49.24,Default,,0,0,0,,- Could we go look?\N- Yeah, you must let us go. It's your duty.
+Dialogue: 0,0:12:49.39,0:12:54.66,Default,,0,0,0,,- Prepare a shuttle for Lieutenant Pierrot\Nwith basic crew. Launch immediately.
+Dialogue: 0,0:13:24.95,0:13:30.13,Default,,0,0,0,,- No sign of survivors.\N- It's a real inferno, there's no chance.
+Dialogue: 0,0:13:30.28,0:13:35.88,Default,,0,0,0,,Horrible. How could this happen?\N- Accidents, explosions, those happen, -
+Dialogue: 0,0:13:35.97,0:13:39.86,Default,,0,0,0,,Who knows?\N- Before that came that strange message...
+Dialogue: 0,0:13:40.76,0:13:43.28,Default,,0,0,0,,- Better return. What else can we do?
+Dialogue: 0,0:14:01.33,0:14:04.33,Default,,0,0,0,,- Aah, here they are, our great heroes!
+Dialogue: 0,0:14:04.35,0:14:08.94,Default,,0,0,0,,Hey, do you now admit that this world is \Nmessed up, eh?
+Dialogue: 0,0:14:08.96,0:14:12.10,Default,,0,0,0,,Hey, hey wait- I want-
+Dialogue: 0,0:14:13.95,0:14:17.44,Default,,0,0,0,,- No, something's wrong, and when I\Nthink about that accident...
+Dialogue: 0,0:14:17.54,0:14:20.47,Default,,0,0,0,,- Of course we are both bothered by that\Nburning ship...
+Dialogue: 0,0:14:20.60,0:14:25.91,Default,,0,0,0,,- Not just that. Something is off. Everything just\Ncontinues, and I can't understand anything.
+Dialogue: 0,0:14:25.93,0:14:28.22,Default,,0,0,0,,Metro, did you do as I asked?
+Dialogue: 0,0:14:28.73,0:14:32.34,Default,,0,0,0,,- Of course.\N- Well?\N- Well, I didn't spot anything.
+Dialogue: 0,0:14:32.37,0:14:37.74,Default,,0,0,0,,They're not usual work. Usually I can read\Nandroids like books. These ones resist my rays.
+Dialogue: 0,0:14:37.92,0:14:40.02,Default,,0,0,0,,Just like humans.
+Dialogue: 0,0:14:40.24,0:14:44.29,Default,,0,0,0,,- And still what, Metro?\N- Uh, nothing I can name.
+Dialogue: 0,0:14:44.35,0:14:47.29,Default,,0,0,0,,Those answers, they're too carefully\Nplanned out.
+Dialogue: 0,0:14:47.43,0:14:49.47,Default,,0,0,0,,I have to investigate them.
+Dialogue: 0,0:14:49.50,0:14:51.78,Default,,0,0,0,,- Hey, what's going on here?
+Dialogue: 0,0:14:52.06,0:14:56.65,Default,,0,0,0,,I don't claim to like Commodore\NRobin much, but still...
+Dialogue: 0,0:14:56.68,0:15:00.82,Default,,0,0,0,,He seems to have changed a lot\Nsince last we met. Do you remember, Psi?
+Dialogue: 0,0:15:00.85,0:15:04.30,Default,,0,0,0,,He has changed... But it could also be the age.
+Dialogue: 0,0:15:04.33,0:15:08.56,Default,,0,0,0,,- Yeah, maybe. And I must still say that\Nsomething's off.
+Dialogue: 0,0:15:08.67,0:15:11.82,Default,,0,0,0,,I don't trust any of {\i1}Cosmopolitan{\i0}'s\Nofficers.
+Dialogue: 0,0:15:11.92,0:15:15.71,Default,,0,0,0,,Except Foster, even though he's drunk.\N- You may be right.
+Dialogue: 0,0:15:16.10,0:15:19.88,Default,,0,0,0,,Yeah, I feel like he might've tried\Nto tell us something.
+Dialogue: 0,0:15:20.23,0:15:24.49,Default,,0,0,0,,Stay here. I'll try to find him and\Nask if he has anything to tell.
+Dialogue: 0,0:15:25.19,0:15:28.39,Default,,0,0,0,,- Our heroes are curious, have started\Nto doubt us.
+Dialogue: 0,0:15:28.46,0:15:31.02,Default,,0,0,0,,They must be followed.\N- I knew they were a bother.
+Dialogue: 0,0:15:31.05,0:15:33.63,Default,,0,0,0,,We shouldn't have let them here.
+Dialogue: 0,0:15:33.68,0:15:37.88,Default,,0,0,0,,- We did everything we could.\NNow we must just tolerate the situation.
+Dialogue: 0,0:15:37.98,0:15:40.50,Default,,0,0,0,,- Just a little accident, and that's that.
+Dialogue: 0,0:15:40.65,0:15:42.89,Default,,0,0,0,,- No, they are known too well.
+Dialogue: 0,0:15:42.91,0:15:47.38,Default,,0,0,0,,I must remind you, Lieutenant, that your task\Nwas to follow the Lieutenant precisely, -
+Dialogue: 0,0:15:47.40,0:15:50.03,Default,,0,0,0,,and so far you haven't succeeded that well.
+Dialogue: 0,0:15:50.05,0:15:52.22,Default,,0,0,0,,- I shall do my best.
+Dialogue: 0,0:15:52.90,0:15:57.79,Default,,0,0,0,,- What comes to you, Captain Generix,\Ncounter subtly Lieutenant Psi's and -
+Dialogue: 0,0:15:57.81,0:16:01.70,Default,,0,0,0,,her android's actions.\NAvoid unnecessary violence, if possible.
+Dialogue: 0,0:16:01.73,0:16:03.37,Default,,0,0,0,,If not, then...
+Dialogue: 0,0:16:03.45,0:16:07.78,Default,,0,0,0,,{\i1}- Commodore, it wouldn't take much\Nto crush her and her tin can.{\i0}
+Dialogue: 0,0:16:07.81,0:16:12.95,Default,,0,0,0,,- Too many have already paid for \Nexcess overconfidence.\N- What do we do with Captain Foster?
+Dialogue: 0,0:16:13.08,0:16:17.99,Default,,0,0,0,,- Oh yeah. Recently he has been of harm to us.\NIt seems we have to liquidate him.
+Dialogue: 0,0:16:18.05,0:16:20.45,Default,,0,0,0,,I trust you fully, Captain Harold.
+Dialogue: 0,0:16:31.71,0:16:35.18,Default,,0,0,0,,- You've been avoiding me, Lieutenant.\NI'm sad.
+Dialogue: 0,0:16:35.23,0:16:39.77,Default,,0,0,0,,That wasn't much fun, Lieutenant.\NI already thought we had it well.
+Dialogue: 0,0:16:57.36,0:16:59.26,Default,,0,0,0,,- Okay okay, what do you want?
+Dialogue: 0,0:16:59.29,0:17:02.58,Default,,0,0,0,,- Nothing, Foster. We want to help.\NYou're drunk.
+Dialogue: 0,0:17:02.61,0:17:05.15,Default,,0,0,0,,Come, follow us Foster. No trouble.
+Dialogue: 0,0:17:05.18,0:17:08.13,Default,,0,0,0,,- No... No... No..\N- Just come with us. Come, Foster.
+Dialogue: 0,0:17:09.51,0:17:12.77,Default,,0,0,0,,- No... No...\N- Argh... Urrrrgh...
+Dialogue: 0,0:17:21.29,0:17:22.16,Default,,0,0,0,,- Hey!
+Dialogue: 0,0:17:23.33,0:17:26.96,Default,,0,0,0,,- What happened to the officer?\N- Foster caused trouble, like always.
+Dialogue: 0,0:17:27.01,0:17:30.38,Default,,0,0,0,,In his drunkedness he picked a fight with\Ncaptain Harold, nothing serious.
+Dialogue: 0,0:17:43.11,0:17:47.35,Default,,0,0,0,,- It's getting worse. He must\Nbe ready by tomorrow. He must!
+Dialogue: 0,0:17:47.38,0:17:50.83,Default,,0,0,0,,- I'm not sure, I cannot be certain.\NThere's a lot of circuits to check for here.
+Dialogue: 0,0:17:51.10,0:17:52.86,Default,,0,0,0,,- Tomorrow, professor!
+Dialogue: 0,0:17:53.01,0:17:55.90,Default,,0,0,0,,- I can only promise you, Commodore,\Nthat I do my best.
+Dialogue: 0,0:17:58.78,0:18:01.58,Default,,0,0,0,,- Mmm, interesting, as Maestro would \Nalways say!
+Dialogue: 0,0:18:08.06,0:18:09.70,Default,,0,0,0,,{\i1}- Who do you want to see?{\i0}
+Dialogue: 0,0:18:09.95,0:18:13.10,Default,,0,0,0,,- Captain Foster.\N{\i1}- Follow me.{\i0}
+Dialogue: 0,0:18:13.19,0:18:16.59,Default,,0,0,0,,- He is in hibernation, and guests would \Nonly disturb him.
+Dialogue: 0,0:18:16.80,0:18:18.64,Default,,0,0,0,,- Only one minute, nothing else.
+Dialogue: 0,0:18:18.99,0:18:24.77,Default,,0,0,0,,- I said, all visits would only interfere with \Nthe treatments. Unfortunately I cannot authorize them!
+Dialogue: 0,0:18:28.12,0:18:33.34,Default,,0,0,0,,- Hibernation for drunkedness. Unheard of,\Nright?\N- Pierrot, that's what I mean!
+Dialogue: 0,0:18:33.37,0:18:35.59,Default,,0,0,0,,Now Foster is out of action, \Nlike Walter!
+Dialogue: 0,0:18:36.32,0:18:38.39,Default,,0,0,0,,- Metro, did you find anything interesting?
+Dialogue: 0,0:18:38.73,0:18:41.77,Default,,0,0,0,,- Interesting, huh? I don't know if it\Ninterests you, -
+Dialogue: 0,0:18:41.79,0:18:46.14,Default,,0,0,0,,but Captain Harold has a total of \N25 801 circuits.
+Dialogue: 0,0:18:46.94,0:18:49.71,Default,,0,0,0,,Is that interesting to you?\NDecide for yourselves.
+Dialogue: 0,0:18:50.30,0:18:52.61,Default,,0,0,0,,- Are you sure?\N- They're all robots.
+Dialogue: 0,0:18:52.83,0:18:56.11,Default,,0,0,0,,- At least, he is. More accurately said, a humanoid.
+Dialogue: 0,0:18:56.24,0:18:59.13,Default,,0,0,0,,And you're right.\NThere's many of them aboard.
+Dialogue: 0,0:19:00.58,0:19:05.66,Default,,0,0,0,,- Just as I thought. Except that these\Nare top quality. You can't invade their thoughts.
+Dialogue: 0,0:19:06.09,0:19:10.24,Default,,0,0,0,,- We have located the real captain Harold.\NAnd Foster, and the rest.
+Dialogue: 0,0:19:10.26,0:19:11.88,Default,,0,0,0,,I hope we are not too late.
+Dialogue: 0,0:19:11.91,0:19:14.46,Default,,0,0,0,,- But why is that? What's their purpose?
+Dialogue: 0,0:19:14.49,0:19:16.98,Default,,0,0,0,,- If we find the others, they can tell \Nus what's going on.
+Dialogue: 0,0:19:17.16,0:19:21.57,Default,,0,0,0,,One thing is certain: We can't attack\Nthis ship by the two of us.
+Dialogue: 0,0:19:21.91,0:19:24.72,Default,,0,0,0,,Sorry, should've said by the three of us.\NWe need help.
+Dialogue: 0,0:19:25.15,0:19:26.91,Default,,0,0,0,,- Who would help us?
+Dialogue: 0,0:19:27.20,0:19:30.24,Default,,0,0,0,,- Let's split up and look around,\Nokay?
+Dialogue: 0,0:19:31.56,0:19:32.80,Default,,0,0,0,,Are these containers?
+Dialogue: 0,0:19:33.32,0:19:37.21,Default,,0,0,0,,- Yes. We keep our spare parts for the ship\Nhere for possible repairs.
+Dialogue: 0,0:19:44.31,0:19:49.46,Default,,0,0,0,,- It's -3 degrees here. We use heat suits here as \Nprotection against the cold.
+Dialogue: 0,0:20:02.74,0:20:05.86,Default,,0,0,0,,- Really interesting, I must say.\NInteresting.
+Dialogue: 0,0:20:05.89,0:20:07.55,Default,,0,0,0,,{\i1}- Hey, you.{\i0}\N- Excuse me?
+Dialogue: 0,0:20:07.57,0:20:11.98,Default,,0,0,0,,{\i1}- Visitors are not allowed to this area.{\i0}\N- Oh, really? I didn't know. Forgive me.
+Dialogue: 0,0:20:12.07,0:20:13.91,Default,,0,0,0,,{\i1}- Everything all right, Sergeant?{\i0}
+Dialogue: 0,0:20:14.07,0:20:17.67,Default,,0,0,0,,{\i1}- I shall deal with this matter.\N- Roger, Captain.{\i0}
+Dialogue: 0,0:20:17.70,0:20:19.05,Default,,0,0,0,,- We'll, I'm off!
+Dialogue: 0,0:20:23.64,0:20:25.60,Default,,0,0,0,,Aha, a zero-gravity shaft!
+Dialogue: 0,0:20:33.08,0:20:35.09,Default,,0,0,0,,As if I'm being followed.
+Dialogue: 0,0:20:35.31,0:20:39.21,Default,,0,0,0,,Ooh, a parallel line! Ascending path!
+Dialogue: 0,0:20:43.44,0:20:45.81,Default,,0,0,0,,- There it is again. How touching.
+Dialogue: 0,0:20:49.64,0:20:51.83,Default,,0,0,0,,- Here I am! Just alright...
+Dialogue: 0,0:20:52.02,0:20:54.79,Default,,0,0,0,,Oh no! Wasn't there supposed to be a door?
+Dialogue: 0,0:20:55.01,0:20:57.87,Default,,0,0,0,,What?!\N{\i1}- Curiosity is dangerous.{\i0}
+Dialogue: 0,0:20:58.34,0:21:03.47,Default,,0,0,0,,{\i1}May I admire your high quality body?\NIt's a shame to punish you for sniffing.{\i0}
+Dialogue: 0,0:21:03.56,0:21:07.23,Default,,0,0,0,,- Ooh, I know how it feels.\NIf only you didn't hold me so hard, -
+Dialogue: 0,0:21:07.26,0:21:10.87,Default,,0,0,0,,You're too strong, and I'm not a ball!\NIf you squeeze me like that, I'll break apart!
+Dialogue: 0,0:21:10.92,0:21:12.80,Default,,0,0,0,,Could you admire me a bit less, please?
+Dialogue: 0,0:21:23.98,0:21:26.69,Default,,0,0,0,,- When I really think about it, it was scrap\Nmetal.
+Dialogue: 0,0:21:26.94,0:21:29.30,Default,,0,0,0,,Ah, just as ordered, perfect!
+Dialogue: 0,0:21:34.56,0:21:39.00,Default,,0,0,0,,- Friends! Our journey will end in under\Ntwo days.
+Dialogue: 0,0:21:39.12,0:21:45.16,Default,,0,0,0,,It is a custom to hold the last night's ball, \Nso I would like to invite you all to \Nthe masquerade tomorrow.
+Dialogue: 0,0:21:46.14,0:21:49.25,Default,,0,0,0,,I will expect to see you all in the final party!
+Dialogue: 0,0:22:02.05,0:22:03.86,Default,,0,0,0,,- Just a moment, please.
+Dialogue: 0,0:22:10.17,0:22:13.25,Default,,0,0,0,,{\i1}- There he is again. Now I will teach you a lesson...{\i0}
+Dialogue: 0,0:22:14.86,0:22:17.97,Default,,0,0,0,,- A lesson? A little learning is a dangerous thing.
+Dialogue: 0,0:22:32.21,0:22:35.26,Default,,0,0,0,,- Well, Lieutenant?\NAre you not taking me to the ball?
+Dialogue: 0,0:22:35.29,0:22:38.69,Default,,0,0,0,,Now I will show you that \N{\i1}I cannot be overlooked, Lieutenant.{\i0}
+Dialogue: 0,0:22:38.72,0:22:43.13,Default,,0,0,0,,Now I shall place things to order.\NI'm sorry, forgive me.
+Dialogue: 0,0:22:43.16,0:22:44.62,Default,,0,0,0,,- Forgive me as well.
+Dialogue: 0,0:22:54.21,0:22:57.51,Default,,0,0,0,,You were really attractive, Celia. You\Nreally were.
+Dialogue: 0,0:22:57.53,0:22:59.87,Default,,0,0,0,,Now the road is open. Quickly,\Nthere's little time.
+Dialogue: 0,0:23:06.61,0:23:11.76,Default,,0,0,0,,- I don't see Lieutenant Celia and our\Nyoung police guests from Omega. A bit strange.
+Dialogue: 0,0:23:11.78,0:23:15.34,Default,,0,0,0,,Oh yeah, by the way. How does our poor friend\NCaptain Harold, professor?
+Dialogue: 0,0:23:15.36,0:23:17.88,Default,,0,0,0,,- I can only promise you, Commodore,\Nthat I do my best.
+Dialogue: 0,0:23:23.25,0:23:25.65,Default,,0,0,0,,- Grrrr...\N- Eeh, don't! Ohh...
+Dialogue: 0,0:23:25.68,0:23:29.37,Default,,0,0,0,,You're holding me too tight,\Nyou big bad wolf!
+Dialogue: 0,0:23:29.39,0:23:31.73,Default,,0,0,0,,Ohh, you're holding me too tight!
+Dialogue: 0,0:23:32.51,0:23:39.35,Default,,0,0,0,,Oh! A robot! I danced with a robot!\NWhat an experience! And I enjoyed it...
+Dialogue: 0,0:23:50.22,0:23:54.46,Default,,0,0,0,,- Evening, Commodore.\N- Captain Harold! I'm glad to see you!\N- Likewise.
+Dialogue: 0,0:23:54.49,0:23:58.60,Default,,0,0,0,,And now, Commodore, I'd like to\Nintroduce a very dear friend of mine...
+Dialogue: 0,0:24:05.28,0:24:08.49,Default,,0,0,0,,- What?! But... He's an imposter!
+Dialogue: 0,0:24:09.02,0:24:11.00,Default,,0,0,0,,Guards! Arrest him!
+Dialogue: 0,0:24:16.08,0:24:20.42,Default,,0,0,0,,- No, Commodore. If someone here is an imposter,\N{\i1}then it's you.{\i0}
+Dialogue: 0,0:24:20.48,0:24:26.11,Default,,0,0,0,,- Now that your plot has been foiled,\NI suggest you come in quietly and without resistance.
+Dialogue: 0,0:24:26.62,0:24:28.79,Default,,0,0,0,,- Argh, right...
+Dialogue: 0,0:24:31.04,0:24:36.12,Default,,0,0,0,,- What's going over here?\N- Nothing, my lady! Just a dog over there...
+Dialogue: 0,0:24:39.63,0:24:41.47,Default,,0,0,0,,- Do what you must, Harold.
+Dialogue: 0,0:24:41.79,0:24:46.99,Default,,0,0,0,,- No problem, sir. It's easy. I promise you.\NThe situation is now under our control.
+Dialogue: 0,0:24:52.71,0:24:57.84,Default,,0,0,0,,- The new ones are fast. As you can see,\Nall of us who got out...
+Dialogue: 0,0:24:58.11,0:25:01.64,Default,,0,0,0,,You understand that we didn't mean any harm\Nto you humans.
+Dialogue: 0,0:25:01.66,0:25:04.85,Default,,0,0,0,,It could've been easy to arm us, but we didn't.
+Dialogue: 0,0:25:04.88,0:25:07.33,Default,,0,0,0,,- What about the Jethro? What happened?
+Dialogue: 0,0:25:07.83,0:25:12.98,Default,,0,0,0,,- Our boys got a little excited. They tried to\Ndestroy us with explosives. You saw the end result.
+Dialogue: 0,0:25:13.38,0:25:16.08,Default,,0,0,0,,- But why? Why did you do this?
+Dialogue: 0,0:25:16.53,0:25:22.18,Default,,0,0,0,,- In the case of Cosmopolitan and Jethro it\Nwas a test. We tried to see if we were ready.
+Dialogue: 0,0:25:22.22,0:25:24.57,Default,,0,0,0,,We tried to see if we were your equals.
+Dialogue: 0,0:25:24.61,0:25:27.05,Default,,0,0,0,,In any case progress has happened, -
+Dialogue: 0,0:25:27.10,0:25:30.43,Default,,0,0,0,,and progress shall continue,\Nuntil one day we win.
+Dialogue: 0,0:25:30.54,0:25:33.52,Default,,0,0,0,,Your victory this day is shortlived.
+Dialogue: 0,0:25:33.66,0:25:37.48,Default,,0,0,0,,Now I have told you everything.\NMay I now be alone?
+Dialogue: 0,0:25:37.64,0:25:41.12,Default,,0,0,0,,- Do you promise with your words of honor\Nthat you stay prisoner in this cabin?
+Dialogue: 0,0:25:41.27,0:25:45.94,Default,,0,0,0,,- I shall give you my word that\NI shall do nothing to get out of this cabin.
+Dialogue: 0,0:26:02.55,0:26:06.51,Default,,0,0,0,,- If he had wanted, he could've\Nblown up the entire ship.
+Dialogue: 0,0:26:06.62,0:26:09.87,Default,,0,0,0,,- Alright, Lieutenant. \NSet course to Omega!
+Dialogue: 0,0:26:21.74,0:26:23.58,Default,,0,0,0,,Subtitles and translation: Liskomato
+Dialogue: 0,0:26:24.42,0:26:26.29,Default,,0,0,0,,Translation based on the Finnish dub\Nof "Once Upon a Time... Space"
+Dialogue: 0,0:26:27.00,0:26:28.84,Default,,0,0,0,,This is a fansub that has no association\Nwith the original creators.
+Dialogue: 0,0:26:30.10,0:26:32.29,Default,,0,0,0,,Made in: 13th September 2023

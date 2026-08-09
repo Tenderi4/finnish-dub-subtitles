@@ -1,0 +1,288 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.36,0:00:43.65,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:01:44.14,0:01:47.39,Default,,0,0,0,,Episode 24: The Great Computer
+Dialogue: 0,0:02:25.60,0:02:28.19,Default,,0,0,0,,- The vibration signals a massive\Npower source.
+Dialogue: 0,0:02:28.25,0:02:32.18,Default,,0,0,0,,It must be the whole city's power\Ngenerator. It could be here.
+Dialogue: 0,0:02:32.22,0:02:34.31,Default,,0,0,0,,It could be humongous, right?
+Dialogue: 0,0:02:34.34,0:02:36.87,Default,,0,0,0,,Think about Murdoch. The poor guy\Nmust be dead.
+Dialogue: 0,0:02:36.73,0:02:39.53,Default,,0,0,0,,- You can think of him, but not now.
+Dialogue: 0,0:02:39.56,0:02:42.77,Default,,0,0,0,,- What exactly happened?\NWhat's the status analysis, Metro?
+Dialogue: 0,0:02:42.79,0:02:45.46,Default,,0,0,0,,- Mhm, analysis impossible.\NNot enough data, –
+Dialogue: 0,0:02:45.47,0:02:50.99,Default,,0,0,0,,but I suppose the current data is enough\Nfor the conclusion that we're not among friends and–
+Dialogue: 0,0:02:57.08,0:02:58.10,Default,,0,0,0,,Hey!
+Dialogue: 0,0:02:58.60,0:02:59.74,Default,,0,0,0,,Did you notice?
+Dialogue: 0,0:03:01.55,0:03:03.91,Default,,0,0,0,,Those robots... As if they don't notice us.
+Dialogue: 0,0:03:37.37,0:03:39.31,Default,,0,0,0,,{\i1}- Halt! Identify yourselves!{\i0}
+Dialogue: 0,0:03:41.48,0:03:43.53,Default,,0,0,0,,- Of course. A moment, my friend.
+Dialogue: 0,0:03:55.32,0:03:56.59,Default,,0,0,0,,A-ha!
+Dialogue: 0,0:04:03.99,0:04:07.28,Default,,0,0,0,,{\i1}- We will encounter Omega's ship in \N20 minutes, Colonel.{\i0}
+Dialogue: 0,0:04:07.33,0:04:11.38,Default,,0,0,0,,- Transmission received. We will encounter\NOmega's ship in 20 minutes.
+Dialogue: 0,0:04:11.41,0:04:13.69,Default,,0,0,0,,Great Computer, what are your instructions?
+Dialogue: 0,0:04:14.25,0:04:17.60,Default,,0,0,0,,{\i1}- Prepare to receive our guests.{\i0}
+Dialogue: 0,0:04:22.42,0:04:26.51,Default,,0,0,0,,{\i1}One question, Colonel, regarding the outer\Nperimeter's defense lines.{\i0}
+Dialogue: 0,0:04:26.59,0:04:28.94,Default,,0,0,0,,{\i1}There was some glitch, what happened?{\i0}
+Dialogue: 0,0:04:29.51,0:04:34.57,Default,,0,0,0,,- The power network overloaded on launch.\NWe suspect it caused a short-circuit.
+Dialogue: 0,0:04:35.02,0:04:37.69,Default,,0,0,0,,{\i1}- <sigh> It must not happen again.{\i0}
+Dialogue: 0,0:04:38.54,0:04:39.84,Default,,0,0,0,,- No, Great Computer.
+Dialogue: 0,0:04:47.64,0:04:49.75,Default,,0,0,0,,- Well, Colonel? Still worried?
+Dialogue: 0,0:04:50.31,0:04:54.75,Default,,0,0,0,,- Yes, Maestro. Our children...\NWhat happened to them?
+Dialogue: 0,0:04:54.99,0:04:57.96,Default,,0,0,0,,Are they alright?\N- Well, that is concerning, –
+Dialogue: 0,0:04:58.20,0:05:01.40,Default,,0,0,0,,but with this ship you can\Nface any situation.
+Dialogue: 0,0:05:02.06,0:05:05.59,Default,,0,0,0,,- Colonel, a massive asteroid straight \Non our flight path.
+Dialogue: 0,0:05:05.70,0:05:08.70,Default,,0,0,0,,Quite strange, sir. It seems to approach\Ntowards without spinning.
+Dialogue: 0,0:05:09.31,0:05:13.03,Default,,0,0,0,,- Our computer has detected a source\Nof heat within – an exhaust flame.
+Dialogue: 0,0:05:13.06,0:05:14.91,Default,,0,0,0,,Colonel, it's a spaceship!
+Dialogue: 0,0:05:14.94,0:05:17.29,Default,,0,0,0,,- A spaceship of that size...
+Dialogue: 0,0:05:17.44,0:05:19.48,Default,,0,0,0,,Oh, there can't be such a ship!
+Dialogue: 0,0:05:19.84,0:05:23.86,Default,,0,0,0,,- Maximum power to the display screen.\NLight it up with a solar flare missile.
+Dialogue: 0,0:05:34.35,0:05:37.96,Default,,0,0,0,,{\i1}- We welcome you to our nebula,\Nguests from Omega, –{\i0}
+Dialogue: 0,0:05:38.00,0:05:42.29,Default,,0,0,0,,{\i1}Omega's humans. We welcome you as friends.{\i0}
+Dialogue: 0,0:05:42.32,0:05:46.86,Default,,0,0,0,,{\i1}For that we would ask you to follow\Nour instructions precisely. It is important.{\i0}
+Dialogue: 0,0:05:47.19,0:05:49.93,Default,,0,0,0,,{\i1}We promise you that you will not be harmed.{\i0}
+Dialogue: 0,0:05:50.11,0:05:55.20,Default,,0,0,0,,{\i1}But we would like to add that even a small\Nact of hostility from you will force us to destroy you.{\i0}
+Dialogue: 0,0:05:56.45,0:05:59.01,Default,,0,0,0,,- Well, Metro? Any idea where Psi could be?
+Dialogue: 0,0:05:59.06,0:06:01.83,Default,,0,0,0,,- It seems we are going in the right direction, –
+Dialogue: 0,0:06:01.85,0:06:05.13,Default,,0,0,0,,but this place is strange. \NI'm not sure about anything.
+Dialogue: 0,0:06:05.22,0:06:08.96,Default,,0,0,0,,- Well, try to figure it out soon.\NI can't stand it any longer in this metal suit.
+Dialogue: 0,0:06:08.81,0:06:10.29,Default,,0,0,0,,- Well in that case I woul–
+Dialogue: 0,0:06:54.17,0:06:58.95,Default,,0,0,0,,Our best specialists have prepared a treatment\Nthat will cure you. We would ask your cooperation.
+Dialogue: 0,0:06:59.61,0:07:02.50,Default,,0,0,0,,- No, mister Bolthead. Treatment is over.\N- Not quite.
+Dialogue: 0,0:07:04.90,0:07:07.30,Default,,0,0,0,,There's still one dose of our medication.
+Dialogue: 0,0:07:10.27,0:07:11.62,Default,,0,0,0,,- Pierrot!
+Dialogue: 0,0:07:11.65,0:07:12.88,Default,,0,0,0,,- I'm here!
+Dialogue: 0,0:07:14.62,0:07:15.95,Default,,0,0,0,,- Oh, Pierrot...
+Dialogue: 0,0:07:16.97,0:07:19.34,Default,,0,0,0,,- Hey, won't anyone help me out?
+Dialogue: 0,0:07:29.42,0:07:33.18,Default,,0,0,0,,Is it already night?\N- No it isn't. We travel in outer space.
+Dialogue: 0,0:07:33.47,0:07:36.67,Default,,0,0,0,,In space? The whole building in outer space?
+Dialogue: 0,0:07:36.83,0:07:39.83,Default,,0,0,0,,Not just the building, but the whole city.
+Dialogue: 0,0:07:40.12,0:07:43.54,Default,,0,0,0,,- Yeah. S-sorry about that. I thought\Nnot to mention it.
+Dialogue: 0,0:07:43.57,0:07:47.34,Default,,0,0,0,,I identified the rumble from the launch.\NIt just wasn't time for chatting.
+Dialogue: 0,0:07:47.70,0:07:50.60,Default,,0,0,0,,- Good old Metro. What would we do\Nwithout you?
+Dialogue: 0,0:07:50.82,0:07:55.55,Default,,0,0,0,,The journey was long, but I found you.\NHow you've been treated? How do you feel?
+Dialogue: 0,0:07:55.58,0:07:57.66,Default,,0,0,0,,- I'm alright when you're here.
+Dialogue: 0,0:07:58.53,0:08:00.23,Default,,0,0,0,,When you {\i1}two{\i0} are here.
+Dialogue: 0,0:08:00.27,0:08:05.64,Default,,0,0,0,,But you know, it's funny, but for some time\Nnow I've felt the presence of friends here, –
+Dialogue: 0,0:08:05.68,0:08:07.29,Default,,0,0,0,,and not just you two.
+Dialogue: 0,0:08:07.35,0:08:10.43,Default,,0,0,0,,- Here, in the city?
+Dialogue: 0,0:08:10.88,0:08:16.16,Default,,0,0,0,,- Uhh, I don't want to ruin the mood, but\Nif they are here, then shouldn't we find them, now?
+Dialogue: 0,0:08:49.04,0:08:53.20,Default,,0,0,0,,{\i1}- Gentlemen. Welcome to the city of Yama. Please, sit down.{\i0}
+Dialogue: 0,0:08:53.24,0:08:54.54,Default,,0,0,0,,- But...
+Dialogue: 0,0:08:55.64,0:08:59.61,Default,,0,0,0,,Wh- Why? Wha- Blbl!\NWho in the world is speaking?
+Dialogue: 0,0:08:59.90,0:09:01.54,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:09:01.77,0:09:05.53,Default,,0,0,0,,{\i1}- Of course. I should have introduced\Nmyself first.{\i0}
+Dialogue: 0,0:09:05.62,0:09:10.07,Default,,0,0,0,,{\i1}I am this planet-city Yama's leader and\Nthe ruler of our constellation.{\i0}
+Dialogue: 0,0:09:10.18,0:09:13.03,Default,,0,0,0,,{\i1}And you, good sirs. Who are you?{\i0}
+Dialogue: 0,0:09:13.19,0:09:16.23,Default,,0,0,0,,- These are the highest officers of our ship.
+Dialogue: 0,0:09:17.11,0:09:19.45,Default,,0,0,0,,Maestro is our leading scientist, –
+Dialogue: 0,0:09:19.53,0:09:23.22,Default,,0,0,0,,and I am Colonel Pierre, the chief\Nof the Omega Interstellar Police.
+Dialogue: 0,0:09:23.30,0:09:24.92,Default,,0,0,0,,Why can't we see you?
+Dialogue: 0,0:09:25.22,0:09:29.31,Default,,0,0,0,,{\i1}- Because I am a computer. \NI am the Great Computer.{\i0}
+Dialogue: 0,0:09:29.33,0:09:32.26,Default,,0,0,0,,{\i1}I am present in all corners of the city.{\i0}
+Dialogue: 0,0:09:32.47,0:09:36.26,Default,,0,0,0,,{\i1}I am everything that you have seen, and more.{\i0}
+Dialogue: 0,0:09:39.37,0:09:44.07,Default,,0,0,0,,{\i1}But in order to speak with you face to face,\NI have created beings like you.{\i0}
+Dialogue: 0,0:09:44.14,0:09:47.53,Default,,0,0,0,,{\i1}It is easier for you to talk to\Nsomeone that you can see.{\i0}
+Dialogue: 0,0:09:47.58,0:09:49.72,Default,,0,0,0,,{\i1}I will now speak through them.{\i0}
+Dialogue: 0,0:09:50.10,0:09:53.68,Default,,0,0,0,,Well, Colonel. I shall listen. \NTell me your questions.
+Dialogue: 0,0:09:53.72,0:09:57.97,Default,,0,0,0,,I will answer everything that you ask,\Nand of course your questions as well, sir.
+Dialogue: 0,0:09:58.71,0:10:01.61,Default,,0,0,0,,- How can it be? How can there be\Na computer city?
+Dialogue: 0,0:10:01.84,0:10:07.45,Default,,0,0,0,,- I am electronically connected to everyone, \Nat all times. My creations are connected to me.
+Dialogue: 0,0:10:07.51,0:10:10.17,Default,,0,0,0,,- Even your soldiers and robots?\N- Yes.
+Dialogue: 0,0:10:10.22,0:10:14.13,Default,,0,0,0,,Not to the insignificant, such as workmen, \Ntools and such.
+Dialogue: 0,0:10:14.60,0:10:17.55,Default,,0,0,0,,- I would like to know \Nwho made you, created your program?
+Dialogue: 0,0:10:17.61,0:10:22.00,Default,,0,0,0,,- Sir, it is a long story, but of course\Nyou must hear it, so I will tell.
+Dialogue: 0,0:10:22.09,0:10:25.99,Default,,0,0,0,,One day, over three centuries ago,\Nit all began.
+Dialogue: 0,0:10:26.08,0:10:28.27,Default,,0,0,0,,It began from Earth.
+Dialogue: 0,0:10:28.39,0:10:31.51,Default,,0,0,0,,- And once again our planet is\Non the brink of chaos, –
+Dialogue: 0,0:10:31.53,0:10:35.45,Default,,0,0,0,,as prey of the greedy! At the mercy\Nof powerhungry dictators!
+Dialogue: 0,0:10:35.51,0:10:39.20,Default,,0,0,0,,Our world can only be saved \Nby a machine: {\i1}My{\i0} machine!
+Dialogue: 0,0:10:39.25,0:10:44.18,Default,,0,0,0,,Let it determine the laws of society,\Nand without hate or jealousy, –
+Dialogue: 0,0:10:44.29,0:10:50.47,Default,,0,0,0,,it will deliver in peace equitable policies \Nfor the good of people. Eternal peace!
+Dialogue: 0,0:10:50.75,0:10:53.29,Default,,0,0,0,,- Yes, "eternal" peace. {\i1}Grave's peace!{\i0}
+Dialogue: 0,0:10:53.33,0:10:56.93,Default,,0,0,0,,- What?! The machines would rule?\N'Twould be amoral!
+Dialogue: 0,0:10:56.94,0:11:00.21,Default,,0,0,0,,- Are the human jackal's morals\Nbetter, then?
+Dialogue: 0,0:10:59.96,0:11:03.20,Default,,0,0,0,,- Humans have good sides, too.\NEmotions and understanding.
+Dialogue: 0,0:11:03.24,0:11:05.74,Default,,0,0,0,,Would you classify all humans\Nas machines?
+Dialogue: 0,0:11:05.80,0:11:10.42,Default,,0,0,0,,- And the metaphysics, man's sublime \Nattribute, have you thought about that?
+Dialogue: 0,0:11:10.53,0:11:13.24,Default,,0,0,0,,- Gibberish and nonsense, you're\Nall fools!
+Dialogue: 0,0:11:14.13,0:11:15.94,Default,,0,0,0,,- You are the fool here!
+Dialogue: 0,0:11:16.00,0:11:18.07,Default,,0,0,0,,- Old fool, you're crazy!
+Dialogue: 0,0:11:18.17,0:11:21.83,Default,,0,0,0,,- Me, crazy?\NHere is an interesting nebula.
+Dialogue: 0,0:11:21.86,0:11:25.55,Default,,0,0,0,,And to my understanding it has\Ninexhaustible metal resources.
+Dialogue: 0,0:11:36.25,0:11:40.76,Default,,0,0,0,,Collect some metal samples.\NYou only need to pick them up. Alright.
+Dialogue: 0,0:11:48.68,0:11:52.33,Default,,0,0,0,,Soon we shall build the new generation, \Nand then you can rest.
+Dialogue: 0,0:12:16.72,0:12:20.02,Default,,0,0,0,,Very good. Very good, great.\NGo on.
+Dialogue: 0,0:12:20.31,0:12:22.51,Default,,0,0,0,,I shall visit the neighboring planets.
+Dialogue: 0,0:12:44.36,0:12:48.74,Default,,0,0,0,,It is rough life on this planet.\NBad climate, horrible beasts, –
+Dialogue: 0,0:12:48.77,0:12:50.67,Default,,0,0,0,,and the worst: little food.
+Dialogue: 0,0:12:50.69,0:12:55.19,Default,,0,0,0,,- I can help you. If you want, you can\Ncome to my planet, Yama.
+Dialogue: 0,0:12:55.24,0:12:57.62,Default,,0,0,0,,The conditions there are much better.
+Dialogue: 0,0:12:57.69,0:13:01.37,Default,,0,0,0,,{\i1}You can found a base there that\Nfulfills all your needs.{\i0}
+Dialogue: 0,0:13:01.55,0:13:03.21,Default,,0,0,0,,Disgusting robot!
+Dialogue: 0,0:13:09.17,0:13:10.83,Default,,0,0,0,,- Hey, listen up.
+Dialogue: 0,0:13:15.36,0:13:17.50,Default,,0,0,0,,- Aah, what do you want, my friends?
+Dialogue: 0,0:13:17.71,0:13:20.81,Default,,0,0,0,,- Listen now, professor. We think\Nyou're doing it wrong.
+Dialogue: 0,0:13:20.91,0:13:26.21,Default,,0,0,0,,You make all these useless robots when you\Nshould be using your brains for {\i1}our{\i0} benefit.
+Dialogue: 0,0:13:26.37,0:13:30.74,Default,,0,0,0,,But I do use them. You may not\Nunderstand, but I assure you, –
+Dialogue: 0,0:13:30.78,0:13:34.18,Default,,0,0,0,,everything I do will sooner than later\Nbe for your benefit as well.
+Dialogue: 0,0:13:34.21,0:13:38.73,Default,,0,0,0,,Step down.\N- You're not our friend! You're only the machines' friend!
+Dialogue: 0,0:13:38.78,0:13:42.07,Default,,0,0,0,,For the last time: Will you give your\Ninformation to our use?
+Dialogue: 0,0:13:42.09,0:13:44.63,Default,,0,0,0,,- Oh, so everything will start again \Nas it did on Earth?
+Dialogue: 0,0:13:44.66,0:13:47.61,Default,,0,0,0,,No, I will not help in your pursuits!\N- Alright then!
+Dialogue: 0,0:14:24.15,0:14:27.22,Default,,0,0,0,,{\i1}- And the robots guarded our whole area.{\i0}
+Dialogue: 0,0:14:27.28,0:14:30.03,Default,,0,0,0,,{\i1}No longer shall humans invade here.{\i0}
+Dialogue: 0,0:14:31.36,0:14:36.23,Default,,0,0,0,,- You will leave for Apis with soldiers to\Nbuild a base for overseeing humans there.
+Dialogue: 0,0:14:36.28,0:14:38.17,Default,,0,0,0,,Otherwise everything will start over again.
+Dialogue: 0,0:14:38.32,0:14:42.18,Default,,0,0,0,,You look like them, you can talk, you\Ncan explain the situation to them.
+Dialogue: 0,0:14:42.20,0:14:45.45,Default,,0,0,0,,- What if they don't comply?\N- That's on them.
+Dialogue: 0,0:14:45.46,0:14:48.69,Default,,0,0,0,,What happens to them is a side matter.\N- As you command.
+Dialogue: 0,0:14:50.48,0:14:54.95,Default,,0,0,0,,And long after that our city\Nguarded itself from madness of humans.
+Dialogue: 0,0:14:55.50,0:14:58.14,Default,,0,0,0,,{\i1}Our power grew inside the walls.{\i0}
+Dialogue: 0,0:15:36.70,0:15:40.57,Default,,0,0,0,,Now you know far more than I could teach.\NYou're wiser than me.
+Dialogue: 0,0:15:40.61,0:15:42.63,Default,,0,0,0,,{\i1}- Yes, o' worthy Master.{\i0}
+Dialogue: 0,0:15:42.68,0:15:45.35,Default,,0,0,0,,Yes, I have combined your functionalities.
+Dialogue: 0,0:15:45.59,0:15:50.95,Default,,0,0,0,,I can only admire your perfect speed and\Nabilities – your infallible logic.
+Dialogue: 0,0:15:50.97,0:15:54.11,Default,,0,0,0,,Humans are weak, so weak...
+Dialogue: 0,0:15:54.24,0:15:58.60,Default,,0,0,0,,One has to fight with them so\Nthey'd understand their own best.
+Dialogue: 0,0:15:58.68,0:16:05.03,Default,,0,0,0,,Only for that have I ever used force, and you \Ntoo will only use it for that same purpose.
+Dialogue: 0,0:16:05.71,0:16:09.54,Default,,0,0,0,,{\i1}- Die in peace. Thy will be done.{\i0}
+Dialogue: 0,0:16:11.33,0:16:15.07,Default,,0,0,0,,He died. And that happened two\Ncenturies ago.
+Dialogue: 0,0:16:15.22,0:16:19.60,Default,,0,0,0,,Ever since then have we all been faithful\Nto the original programming.
+Dialogue: 0,0:16:19.64,0:16:23.31,Default,,0,0,0,,Look around you. Everything has been built\Nto his likeness, –
+Dialogue: 0,0:16:23.36,0:16:25.54,Default,,0,0,0,,since we honor his memory.
+Dialogue: 0,0:16:25.79,0:16:30.25,Default,,0,0,0,,Our city grew, developed great\Nresources for his goal.
+Dialogue: 0,0:16:30.32,0:16:33.79,Default,,0,0,0,,And now that the tests have been completed,\Nwe approach our goal.
+Dialogue: 0,0:16:34.16,0:16:35.99,Default,,0,0,0,,- Tests? What tests?
+Dialogue: 0,0:16:36.18,0:16:40.77,Default,,0,0,0,,- You've acquainted with them.\N- The hijack attempt of the {\i1}Cosmopolitan{\i0}. Was it you?
+Dialogue: 0,0:16:40.92,0:16:44.93,Default,,0,0,0,,- Yes.\N- And the robot revolution on planet Leto as well?
+Dialogue: 0,0:16:44.61,0:16:47.15,Default,,0,0,0,,- Yes, with the contribution of Cassiopeia.
+Dialogue: 0,0:16:47.60,0:16:51.70,Default,,0,0,0,,We had to practice being near you.\NThose were just exercises.
+Dialogue: 0,0:16:51.81,0:16:55.60,Default,,0,0,0,,We try to hone our technique.\N- So is Cassiopeia your ally?
+Dialogue: 0,0:16:55.68,0:16:57.36,Default,,0,0,0,,- When it suits us.
+Dialogue: 0,0:16:57.46,0:17:02.56,Default,,0,0,0,,They think they can manipulate us, but it's the opposite.\N- You might not know General Grouchly.
+Dialogue: 0,0:17:02.58,0:17:04.55,Default,,0,0,0,,- You do not know me, Colonel.
+Dialogue: 0,0:17:04.64,0:17:10.20,Default,,0,0,0,,The general is a furious, frustrated being,\Nwho is controlled by his insane world domination desires.
+Dialogue: 0,0:17:10.22,0:17:14.17,Default,,0,0,0,,He is the sort of being that \Nhumans have to be protected from.
+Dialogue: 0,0:17:14.37,0:17:16.39,Default,,0,0,0,,- And you would do it at any cost?
+Dialogue: 0,0:17:16.42,0:17:20.87,Default,,0,0,0,,- I will fulfill my duty at any price.\N- And that bomb rocket to Earth? You again?
+Dialogue: 0,0:17:20.92,0:17:25.82,Default,,0,0,0,,- Indeed we, with the assistance of Cassiopeia.\N- And you would've destroyed the Earth?
+Dialogue: 0,0:17:25.96,0:17:28.22,Default,,0,0,0,,- That was the general's intent, not ours.
+Dialogue: 0,0:17:28.43,0:17:31.48,Default,,0,0,0,,It would've been against our other aims.
+Dialogue: 0,0:17:31.58,0:17:35.30,Default,,0,0,0,,No, we just wanted to determine\Nyour ability to prevent the attack.
+Dialogue: 0,0:17:35.58,0:17:39.15,Default,,0,0,0,,If you would've surrendered,\Nprecious time would've been spared.
+Dialogue: 0,0:17:39.20,0:17:42.67,Default,,0,0,0,,In any case, our bomb was \Nnot programmed to explode.
+Dialogue: 0,0:17:42.74,0:17:47.88,Default,,0,0,0,,- I would like to know... Our identification\Nship, {\i1}Dragonfly{\i0}, happened to come to your nebula.
+Dialogue: 0,0:17:47.95,0:17:50.67,Default,,0,0,0,,What happened to it? Could you tell?
+Dialogue: 0,0:17:50.74,0:17:54.86,Default,,0,0,0,,- It accidentally crashed into the\Nplanet Apis. It is our sister planet.
+Dialogue: 0,0:17:54.91,0:17:57.65,Default,,0,0,0,,- What? And... and its crew?
+Dialogue: 0,0:17:57.70,0:18:01.87,Default,,0,0,0,,- Injured. We found the young maiden \Nand have tried to heal her.
+Dialogue: 0,0:18:01.96,0:18:05.87,Default,,0,0,0,,Our best doctors are treating her.\NOne moment, I will receive a report on her status.
+Dialogue: 0,0:18:05.93,0:18:07.73,Default,,0,0,0,,- And what of the young man?
+Dialogue: 0,0:18:08.05,0:18:14.59,Default,,0,0,0,,- Captain Pierrot unfortunately disappeared when he \Ntried to cross the dangerous swamps of planet Apis.
+Dialogue: 0,0:18:15.63,0:18:19.02,Default,,0,0,0,,{\i1}- Reports of my death are premature, Great Computer!{\i0}
+Dialogue: 0,0:18:23.64,0:18:24.82,Default,,0,0,0,,- Pierrot!
+Dialogue: 0,0:18:25.00,0:18:29.53,Default,,0,0,0,,- Ooh, I'm starting to get used to this.\NAll feels and everyone is hugged, except me.
+Dialogue: 0,0:18:31.25,0:18:35.47,Default,,0,0,0,,- I assure you that I am pleased when you\Ngot your missing people back, Colonel.
+Dialogue: 0,0:18:35.84,0:18:38.13,Default,,0,0,0,,- No thanks to the treatment I received.
+Dialogue: 0,0:18:38.22,0:18:43.62,Default,,0,0,0,,- My apologies. The most important\Nis perhaps the end result: {\i1}Universal peace.{\i0}
+Dialogue: 0,0:18:43.68,0:18:46.81,Default,,0,0,0,,The fate of certain individuals\Ndo not interest us.
+Dialogue: 0,0:18:46.87,0:18:49.07,Default,,0,0,0,,- There are thousands of them!
+Dialogue: 0,0:18:49.15,0:18:52.65,Default,,0,0,0,,Judging from the fact how the Yaman\Npeople are allowed to live.
+Dialogue: 0,0:18:52.81,0:18:55.50,Default,,0,0,0,,- Believe me, even thousands do not matter.
+Dialogue: 0,0:18:55.61,0:18:57.39,Default,,0,0,0,,- Well, what do you want then?
+Dialogue: 0,0:18:57.40,0:19:02.02,Default,,0,0,0,,- I would suggest that before we end the discussion,\Nwe would make a small tour of the city, –
+Dialogue: 0,0:19:02.03,0:19:05.12,Default,,0,0,0,,so we could perhaps understand each other more.
+Dialogue: 0,0:19:18.52,0:19:21.20,Default,,0,0,0,,- It is massive... Massive!
+Dialogue: 0,0:19:40.48,0:19:44.72,Default,,0,0,0,,Our master's spaceship.\NEncased in crystal like a mausoleum.
+Dialogue: 0,0:19:48.61,0:19:52.71,Default,,0,0,0,,- Unbelievable, really unbelievable!\NI'm at a loss of words.
+Dialogue: 0,0:19:52.78,0:19:55.32,Default,,0,0,0,,- I will tell you something more unbelievable.
+Dialogue: 0,0:19:59.29,0:20:04.14,Default,,0,0,0,,This block is forty stories high.\NI'm also this.
+Dialogue: 0,0:20:04.27,0:20:09.08,Default,,0,0,0,,Billions upon billions of hard drives\Ndesigned for data storage, –
+Dialogue: 0,0:20:09.11,0:20:13.26,Default,,0,0,0,,which oversee a universe of billions of units.
+Dialogue: 0,0:20:15.27,0:20:19.76,Default,,0,0,0,,- This is unbelievable. And still... It feels like...
+Dialogue: 0,0:20:21.67,0:20:25.83,Default,,0,0,0,,Maybe it is not necessary to show\Nour factories. Our weapons.
+Dialogue: 0,0:20:26.62,0:20:30.03,Default,,0,0,0,,You've already received enough\Ndemonstration of our power.
+Dialogue: 0,0:20:30.53,0:20:34.31,Default,,0,0,0,,- These weapons, who taught you to make them?\NYour master, of course?
+Dialogue: 0,0:20:34.43,0:20:37.86,Default,,0,0,0,,- No. We only had archaic weapons.
+Dialogue: 0,0:20:38.04,0:20:41.66,Default,,0,0,0,,But when General Grouchly asked\Nus to manufacture them for him, –
+Dialogue: 0,0:20:41.69,0:20:46.32,Default,,0,0,0,,I realized how owning them would accelerate\Ngetting to our destination.
+Dialogue: 0,0:20:46.90,0:20:49.22,Default,,0,0,0,,- Did he share all of his secrets with you?
+Dialogue: 0,0:20:49.31,0:20:53.63,Default,,0,0,0,,- Not on purpose. The General thinks \Nof himself as a smart fellow.
+Dialogue: 0,0:20:53.64,0:20:56.51,Default,,0,0,0,,He tried to keep some important bits of\Ninformation to himself.
+Dialogue: 0,0:20:56.55,0:21:01.51,Default,,0,0,0,,We managed to snoop them.\NFinally we did not only finish them, but augmented, –
+Dialogue: 0,0:21:01.55,0:21:06.39,Default,,0,0,0,,upgraded them. Now we manufacture \Nweapons that are powerful enough.
+Dialogue: 0,0:21:06.44,0:21:09.35,Default,,0,0,0,,- I will ask again: What do you want with us?
+Dialogue: 0,0:21:09.51,0:21:15.91,Default,,0,0,0,,Despite his exceptional amount of knowledge, \Nman in his limitedness refuses to mature.
+Dialogue: 0,0:21:15.94,0:21:20.46,Default,,0,0,0,,War is still to him a game where he can\Ngive his base instincts full control.
+Dialogue: 0,0:21:20.81,0:21:25.02,Default,,0,0,0,,That we don't allow. We cannot allow \Nhumanity to suffer for their faults.
+Dialogue: 0,0:21:25.04,0:21:27.83,Default,,0,0,0,,In our governance all sources of\Ndispute will be removed!
+Dialogue: 0,0:21:27.88,0:21:30.52,Default,,0,0,0,,- Without Grouchly there would be no disputes.
+Dialogue: 0,0:21:30.56,0:21:32.32,Default,,0,0,0,,- There is a Grouchly in every person.
+Dialogue: 0,0:21:32.34,0:21:36.13,Default,,0,0,0,,- Your government in practice is\Nless convincing than your words.
+Dialogue: 0,0:21:36.27,0:21:39.18,Default,,0,0,0,,- And my suffering doesn't convince me either.
+Dialogue: 0,0:21:39.54,0:21:44.72,Default,,0,0,0,,You're confused. For our goals,\Nwe are only efficient.
+Dialogue: 0,0:21:44.91,0:21:48.24,Default,,0,0,0,,- And more crueler than the wars you call cruel.
+Dialogue: 0,0:21:48.82,0:21:53.93,Default,,0,0,0,,- Millions of years ago you humans\Ncame out of your caves. And \Nwhat happened to your senses?
+Dialogue: 0,0:21:53.98,0:21:56.04,Default,,0,0,0,,How have you developed?
+Dialogue: 0,0:21:57.66,0:22:01.90,Default,,0,0,0,,Look for yourselves, what we've managed \Nto accomplish in under three centuries!
+Dialogue: 0,0:22:01.77,0:22:03.43,Default,,0,0,0,,- H-hold on for a moment!
+Dialogue: 0,0:22:03.45,0:22:09.36,Default,,0,0,0,,You were created and programmed\Nby man. Surely you're not claiming that\Na creation can be greater than their creator?
+Dialogue: 0,0:22:09.42,0:22:13.40,Default,,0,0,0,,- Our creator was an exceptional man.\NHence we are exceptional.
+Dialogue: 0,0:22:14.29,0:22:17.91,Default,,0,0,0,,Creating a man only requires a planet,\Nan ocean, a sun, –
+Dialogue: 0,0:22:17.95,0:22:21.31,Default,,0,0,0,,and there are two hundred billion of them\Nin this galaxy alone.
+Dialogue: 0,0:22:21.34,0:22:25.74,Default,,0,0,0,,And also time. Man is born as the final\Nlink of the chain.
+Dialogue: 0,0:22:25.77,0:22:28.92,Default,,0,0,0,,That's why he feels himself as special.
+Dialogue: 0,0:22:30.98,0:22:35.57,Default,,0,0,0,,Man is special. He can create abstractions\Nout of his own experience, –
+Dialogue: 0,0:22:35.58,0:22:37.27,Default,,0,0,0,,or just believe what he cannot see.
+Dialogue: 0,0:22:37.31,0:22:40.88,Default,,0,0,0,,- All of your abstract beliefs are \Nwhat give your life meaning.
+Dialogue: 0,0:22:40.88,0:22:45.55,Default,,0,0,0,,- Only man can laugh, sing, entertain\Nhimself without force.
+Dialogue: 0,0:22:45.56,0:22:49.71,Default,,0,0,0,,Has a robot ever composed Mozart's\N{\i1}Sonata{\i0} or anything like that?
+Dialogue: 0,0:22:49.93,0:22:53.19,Default,,0,0,0,,- It could be possible, but what use\Nwould it have?
+Dialogue: 0,0:22:53.23,0:22:57.54,Default,,0,0,0,,Music is just man's desire to drown\Nhimself in infinity. It is a delusion.
+Dialogue: 0,0:22:57.58,0:23:00.69,Default,,0,0,0,,- Almost as if I've heard that\Nsomewhere before...
+Dialogue: 0,0:23:00.76,0:23:06.16,Default,,0,0,0,,I repeat, you must submit yourselves\Nto our governance. You have no choice.
+Dialogue: 0,0:23:06.23,0:23:11.84,Default,,0,0,0,,To my calculations, our probability \Nto win a potential war is 99%.
+Dialogue: 0,0:23:12.01,0:23:15.35,Default,,0,0,0,,Let me show you what you would face.
+Dialogue: 0,0:23:18.03,0:23:19.55,Default,,0,0,0,,Behold!
+Dialogue: 0,0:24:01.70,0:24:07.40,Default,,0,0,0,,Our laser cannons are powerful enough\Nto destroy any planet. {\i1}Any{\i0} planet.
+Dialogue: 0,0:24:07.47,0:24:09.01,Default,,0,0,0,,Perhaps you'd like a demonstration?
+Dialogue: 0,0:24:09.03,0:24:12.54,Default,,0,0,0,,No, there's no need. I'm convinced\Nof its firepower, I saw it in action.
+Dialogue: 0,0:24:22.70,0:24:24.14,Default,,0,0,0,,Good, then.
+Dialogue: 0,0:24:28.87,0:24:32.94,Default,,0,0,0,,I would like to keep in mind that we can\Nbuild all sorts of weapons.
+Dialogue: 0,0:24:32.95,0:24:37.77,Default,,0,0,0,,Our defensive barrier field is completely\Nimpenetrable, as you might have of course noticed.
+Dialogue: 0,0:24:37.86,0:24:40.00,Default,,0,0,0,,- Alright, if that is what you say...
+Dialogue: 0,0:24:41.27,0:24:45.58,Default,,0,0,0,,But do you {\i1}have{\i0} to spread your control over\Na few more stars, –
+Dialogue: 0,0:24:45.60,0:24:50.16,Default,,0,0,0,,by the amount of the Omega Confederacy? \NIs that not enough? There are other stars in the galaxy.
+Dialogue: 0,0:24:50.19,0:24:54.07,Default,,0,0,0,,- There is no other choice. Otherwise \Nthe seed of man's hatred will still remain.
+Dialogue: 0,0:24:54.10,0:24:56.38,Default,,0,0,0,,One day you would threaten the cosmos.
+Dialogue: 0,0:24:56.50,0:24:58.72,Default,,0,0,0,,- You're worse than those you accuse!
+Dialogue: 0,0:24:58.75,0:25:02.98,Default,,0,0,0,,- But we have no ambition, desires \Nnor diseases.
+Dialogue: 0,0:25:02.99,0:25:06.03,Default,,0,0,0,,So admit it: You know you have \Nthe possibility of choice.
+Dialogue: 0,0:25:06.07,0:25:08.07,Default,,0,0,0,,Do not allow us to harm you.
+Dialogue: 0,0:25:08.11,0:25:12.29,Default,,0,0,0,,- We have no authority to bind the alliance\Nto decisions like that.
+Dialogue: 0,0:25:12.84,0:25:14.84,Default,,0,0,0,,- I don't believe your demands\Nwill be met.
+Dialogue: 0,0:25:14.87,0:25:19.07,Default,,0,0,0,,- Yeah. If you asked me, then it is\Nhighly improbable.
+Dialogue: 0,0:25:19.18,0:25:23.41,Default,,0,0,0,,- But it is only logical. You do understand\Nthat you can't do anything to us?
+Dialogue: 0,0:25:23.64,0:25:28.25,Default,,0,0,0,,- Yes. That I admit. But it will not change\Nanything what I said.
+Dialogue: 0,0:25:28.50,0:25:32.29,Default,,0,0,0,,- So be it. Return home. Bring my message there.
+Dialogue: 0,0:25:32.31,0:25:36.54,Default,,0,0,0,,Let them know what you have seen.\NWe will come soon to hear your answer.
+Dialogue: 0,0:25:36.56,0:25:40.91,Default,,0,0,0,,We will come by force. But first there is\Na matter to attend to.
+Dialogue: 0,0:25:40.95,0:25:44.39,Default,,0,0,0,,To my understanding Cassiopeia is\Nno longer a member of your Confederacy.
+Dialogue: 0,0:25:44.43,0:25:47.10,Default,,0,0,0,,Go! You're free!
+Dialogue: 0,0:26:11.73,0:26:14.08,Default,,0,0,0,,Subtitles and translation: Liskomato
+Dialogue: 0,0:26:14.81,0:26:17.48,Default,,0,0,0,,Based on the Finnish dub of \N"Once Upon a Time... Space".
+Dialogue: 0,0:26:18.55,0:26:20.86,Default,,0,0,0,,This is a fansub that has no \Nassociation with the original creators.
+Dialogue: 0,0:26:25.55,0:26:28.57,Default,,0,0,0,,Made in: 11th October 2023

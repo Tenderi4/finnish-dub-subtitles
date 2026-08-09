@@ -1,0 +1,268 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: Spore,Palatino Sans EA,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.37,0:00:43.95,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:01:44.59,0:01:47.83,Default,,0,0,0,,Episode 22: A Hostile World
+Dialogue: 0,0:01:57.29,0:01:58.95,Default,,0,0,0,,This should be enough.
+Dialogue: 0,0:01:59.34,0:02:01.81,Default,,0,0,0,,Let's stay here till nightfall. It's safer
+Dialogue: 0,0:02:01.87,0:02:05.45,Default,,0,0,0,,It's open ahead of us. We would be seen\Nridiculously easily from a heliocar.
+Dialogue: 0,0:02:09.21,0:02:13.36,Default,,0,0,0,,- Wouldn't it be time to take care of me, too?\NOr not?
+Dialogue: 0,0:02:13.60,0:02:15.84,Default,,0,0,0,,Let the tin pile rust away!
+Dialogue: 0,0:02:27.15,0:02:29.24,Default,,0,0,0,,I believe I can now be relied upon again.
+Dialogue: 0,0:02:34.92,0:02:39.82,Default,,0,0,0,,- Sylvia, I want to tell you that your big\Nbrother called this region a land of hostile wildlife.
+Dialogue: 0,0:02:40.29,0:02:42.61,Default,,0,0,0,,- Everything you heard is true. You shall see.
+Dialogue: 0,0:02:43.37,0:02:47.54,Default,,0,0,0,,- And you all offered to join me.\N- Yes, of course.
+Dialogue: 0,0:02:48.19,0:02:50.06,Default,,0,0,0,,- But I don't understand, why you took that risk.
+Dialogue: 0,0:02:50.43,0:02:52.44,Default,,0,0,0,,- You see, Pierrot, it is like this:
+Dialogue: 0,0:02:52.49,0:02:57.35,Default,,0,0,0,,Years ago, the Fort's people destroyed\Nour family. Only Giulio and I managed to flee.
+Dialogue: 0,0:02:57.61,0:03:00.44,Default,,0,0,0,,Now, with you, we might have a chance to-
+Dialogue: 0,0:03:00.39,0:03:01.24,Default,,0,0,0,,- Quick, hide!
+Dialogue: 0,0:03:19.80,0:03:24.69,Default,,0,0,0,,As I thought. The Cubis have finally figured out\Nthat four weapons is better than one.
+Dialogue: 0,0:03:24.80,0:03:27.31,Default,,0,0,0,,And now they're chasing us to get the last three.
+Dialogue: 0,0:03:33.99,0:03:38.21,Default,,0,0,0,,There're two choices: Either we\Nwait in ambush, and we wipe them out.
+Dialogue: 0,0:03:38.31,0:03:42.57,Default,,0,0,0,,In that case we can get our weapons back.\NOr then we change course and go that way.
+Dialogue: 0,0:03:42.83,0:03:45.96,Default,,0,0,0,,- The second option. But be quick, the fog will\Ncover us.
+Dialogue: 0,0:04:06.59,0:04:09.99,Default,,0,0,0,,In this kind of fog no one can find us.\NWe're safe.
+Dialogue: 0,0:04:34.37,0:04:36.49,Default,,0,0,0,,Good reflexes!\N- Let's not dwindle.
+Dialogue: 0,0:04:36.80,0:04:38.95,Default,,0,0,0,,- Of course. They're approaching.
+Dialogue: 0,0:05:04.74,0:05:07.03,Default,,0,0,0,,Well, that's that then. Let's move.
+Dialogue: 0,0:05:13.78,0:05:16.20,Default,,0,0,0,,{\i1}Has Captain Pierrot yet been found?{\i0}
+Dialogue: 0,0:05:16.39,0:05:19.70,Default,,0,0,0,,- No, Great Computer. He hasn't been found.
+Dialogue: 0,0:05:19.79,0:05:23.49,Default,,0,0,0,,{\i1}He must be found, alive or dead. It is necessary.{\i0}
+Dialogue: 0,0:05:23.59,0:05:27.93,Default,,0,0,0,,- Roger, Great Computer. Search operations\Nwill be intensified.
+Dialogue: 0,0:05:53.36,0:05:56.36,Default,,0,0,0,,The attackers are bandits. This doesn't\Nconcern us.
+Dialogue: 0,0:05:56.85,0:06:00.38,Default,,0,0,0,,- But those humans are being attacked!\NWe can't just let things be!
+Dialogue: 0,0:06:00.61,0:06:02.97,Default,,0,0,0,,- They're used to it, they'll be fine.
+Dialogue: 0,0:06:04.22,0:06:05.52,Default,,0,0,0,,- I won't acccept that!
+Dialogue: 0,0:06:16.88,0:06:19.31,Default,,0,0,0,,- Stay here on guard for any surprises.
+Dialogue: 0,0:06:19.63,0:06:23.02,Default,,0,0,0,,You can trust yours truly. I'll take care of it!
+Dialogue: 0,0:06:35.72,0:06:40.54,Default,,0,0,0,,- They offer us a feast to show their gratitude,\Nbut they still do not trust us.
+Dialogue: 0,0:06:40.95,0:06:42.64,Default,,0,0,0,,They're still very distrustful.
+Dialogue: 0,0:06:42.72,0:06:46.29,Default,,0,0,0,,- In this godforsaken wilderness\Nno one trusting can stay alive.
+Dialogue: 0,0:06:46.81,0:06:52.52,Default,,0,0,0,,- These saurian-looking lizards seem to live\Non this planet's every corner as different mutations.
+Dialogue: 0,0:06:52.74,0:06:55.80,Default,,0,0,0,,- It's true, Metro. They are the planet's ruling species.
+Dialogue: 0,0:06:56.45,0:07:03.26,Default,,0,0,0,,These angryheads are the most evolved of them,\Nand I hope with all my heart that we don't meet\Nall of the species.
+Dialogue: 0,0:07:03.44,0:07:08.31,Default,,0,0,0,,- Ah, then you must be in the Mesozoic or even\Nthe Jurassic stage of evolution.
+Dialogue: 0,0:07:08.38,0:07:10.66,Default,,0,0,0,,I can't determine it any further.
+Dialogue: 0,0:07:10.88,0:07:16.05,Default,,0,0,0,,Excellent analysis, Metro! You must really be a \Nreal gold mine in the science matters!
+Dialogue: 0,0:07:16.13,0:07:21.00,Default,,0,0,0,,- Yeah, we get that, but those are humans!\NHow can they still be at that evolutionary stage?
+Dialogue: 0,0:07:21.09,0:07:23.62,Default,,0,0,0,,- Ah, well, that is a very long story Pierrot.
+Dialogue: 0,0:07:37.23,0:07:42.03,Default,,0,0,0,,- All reports lead to the same conclusion:\NCaptain Pierrot cannot be alive in any shape or form.
+Dialogue: 0,0:07:42.54,0:07:47.52,Default,,0,0,0,,{\i1}- There can't be absolute certainty. At least\Nthe landing gear must be found.{\i0}
+Dialogue: 0,0:07:47.74,0:07:50.20,Default,,0,0,0,,- So what do you order, Great Computer, sir?
+Dialogue: 0,0:07:50.35,0:07:54.99,Default,,0,0,0,,{\i1}- We have other matters to attend to. \NSuspend the search for now.{\i0}
+Dialogue: 0,0:08:02.83,0:08:08.42,Default,,0,0,0,,Perhaps you have noticed that the search probes'\Nannoying noise hasn't disturbed us in a while.
+Dialogue: 0,0:08:08.50,0:08:11.01,Default,,0,0,0,,Or wha- o-ooh!
+Dialogue: 0,0:08:12.12,0:08:15.91,Default,,0,0,0,,Well that's a ridiculous creature!\N- Fire! Fire!
+Dialogue: 0,0:08:16.52,0:08:18.08,Default,,0,0,0,,What are you waiting for?!
+Dialogue: 0,0:08:19.14,0:08:23.26,Default,,0,0,0,,{\i1}- No, Pierrot. Don't kill it.\NThis is his domain, not yours.{\i0}
+Dialogue: 0,0:08:24.29,0:08:26.72,Default,,0,0,0,,- What was that? Stegosaurus? Triceratops?
+Dialogue: 0,0:08:26.82,0:08:30.88,Default,,0,0,0,,In any case the poor buddy is behind in its time.\NA throwback!
+Dialogue: 0,0:08:31.63,0:08:36.14,Default,,0,0,0,,- Why do you not want to help? You see\Nhow kind our friends are, -
+Dialogue: 0,0:08:36.18,0:08:39.19,Default,,0,0,0,,and I admit that you interest us especially.
+Dialogue: 0,0:08:39.23,0:08:43.15,Default,,0,0,0,,Naturally, since you are a remarkable woman\Nby all means.
+Dialogue: 0,0:08:43.38,0:08:47.57,Default,,0,0,0,,So gifted, too! I'd like to acquaintate with you,\NPsi. If you'll allow me, I -
+Dialogue: 0,0:08:47.61,0:08:50.57,Default,,0,0,0,,personally find you quite attractive!
+Dialogue: 0,0:08:50.87,0:08:51.71,Default,,0,0,0,,- What?!
+Dialogue: 0,0:08:51.93,0:08:54.26,Default,,0,0,0,,- Yes, Psi, that's right. Attractive!
+Dialogue: 0,0:08:54.26,0:08:59.38,Default,,0,0,0,,Soon we'll be rulers of the universe!\NYou could become the universe's queen.
+Dialogue: 0,0:08:58.61,0:09:01.72,Default,,0,0,0,,- You're detestable. {\i1}Disgusting!{\i0}
+Dialogue: 0,0:09:01.80,0:09:04.45,Default,,0,0,0,,- Careful, miss. You shouldn't excite yourself like that.
+Dialogue: 0,0:09:04.54,0:09:07.07,Default,,0,0,0,,You're still in a quite delicate state, you know.
+Dialogue: 0,0:09:07.12,0:09:09.18,Default,,0,0,0,,She's out of her mind! Such a temper!
+Dialogue: 0,0:09:09.21,0:09:14.00,Default,,0,0,0,,In any case you do not have any choice.\NYou know Pierrot is dead, right?
+Dialogue: 0,0:09:14.42,0:09:17.32,Default,,0,0,0,,- No, it's not true! You lie!\NI know for certain that he lives!
+Dialogue: 0,0:09:17.38,0:09:20.65,Default,,0,0,0,,- Aah, good, well that's really interesting!\NThank you!
+Dialogue: 0,0:09:20.69,0:09:23.67,Default,,0,0,0,,We'll now send the search parties after him.
+Dialogue: 0,0:09:36.88,0:09:39.21,Default,,0,0,0,,- Look! Right, that's what I told you about.
+Dialogue: 0,0:09:40.50,0:09:43.08,Default,,0,0,0,,Here is where human life began on our planet.
+Dialogue: 0,0:09:44.79,0:09:48.29,Default,,0,0,0,,But that's a spaceship! How did it end up\Nhere? How long has it been here?
+Dialogue: 0,0:09:48.66,0:09:52.04,Default,,0,0,0,,- Yes, it is a spaceship, or what remains of it, at least.
+Dialogue: 0,0:09:52.20,0:09:56.07,Default,,0,0,0,,It has a story. Everything began about 500 years ago...
+Dialogue: 0,0:09:56.31,0:10:00.69,Default,,0,0,0,,{\i1}The ship left from Earth. It hosted pioneers\Nheading to new worlds.{\i0}
+Dialogue: 0,0:10:00.97,0:10:03.43,Default,,0,0,0,,{\i1}Back then technology was still quite archaic.{\i0}
+Dialogue: 0,0:10:03.47,0:10:06.48,Default,,0,0,0,,{\i1}Perhaps the pilot made an error, maybe it\Nwas a mechanical failure.{\i0}
+Dialogue: 0,0:10:06.67,0:10:11.52,Default,,0,0,0,,{\i1}They were taken off course, right on the \Npath of an asteroid. There's a lot of them around here.{\i0}
+Dialogue: 0,0:10:13.21,0:10:15.60,Default,,0,0,0,,- We have to change course and now!
+Dialogue: 0,0:10:15.79,0:10:17.88,Default,,0,0,0,,- Everyone on station!
+Dialogue: 0,0:10:37.13,0:10:42.00,Default,,0,0,0,,- A few of the passengers survived the crash. \NThey used everything they found from the ship.
+Dialogue: 0,0:10:42.05,0:10:43.42,Default,,0,0,0,,They founded a colony here.
+Dialogue: 0,0:10:45.25,0:10:48.74,Default,,0,0,0,,They had families and life went on.\NThey were thus our ancestors.
+Dialogue: 0,0:10:50.36,0:10:52.50,Default,,0,0,0,,Over there they built their city.
+Dialogue: 0,0:10:53.08,0:10:56.84,Default,,0,0,0,,And they survived despite the harsh climate and\Nwildlife.
+Dialogue: 0,0:10:57.67,0:11:03.13,Default,,0,0,0,,{\i1}Two hundred years later a small ship arrived.\NIt landed to the planet Yama.{\i0}
+Dialogue: 0,0:11:03.88,0:11:08.40,Default,,0,0,0,,{\i1}The ship only had one man - a scientist.\NHe was a bit crazy.{\i0}
+Dialogue: 0,0:11:08.51,0:11:11.78,Default,,0,0,0,,At first everything went well. \NHe often visited us here.
+Dialogue: 0,0:11:12.83,0:11:16.67,Default,,0,0,0,,{\i1}He even took some of us to Yama,\Nwhere life was easier.{\i0}
+Dialogue: 0,0:11:18.65,0:11:21.89,Default,,0,0,0,,{\i1}But then, for some reason, he started to\Nmanufacture machines.{\i0}
+Dialogue: 0,0:11:21.91,0:11:26.23,Default,,0,0,0,,{\i1}Everything went downhill from there.\NHis robots wanted to build a base.{\i0}
+Dialogue: 0,0:11:26.38,0:11:29.19,Default,,0,0,0,,{\i1}Humans did not want that. It was war.{\i0}
+Dialogue: 0,0:11:35.42,0:11:39.43,Default,,0,0,0,,People had flee to caves for safety, and\Nthat's where they live even now.
+Dialogue: 0,0:11:40.02,0:11:43.43,Default,,0,0,0,,Some became outcasts, rebels, like our parents.
+Dialogue: 0,0:11:43.49,0:11:46.99,Default,,0,0,0,,The jungle devoured all into this hostile,\Nmeaningless world.
+Dialogue: 0,0:11:47.12,0:11:50.40,Default,,0,0,0,,And little by little, humans sank \Nto the level of animals.
+Dialogue: 0,0:11:51.77,0:11:53.69,Default,,0,0,0,,And that's what we're fighting against.
+Dialogue: 0,0:11:53.96,0:11:57.58,Default,,0,0,0,,- Their base, the city, is on the planet's\Nonly island.
+Dialogue: 0,0:11:57.66,0:12:01.45,Default,,0,0,0,,"But what city?"\NI'll say it straight, that you'll be amazed.
+Dialogue: 0,0:12:06.08,0:12:08.85,Default,,0,0,0,,- Remember then to shoot \Neverything that moves!
+Dialogue: 0,0:12:09.09,0:12:11.61,Default,,0,0,0,,{\i1}Everything!{\i0} You understand!?
+Dialogue: 0,0:12:34.02,0:12:35.71,Default,,0,0,0,,Quickly! Over there!
+Dialogue: 0,0:12:36.15,0:12:37.96,Default,,0,0,0,,- We have to get our mounts back!
+Dialogue: 0,0:12:41.36,0:12:45.35,Default,,0,0,0,,- How does this stop? \NWhat circus number is this?
+Dialogue: 0,0:13:05.97,0:13:07.27,Default,,0,0,0,,- C'mon, quickly!
+Dialogue: 0,0:13:48.77,0:13:53.26,Default,,0,0,0,,- At least that had one benefit, since now\Nthey at least believe we are dead.
+Dialogue: 0,0:13:53.48,0:13:55.21,Default,,0,0,0,,- How long of a journey is there still?
+Dialogue: 0,0:13:55.33,0:13:57.68,Default,,0,0,0,,- If nothing else happens, three days.
+Dialogue: 0,0:13:58.36,0:14:02.14,Default,,0,0,0,,- We have no food nor mounts.\NAnd our guns don't work.
+Dialogue: 0,0:14:02.70,0:14:05.65,Default,,0,0,0,,- And what about me? Forgotten, as always!
+Dialogue: 0,0:14:05.70,0:14:06.81,Default,,0,0,0,,- Metro!\N- Metro!\N- Metro!
+Dialogue: 0,0:14:08.26,0:14:12.64,Default,,0,0,0,,Metro, good old Metro! I thought you died,\Ndestroyed completely!
+Dialogue: 0,0:14:12.91,0:14:16.03,Default,,0,0,0,,It takes more than a laser pistol to\Ncatch me.
+Dialogue: 0,0:14:15.77,0:14:18.24,Default,,0,0,0,,- Well, how did you do it? How did you avoid them?
+Dialogue: 0,0:14:18.31,0:14:22.06,Default,,0,0,0,,- Well, it was easy. Child's play!\NI relaxed and let nature take care of it.
+Dialogue: 0,0:14:22.11,0:14:27.32,Default,,0,0,0,,{\i1}Actually, I had no other choice, as I thought.\NThey walked past me.{\i0}
+Dialogue: 0,0:14:32.48,0:14:36.94,Default,,0,0,0,,{\i1}Besides, I was bound. I wouldn't have\Nbeen able to move anyway.{\i0}
+Dialogue: 0,0:14:37.40,0:14:40.89,Default,,0,0,0,,In the end I'm here, but I was worried\Nabout you.
+Dialogue: 0,0:14:40.79,0:14:43.81,Default,,0,0,0,,- Well done, Metro! You don't know how\Nwe missed you!
+Dialogue: 0,0:14:44.00,0:14:46.74,Default,,0,0,0,,- You do realize now that you have a weapon\Nin me?
+Dialogue: 0,0:14:47.25,0:14:52.19,Default,,0,0,0,,- You know, the mission seems impossible.\NNo steeds, no food. Not looking good.
+Dialogue: 0,0:14:52.25,0:14:55.53,Default,,0,0,0,,You might've forgotten - I can fly!
+Dialogue: 0,0:15:03.29,0:15:07.73,Default,,0,0,0,,- Yes, my friend. You can maybe carry two,\Nbut not three at all.
+Dialogue: 0,0:15:08.13,0:15:10.66,Default,,0,0,0,,- You two go on. I'll go alone.
+Dialogue: 0,0:15:11.08,0:15:14.54,Default,,0,0,0,,- No, that would be certain death.\N- Not into question.
+Dialogue: 0,0:15:14.58,0:15:16.85,Default,,0,0,0,,We left together, so we go together.
+Dialogue: 0,0:15:23.49,0:15:24.49,Default,,0,0,0,,Let's stop.
+Dialogue: 0,0:15:25.71,0:15:28.42,Default,,0,0,0,,Let's wait here for the night, when it's safer.
+Dialogue: 0,0:15:32.20,0:15:35.33,Default,,0,0,0,,- Ring ring ring ring ring! Children, it's time to\Nwake up, wake up!
+Dialogue: 0,0:15:44.02,0:15:47.76,Default,,0,0,0,,- Hey, is it still a long journey?\N- We'll be there by tomorrow night.
+Dialogue: 0,0:15:48.18,0:15:50.19,Default,,0,0,0,,If we can make it that far.
+Dialogue: 0,0:15:50.24,0:15:52.51,Default,,0,0,0,,- But every step has new dangers.
+Dialogue: 0,0:15:52.59,0:15:55.32,Default,,0,0,0,,- Their city's surroundings are patrolled\Nby wild beasts -
+Dialogue: 0,0:15:55.39,0:15:58.73,Default,,0,0,0,,and armed bandit herds who live by robbing.
+Dialogue: 0,0:15:58.82,0:16:00.60,Default,,0,0,0,,- And the government does nothing?
+Dialogue: 0,0:16:01.01,0:16:04.85,Default,,0,0,0,,- They shut their eyes. No-gooders!\NThey don't care.
+Dialogue: 0,0:16:04.86,0:16:07.31,Default,,0,0,0,,They only care about their base, the city.
+Dialogue: 0,0:16:07.45,0:16:11.68,Default,,0,0,0,,Besides that a police squad is sometimes \Nsent as a sign of who is in power.
+Dialogue: 0,0:16:23.69,0:16:27.07,Default,,0,0,0,,- I don't want to harm my friends!\N- They're still coming!
+Dialogue: 0,0:16:44.41,0:16:49.12,Default,,0,0,0,,- Alright, sky cleared, attackers captured!\NGood job, wasn't it?
+Dialogue: 0,0:16:49.19,0:16:53.95,Default,,0,0,0,,I call it helping people. But we're poor.
+Dialogue: 0,0:16:54.54,0:16:58.89,Default,,0,0,0,,Perhaps you could offer us a little\Ngift as a sign of gratitude?
+Dialogue: 0,0:16:59.08,0:17:01.55,Default,,0,0,0,,A little bit of gold or jewels?
+Dialogue: 0,0:17:01.87,0:17:06.22,Default,,0,0,0,,A small ray gun, two...\NIf that's fine?
+Dialogue: 0,0:17:13.53,0:17:14.71,Default,,0,0,0,,- No!
+Dialogue: 0,0:17:18.94,0:17:22.99,Default,,0,0,0,,- Well this isn't really worth anything.\NNothing precious.
+Dialogue: 0,0:17:23.03,0:17:27.30,Default,,0,0,0,,You don't seem to have anything to give.\NOne can see it by just looking at you.
+Dialogue: 0,0:17:27.53,0:17:30.68,Default,,0,0,0,,But what about you yourselves?\NMaybe someone could pay for you?
+Dialogue: 0,0:17:30.78,0:17:33.26,Default,,0,0,0,,Why would you otherwise hang around here?
+Dialogue: 0,0:17:46.78,0:17:50.29,Default,,0,0,0,,Alright. Now we rest. I'd rather not\Nharm the goods.
+Dialogue: 0,0:17:50.30,0:17:53.01,Default,,0,0,0,,You're worth a lot to someone, huh? Or?
+Dialogue: 0,0:17:57.39,0:17:58.82,Default,,0,0,0,,No tricks!
+Dialogue: 0,0:17:59.03,0:18:04.04,Default,,0,0,0,,These are the western galaxy's fastest\Nshooters. I wouldn't annoy them.
+Dialogue: 0,0:18:07.78,0:18:10.26,Default,,0,0,0,,They're starving, look at them!
+Dialogue: 0,0:18:11.10,0:18:15.33,Default,,0,0,0,,You still don't want to tell why you're\Nhere, huh? Or who you are?
+Dialogue: 0,0:18:15.62,0:18:17.94,Default,,0,0,0,,You don't tell why you're wandering around here?
+Dialogue: 0,0:18:18.59,0:18:21.13,Default,,0,0,0,,Don't worry, we'll get it out of you\Neventually.
+Dialogue: 0,0:18:21.23,0:18:24.00,Default,,0,0,0,,Our leader knows the methods\Nthat can get you to speak.
+Dialogue: 0,0:18:24.17,0:18:28.12,Default,,0,0,0,,But I'm sure you're worth a lot to someone.
+Dialogue: 0,0:18:28.45,0:18:32.67,Default,,0,0,0,,And this toy as well. Ah, but to whom?\NWhat a puzzle.
+Dialogue: 0,0:18:33.54,0:18:38.70,Default,,0,0,0,,One thing I know for certain: This little\Nbeauty will interest our leader a lot.
+Dialogue: 0,0:18:38.99,0:18:42.75,Default,,0,0,0,,Hahah! Let it be. You don't\Nwant to annoy me, kid.
+Dialogue: 0,0:18:42.89,0:18:46.91,Default,,0,0,0,,What's wrong? You don't understand a joke?\NHow can we even talk?
+Dialogue: 0,0:18:47.01,0:18:49.33,Default,,0,0,0,,You say nothing. Not my fault.
+Dialogue: 0,0:18:49.65,0:18:52.99,Default,,0,0,0,,You see? Do you realize what a service\Nwe made to you?
+Dialogue: 0,0:18:53.09,0:18:56.09,Default,,0,0,0,,Those flying freaks are not so easy\Nto get rid of.
+Dialogue: 0,0:18:56.18,0:18:59.22,Default,,0,0,0,,Alright. I'll let you know an interesting tale:
+Dialogue: 0,0:18:59.55,0:19:02.11,Default,,0,0,0,,We learned that trick from the Fort's boys.
+Dialogue: 0,0:19:02.99,0:19:05.27,Default,,0,0,0,,{\i1}That's how they used to catch humans\Nbefore.{\i0}
+Dialogue: 0,0:19:05.41,0:19:08.72,Default,,0,0,0,,Our leader has learned a lot of trick from\Nthose Fort boys.
+Dialogue: 0,0:19:09.59,0:19:12.13,Default,,0,0,0,,- Who is your leader? Tell us.
+Dialogue: 0,0:19:12.29,0:19:15.08,Default,,0,0,0,,Aah, what a question. Now is my turn.
+Dialogue: 0,0:19:15.11,0:19:18.51,Default,,0,0,0,,It'll become a mystery. If he wants to tell,\Nhe'll tell.
+Dialogue: 0,0:19:18.64,0:19:21.26,Default,,0,0,0,,Rest now. You'll need it.
+Dialogue: 0,0:19:31.53,0:19:33.03,Default,,0,0,0,,I'm of two minds.
+Dialogue: 0,0:19:33.11,0:19:37.21,Default,,0,0,0,,I don't know if I should slice them like ham, or\Nif I should sneak away.
+Dialogue: 0,0:19:37.35,0:19:40.07,Default,,0,0,0,,The situation is a bit hard to analyze.
+Dialogue: 0,0:19:40.37,0:19:45.04,Default,,0,0,0,,- No, Metro. In theory they are good men.\NRight now we are not in danger.
+Dialogue: 0,0:19:45.20,0:19:47.67,Default,,0,0,0,,They are humans, we mustn't harm them.
+Dialogue: 0,0:19:47.96,0:19:49.01,Default,,0,0,0,,Oh.
+Dialogue: 0,0:19:52.87,0:19:56.27,Default,,0,0,0,,Sometimes your logic overpowers mine.\NOh well.
+Dialogue: 0,0:20:10.97,0:20:12.38,Default,,0,0,0,,We're almost there.
+Dialogue: 0,0:20:12.91,0:20:17.58,Default,,0,0,0,,Apis, the capital. A wonderous place.\NBut first we must take a detour.
+Dialogue: 0,0:20:17.71,0:20:21.61,Default,,0,0,0,,Yeah, the plain is too dangerous for\Ngood men like us.
+Dialogue: 0,0:20:39.45,0:20:41.74,Default,,0,0,0,,They can make good pets, won't they?
+Dialogue: 0,0:20:41.79,0:20:44.92,Default,,0,0,0,,It's pleasant in here, right?\NWe want to stay for longer.
+Dialogue: 0,0:20:44.94,0:20:49.37,Default,,0,0,0,,Alright, free their hands!\NThey won't flee, at least from here.
+Dialogue: 0,0:20:55.89,0:20:59.00,Default,,0,0,0,,They are rats, giant rats.\NYou just have to get used to them.
+Dialogue: 0,0:20:59.03,0:21:00.42,Default,,0,0,0,,Alright, let's move!
+Dialogue: 0,0:21:09.63,0:21:10.76,Default,,0,0,0,,Hello!
+Dialogue: 0,0:21:17.73,0:21:19.85,Default,,0,0,0,,Alright everyone, chill out!
+Dialogue: 0,0:21:19.88,0:21:23.12,Default,,0,0,0,,Well, Rador? What have you brought this time, \Nwhat?
+Dialogue: 0,0:21:24.13,0:21:25.76,Default,,0,0,0,,Here's our leader.
+Dialogue: 0,0:21:25.79,0:21:28.26,Default,,0,0,0,,Oh, Pierrot! That's the man we're looking for!
+Dialogue: 0,0:21:28.53,0:21:29.77,Default,,0,0,0,,Murdoch!
+Dialogue: 0,0:21:32.55,0:21:34.75,Default,,0,0,0,,- Alright then, I'll take care of you.
+Dialogue: 0,0:21:34.80,0:21:38.20,Default,,0,0,0,,But play a fair game then. I want to know\Nwho you are, -
+Dialogue: 0,0:21:38.24,0:21:41.09,Default,,0,0,0,,and who is ready to pay the greater price for you?
+Dialogue: 0,0:21:41.13,0:21:43.47,Default,,0,0,0,,In the island city, in Yama's Fortress, where?
+Dialogue: 0,0:21:43.50,0:21:46.12,Default,,0,0,0,,I want to know it know!\N- We came here to see you.
+Dialogue: 0,0:21:46.13,0:21:48.92,Default,,0,0,0,,They only came to show me the way.\NThey were my guides.
+Dialogue: 0,0:21:48.96,0:21:53.86,Default,,0,0,0,,- All the way here to see me? What an honor!\NNow you'll tell me the reason for your visit!
+Dialogue: 0,0:21:54.12,0:21:56.08,Default,,0,0,0,,- You have to take me to Yama.
+Dialogue: 0,0:21:57.44,0:22:01.47,Default,,0,0,0,,- To Yama? Nothing else? And how do \Nyou think I would get there, huh?
+Dialogue: 0,0:22:01.50,0:22:05.37,Default,,0,0,0,,- With your spaceship. You're the only \None here who can get one.
+Dialogue: 0,0:22:05.64,0:22:10.50,Default,,0,0,0,,- You have accurate knowledge. Alright then, fine!\NLet's say you're right, but why would I take you?
+Dialogue: 0,0:22:10.59,0:22:15.22,Default,,0,0,0,,Can you pay? No? Nothing.\NWell, everything has its price.
+Dialogue: 0,0:22:15.29,0:22:18.46,Default,,0,0,0,,Your life, mine, theirs, and even this one's.
+Dialogue: 0,0:22:18.48,0:22:22.71,Default,,0,0,0,,I don't know what it is, but it brings\Nbad memories to my mind.
+Dialogue: 0,0:22:22.78,0:22:27.36,Default,,0,0,0,,- I'm from Omega, the intergalactic police,\Nand we will fight against your oppressors!
+Dialogue: 0,0:22:27.82,0:22:30.40,Default,,0,0,0,,- Aah, a brave warrior, here he is!
+Dialogue: 0,0:22:30.45,0:22:33.34,Default,,0,0,0,,This planet will change.\NLook around you!
+Dialogue: 0,0:22:33.59,0:22:35.28,Default,,0,0,0,,{\i1}Look around you!!{\i0}
+Dialogue: 0,0:22:36.57,0:22:40.04,Default,,0,0,0,,- Murdoch, we are of the people of \Nthe mountains. He speaks true!
+Dialogue: 0,0:22:40.06,0:22:42.68,Default,,0,0,0,,We found him from his ship's wreckage\Nin our area!
+Dialogue: 0,0:22:42.79,0:22:46.12,Default,,0,0,0,,We tended to him and guided him here.\NYou must help!
+Dialogue: 0,0:22:46.16,0:22:51.19,Default,,0,0,0,,- Aah, more grand words! You mountaineers\Nare idealists, I respect that.
+Dialogue: 0,0:22:51.22,0:22:55.60,Default,,0,0,0,,I wish you all good, I've proven that often,\Nbut your fight isn't mine!
+Dialogue: 0,0:22:55.64,0:22:59.33,Default,,0,0,0,,The world doesn't change in one night.\NWhat do you want to be done with the hero?
+Dialogue: 0,0:22:59.37,0:23:02.89,Default,,0,0,0,,I'll sell him to Yama, if that interests him!\NIf they pay enough!
+Dialogue: 0,0:23:04.47,0:23:09.90,Default,,0,0,0,,I thought you a leader! You're just a slave,\Nand you'll never get past that, Murdoch!
+Dialogue: 0,0:23:13.54,0:23:17.95,Default,,0,0,0,,Don't talk to me like that ever again, boy.\NI've crushed guys like you for lesser!
+Dialogue: 0,0:23:18.00,0:23:23.07,Default,,0,0,0,,Here! You see? Do these look like\Nthe scars of a slave, {\i1}what?{\i0}
+Dialogue: 0,0:23:29.27,0:23:31.50,Default,,0,0,0,,Alright, take them away.
+Dialogue: 0,0:23:49.47,0:23:52.67,Default,,0,0,0,,Take a drink, buddy! \NWe'll drink for your health!
+Dialogue: 0,0:24:02.43,0:24:06.68,Default,,0,0,0,,Why don't you try to understand, how important\Nthis all is? All these events?
+Dialogue: 0,0:24:06.72,0:24:10.00,Default,,0,0,0,,If they win, mankind has no place\Nin the entire universe!
+Dialogue: 0,0:24:10.57,0:24:13.40,Default,,0,0,0,,There's no more hope. Does that not matter at all?
+Dialogue: 0,0:24:13.45,0:24:17.33,Default,,0,0,0,,A decent life? Does humanity\Nreally have no worth to you?
+Dialogue: 0,0:24:18.32,0:24:23.19,Default,,0,0,0,,Our Confederacy fights against them. If we win, \Nyour world can become civilized again.
+Dialogue: 0,0:24:23.23,0:24:24.74,Default,,0,0,0,,So join us!
+Dialogue: 0,0:24:24.82,0:24:27.20,Default,,0,0,0,,You'll once again be among\Nreal people.
+Dialogue: 0,0:24:27.22,0:24:28.29,Default,,0,0,0,,- Do you believe that?
+Dialogue: 0,0:24:29.22,0:24:30.87,Default,,0,0,0,,- Is he talking the truth, boss?
+Dialogue: 0,0:24:31.20,0:24:34.42,Default,,0,0,0,,- The Omega Confederation...\NDoes it exist?
+Dialogue: 0,0:24:36.33,0:24:40.31,Default,,0,0,0,,You know what, boy?\NI like you because of your determination.
+Dialogue: 0,0:24:40.37,0:24:44.95,Default,,0,0,0,,And if you really want to know, neither are \Nwe particularly fond of that Fort folk!
+Dialogue: 0,0:24:44.99,0:24:48.85,Default,,0,0,0,,We hate them! Two reasons, so strange\Nas it sounds, -
+Dialogue: 0,0:24:48.88,0:24:50.44,Default,,0,0,0,,we'll help you!
+Dialogue: 0,0:24:54.76,0:24:57.51,Default,,0,0,0,,- Humans, I'll never learn to understand.
+Dialogue: 0,0:25:02.06,0:25:05.95,Default,,0,0,0,,- This ship belongs to their navy. We\Nstole it from them lately.
+Dialogue: 0,0:25:05.99,0:25:08.24,Default,,0,0,0,,They won't take notice of us.
+Dialogue: 0,0:25:10.23,0:25:12.95,Default,,0,0,0,,In fact, we have tuned it a little bit.
+Dialogue: 0,0:25:15.82,0:25:20.64,Default,,0,0,0,,- And you call this a spaceship?\N- Calm down, Captain. You will see.
+Dialogue: 0,0:25:32.39,0:25:34.50,Default,,0,0,0,,Subtitles and translation: Liskomato
+Dialogue: 0,0:25:35.89,0:25:39.01,Default,,0,0,0,,Based on PAN Vision's Finnish dub of "Once Upon a Time... Space"
+Dialogue: 0,0:25:39.58,0:25:42.74,Default,,0,0,0,,This is a fansub that has no association with\Nthe original creators.
+Dialogue: 0,0:25:46.82,0:25:49.71,Default,,0,0,0,,Subtitled: 5th October 2023

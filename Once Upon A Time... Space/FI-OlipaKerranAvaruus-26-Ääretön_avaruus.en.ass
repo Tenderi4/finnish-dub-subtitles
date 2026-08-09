@@ -1,0 +1,302 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: Spore,Palatino Sans EA,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.34,0:00:43.94,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:01:44.47,0:01:47.82,Default,,0,0,0,,Episode 26: The Infinity of Space
+Dialogue: 0,0:01:58.86,0:02:03.08,Default,,0,0,0,,We have three days to notify the\NGreat Computer of our decision.
+Dialogue: 0,0:02:03.11,0:02:05.05,Default,,0,0,0,,To give up or fight.
+Dialogue: 0,0:02:05.50,0:02:08.54,Default,,0,0,0,,Three days. An ukase. No more, no less.
+Dialogue: 0,0:02:08.87,0:02:12.70,Default,,0,0,0,,You all know Colonel Pierre's report's\Ncontents, and the commander's report, –
+Dialogue: 0,0:02:12.87,0:02:15.12,Default,,0,0,0,,and those of our Cassiopeian agents.
+Dialogue: 0,0:02:15.50,0:02:18.19,Default,,0,0,0,,Everyone thinks of our chances as low.
+Dialogue: 0,0:02:18.31,0:02:22.35,Default,,0,0,0,,Not even one to million, gentlemen.\NI have to make this clear.
+Dialogue: 0,0:02:22.70,0:02:25.77,Default,,0,0,0,,We have no chance.\NSo what is your decision?
+Dialogue: 0,0:02:25.82,0:02:29.13,Default,,0,0,0,,I fully believe that we still have to fight.
+Dialogue: 0,0:02:29.18,0:02:31.29,Default,,0,0,0,,I propose that we vote by raising hands.
+Dialogue: 0,0:02:36.88,0:02:38.39,Default,,0,0,0,,Our station is poor.
+Dialogue: 0,0:02:38.42,0:02:42.51,Default,,0,0,0,,We're far too away for our ships to\Nmake it in time for the battle.
+Dialogue: 0,0:02:42.62,0:02:45.92,Default,,0,0,0,,I'm afraid that we cannot help you.
+Dialogue: 0,0:02:46.11,0:02:48.28,Default,,0,0,0,,We will, I assure that to the council!
+Dialogue: 0,0:02:48.38,0:02:52.43,Default,,0,0,0,,We know the Scorpio constellation's\Nforces are already on their way.
+Dialogue: 0,0:02:53.26,0:02:56.35,Default,,0,0,0,,{\i1}Twenty big ships will make it on time.{\i0}
+Dialogue: 0,0:02:56.91,0:02:58.80,Default,,0,0,0,,Ours, too, are on their way.
+Dialogue: 0,0:02:59.21,0:03:03.18,Default,,0,0,0,,{\i1}Ten cruisers, six frigates and ten ultra-fighters{\i0}
+Dialogue: 0,0:03:03.21,0:03:06.07,Default,,0,0,0,,- I'm sorry, but we too are far away.
+Dialogue: 0,0:03:06.10,0:03:09.13,Default,,0,0,0,,The ships are on their way. Perhaps\Nif the fighting is protracted...
+Dialogue: 0,0:03:09.18,0:03:12.22,Default,,0,0,0,,- Ours have left Rigel, they will surely\Nmake it in time.
+Dialogue: 0,0:03:12.28,0:03:15.06,Default,,0,0,0,,Sixteen big ships with their escorts.
+Dialogue: 0,0:03:16.80,0:03:19.62,Default,,0,0,0,,Ours are coming, I just have received information.
+Dialogue: 0,0:03:19.74,0:03:23.86,Default,,0,0,0,,- Our fleet will be here soon.\NAt least fourteen big battleships.
+Dialogue: 0,0:03:26.99,0:03:29.71,Default,,0,0,0,,You can trust us. Twelve ships.
+Dialogue: 0,0:03:29.92,0:03:31.38,Default,,0,0,0,,- Thank you, gentlemen.
+Dialogue: 0,0:03:31.74,0:03:35.09,Default,,0,0,0,,I knew that the Confederacy could\Ncount on your loyalty.
+Dialogue: 0,0:03:37.41,0:03:40.19,Default,,0,0,0,,{\i1}Earth has also promised to do its part.{\i0}
+Dialogue: 0,0:03:41.67,0:03:44.74,Default,,0,0,0,,And who do you want to be named as\Nleader of this group?
+Dialogue: 0,0:03:46.82,0:03:49.68,Default,,0,0,0,,Colonel Pierre shall lead our whole alliance!
+Dialogue: 0,0:03:50.39,0:03:53.94,Default,,0,0,0,,I believe I am talking for everyone here.\NHe is fully competent for the job.
+Dialogue: 0,0:03:53.97,0:03:55.24,Default,,0,0,0,,- Thank you, gentlemen.
+Dialogue: 0,0:03:55.24,0:03:58.93,Default,,0,0,0,,We command the greatest space fleet \Nthat humanity has ever formed.
+Dialogue: 0,0:03:59.02,0:04:04.52,Default,,0,0,0,,Think, that when we counting Earth's and Omega's\Nships, we command over a hundred battleships.
+Dialogue: 0,0:04:04.57,0:04:09.62,Default,,0,0,0,,This fleet is insufficient to face superior\Nfirepower when compared to Yama.
+Dialogue: 0,0:04:09.81,0:04:14.45,Default,,0,0,0,,Gentlemen! Will we risk our ships and men\Ninto a useless battle, –
+Dialogue: 0,0:04:14.48,0:04:15.87,Default,,0,0,0,,one that we cannot win?
+Dialogue: 0,0:04:16.02,0:04:18.14,Default,,0,0,0,,- Colonel, how could you say that?!
+Dialogue: 0,0:04:18.61,0:04:21.94,Default,,0,0,0,,- Colonel, we all agree on this.\NThis is about human dignity!
+Dialogue: 0,0:04:22.05,0:04:24.06,Default,,0,0,0,,- Even if we cannot win, –
+Dialogue: 0,0:04:24.12,0:04:27.89,Default,,0,0,0,,we will go to our own doom for humanity's\Nhonor and glory!
+Dialogue: 0,0:04:27.98,0:04:29.31,Default,,0,0,0,,We must fight!
+Dialogue: 0,0:04:29.33,0:04:32.41,Default,,0,0,0,,- Exactly what I was hoping you would say.\NThank you, everyone.
+Dialogue: 0,0:04:32.84,0:04:37.59,Default,,0,0,0,,- There must be some plan that we can follow.\NOne that could even work!
+Dialogue: 0,0:04:37.92,0:04:41.68,Default,,0,0,0,,- Our young officers, didn't they have some\Nworking plan?
+Dialogue: 0,0:04:42.11,0:04:45.20,Default,,0,0,0,,- Yes, our children succeeded from an\Nimpossible mission, –
+Dialogue: 0,0:04:45.22,0:04:47.92,Default,,0,0,0,,but I don't think it will work again.
+Dialogue: 0,0:04:48.68,0:04:50.88,Default,,0,0,0,,And when it comes to planning, –
+Dialogue: 0,0:04:50.95,0:04:56.29,Default,,0,0,0,,I suppose I have to call upon our brilliant\Nstrategist, professor Maestro. Up to you.
+Dialogue: 0,0:04:58.30,0:05:00.85,Default,,0,0,0,,We have to keep in our minds two facts.
+Dialogue: 0,0:05:00.93,0:05:04.34,Default,,0,0,0,,Two factors, that form Yama's\Nsuperior power.
+Dialogue: 0,0:05:04.50,0:05:09.14,Default,,0,0,0,,Firstly: the horrifying power of their weapons,\Nand we cannot do anything about that. So yeah.
+Dialogue: 0,0:05:09.22,0:05:14.82,Default,,0,0,0,,We could upgrade our defenses,\Nbut there is little time, it starts to be too late.
+Dialogue: 0,0:05:15.20,0:05:19.85,Default,,0,0,0,,Secondly: What makes them invincible\Nis the strength of their defensive barriers.
+Dialogue: 0,0:05:19.95,0:05:24.77,Default,,0,0,0,,That subnucleonic force field,\Nthat reacts to matter itself.
+Dialogue: 0,0:05:25.00,0:05:29.20,Default,,0,0,0,,No single explosive or ray can get through it,\Neven gamma rays are deflected.
+Dialogue: 0,0:05:29.25,0:05:34.92,Default,,0,0,0,,And so if I try to find a way to disrupt the\Ncontinuity of the devilishly smart field, –
+Dialogue: 0,0:05:34.95,0:05:38.35,Default,,0,0,0,,and if I find the solution in theory,\Nwe could even win.
+Dialogue: 0,0:05:38.39,0:05:40.16,Default,,0,0,0,,It's just not certain at all.
+Dialogue: 0,0:05:42.06,0:05:44.55,Default,,0,0,0,,We could also try ultrasonic waves, –
+Dialogue: 0,0:05:44.59,0:05:49.19,Default,,0,0,0,,focus them on their brain circuits,\Nhoping to damage the program, –
+Dialogue: 0,0:05:49.23,0:05:50.71,Default,,0,0,0,,and then disable the beings.
+Dialogue: 0,0:05:50.79,0:05:53.68,Default,,0,0,0,,But I must emphasize, that on such a journey\Nit is very hard.
+Dialogue: 0,0:05:53.97,0:05:57.41,Default,,0,0,0,,- That is not very encouraging, professor.\N- No, no it isn't.
+Dialogue: 0,0:05:57.65,0:05:59.81,Default,,0,0,0,,Maybe we are looking from the wrong place.
+Dialogue: 0,0:05:59.96,0:06:03.82,Default,,0,0,0,,This whole conflict seems to stem from\Nmaterialistic thinking.
+Dialogue: 0,0:06:03.87,0:06:09.29,Default,,0,0,0,,The world has things other than matter.\NWhy don't we look for them and ally with {\i1}them{\i0}?
+Dialogue: 0,0:06:10.91,0:06:13.27,Default,,0,0,0,,- What do you mean? What other things?
+Dialogue: 0,0:06:13.91,0:06:16.85,Default,,0,0,0,,- Undefineable forces,\Nthat are hard to explain.
+Dialogue: 0,0:06:16.90,0:06:20.65,Default,,0,0,0,,Those who look for dignity, justice,\Nbeauty and joy.
+Dialogue: 0,0:06:21.11,0:06:23.15,Default,,0,0,0,,- The professor must be dreaming.
+Dialogue: 0,0:06:25.22,0:06:27.08,Default,,0,0,0,,- The professor has lost his mind!
+Dialogue: 0,0:06:27.13,0:06:31.75,Default,,0,0,0,,- No, I assure you, you haven't understood it at all.\NBut no matter, let it be.
+Dialogue: 0,0:06:33.00,0:06:37.20,Default,,0,0,0,,I will go now and focus my thoughts on this\Nmatter and conclusions.
+Dialogue: 0,0:06:39.29,0:06:40.52,Default,,0,0,0,,My nose...
+Dialogue: 0,0:07:20.50,0:07:23.80,Default,,0,0,0,,And if, as Maestro promised, he can jam the radars, –
+Dialogue: 0,0:07:23.84,0:07:26.50,Default,,0,0,0,,and disrupt communications, we have work to do.
+Dialogue: 0,0:08:08.21,0:08:13.24,Default,,0,0,0,,What worked once could work again.\NThere's no reason not to try, but this time bigly.
+Dialogue: 0,0:08:13.83,0:08:15.33,Default,,0,0,0,,- One moment!
+Dialogue: 0,0:08:15.80,0:08:19.22,Default,,0,0,0,,Your plan has too many preparation steps.
+Dialogue: 0,0:08:19.54,0:08:22.06,Default,,0,0,0,,Besides, they learned from the previous time.
+Dialogue: 0,0:08:22.22,0:08:25.21,Default,,0,0,0,,No, Yama's guys will be on their guard!
+Dialogue: 0,0:08:25.38,0:08:28.05,Default,,0,0,0,,My idea is simpler. Listen up:
+Dialogue: 0,0:08:28.90,0:08:32.77,Default,,0,0,0,,{\i1}So they would let us enter their city.\NWe would promise all the knowledge they want.{\i0}
+Dialogue: 0,0:08:32.80,0:08:36.93,Default,,0,0,0,,{\i1}Our attack strategies, the secret \Nfiles of the Confederacy, anything!{\i0}
+Dialogue: 0,0:08:37.29,0:08:41.66,Default,,0,0,0,,{\i1}It's about life and death!\NOur intelligence against their power!{\i0}
+Dialogue: 0,0:08:42.01,0:08:43.93,Default,,0,0,0,,{\i1}After all, they're just machines.{\i0}
+Dialogue: 0,0:08:44.17,0:08:46.95,Default,,0,0,0,,{\i1}Inside, Psi, Metro and I will know what to do.{\i0}
+Dialogue: 0,0:08:56.52,0:08:58.46,Default,,0,0,0,,{\i1}And this time we will do it well.{\i0}
+Dialogue: 0,0:08:58.64,0:09:00.88,Default,,0,0,0,,We will blow up everything. The government\Nand the computer.
+Dialogue: 0,0:09:00.94,0:09:03.84,Default,,0,0,0,,- Good plan. But first, you have to get inside.
+Dialogue: 0,0:09:03.88,0:09:08.19,Default,,0,0,0,,And according to my calculations you\Nhave missed one point. How do we get {\i1}out?{\i0}
+Dialogue: 0,0:09:08.96,0:09:13.23,Default,,0,0,0,,- It's not important if we do or not, Metro.\NThe most important is that we succeed.
+Dialogue: 0,0:09:13.45,0:09:16.68,Default,,0,0,0,,Once we have destroyed the main computer's\Ncircuits, we will win.
+Dialogue: 0,0:09:16.99,0:09:20.74,Default,,0,0,0,,Wouldn't that be worth the risk?\NThe other option is impossible.
+Dialogue: 0,0:09:20.97,0:09:24.11,Default,,0,0,0,,- Oh well. Then I think I get it.\NThe plan is good.
+Dialogue: 0,0:09:24.67,0:09:27.34,Default,,0,0,0,,- Yes, if only we can get inside, it is good.
+Dialogue: 0,0:09:27.49,0:09:30.80,Default,,0,0,0,,The bad side is that it's a suicide mission.
+Dialogue: 0,0:09:30.97,0:09:32.39,Default,,0,0,0,,What do you say, Psi?
+Dialogue: 0,0:09:32.84,0:09:36.87,Default,,0,0,0,,- If there's a chance, even if small,\Nwe have to try.
+Dialogue: 0,0:09:37.40,0:09:41.59,Default,,0,0,0,,- At this point it's best to wait until\NMaestro tells of his plan.
+Dialogue: 0,0:09:41.61,0:09:46.82,Default,,0,0,0,,Strategically it is an excellent plan.\NTactically I don't see many chances.
+Dialogue: 0,0:09:47.08,0:09:51.07,Default,,0,0,0,,But better that than to attack Yama, \Neven if with all the ships.
+Dialogue: 0,0:09:51.10,0:09:54.21,Default,,0,0,0,,Oh dear oh dear... Where will everything end?
+Dialogue: 0,0:09:54.75,0:09:57.13,Default,,0,0,0,,Is our world going to disappear?
+Dialogue: 0,0:09:59.34,0:10:02.36,Default,,0,0,0,,We can sacrifice our lives if we must.
+Dialogue: 0,0:10:03.93,0:10:06.66,Default,,0,0,0,,That, I can accept, but our children too...?
+Dialogue: 0,0:10:08.48,0:10:12.79,Default,,0,0,0,,Kinetic energy. The given object's mass...
+Dialogue: 0,0:10:13.27,0:10:16.06,Default,,0,0,0,,Well, Maestro? Still thinking it out?\NI'm faster!
+Dialogue: 0,0:10:16.82,0:10:18.95,Default,,0,0,0,,I'll start over! Out of my way!
+Dialogue: 0,0:10:18.99,0:10:20.26,Default,,0,0,0,,'Twould be easy for me!
+Dialogue: 0,0:10:20.30,0:10:24.09,Default,,0,0,0,,Oh would it? You think of yourself as the\NGreat Computer, do you?
+Dialogue: 0,0:10:24.13,0:10:28.19,Default,,0,0,0,,Maybe I do. Maybe I don't.\NDo you think of yourself as the great Einstein?
+Dialogue: 0,0:10:33.25,0:10:37.13,Default,,0,0,0,,Well look at that. You could be right.\NI'll try that way of thinking.
+Dialogue: 0,0:10:37.27,0:10:40.83,Default,,0,0,0,,But where does it lead? That doesn't do either,\Ntry something else!
+Dialogue: 0,0:10:50.84,0:10:52.69,Default,,0,0,0,,Centauri's ships.
+Dialogue: 0,0:10:56.21,0:10:58.86,Default,,0,0,0,,My father didn't really like my plan.
+Dialogue: 0,0:10:59.05,0:11:03.37,Default,,0,0,0,,I will try to do that mission, even if I have\Nto defy my father's authority.
+Dialogue: 0,0:11:03.44,0:11:04.46,Default,,0,0,0,,Will you come with me?
+Dialogue: 0,0:11:05.19,0:11:09.82,Default,,0,0,0,,If there's even a small chance to save the \Nworld, then yes, I will go with you, Pierrot.
+Dialogue: 0,0:11:10.04,0:11:15.57,Default,,0,0,0,,You know it. I wouldn't be off from a journey\Nthat you might never return from.
+Dialogue: 0,0:11:16.47,0:11:19.17,Default,,0,0,0,,With you, we might even have a chance.
+Dialogue: 0,0:11:32.30,0:11:34.78,Default,,0,0,0,,No no, now that's completely wrong!\NThat won't work!
+Dialogue: 0,0:11:34.83,0:11:38.33,Default,,0,0,0,,May I remind you of the theory of\Ndynamic geometry?
+Dialogue: 0,0:11:38.34,0:11:43.51,Default,,0,0,0,,Topological wormholes in the fabric of space-time\Nallows for physical matter to \Ntransfer from one place to another.
+Dialogue: 0,0:11:43.63,0:11:48.45,Default,,0,0,0,,- No no at all! Metro, you always use that \Noutdated theory of Wheeler, –
+Dialogue: 0,0:11:48.48,0:11:50.30,Default,,0,0,0,,that you wouldn't be able to use in this\Nsituation anyway.
+Dialogue: 0,0:11:50.34,0:11:54.66,Default,,0,0,0,,If we, when contacting their energy barrier,\Naren't able to transform the matter's composition, –
+Dialogue: 0,0:11:54.69,0:11:56.48,Default,,0,0,0,,nothing will get through it.
+Dialogue: 0,0:11:56.76,0:12:00.63,Default,,0,0,0,,No ships, no projectiles, no ultrasound,\Nor anything else here.
+Dialogue: 0,0:12:02.02,0:12:04.38,Default,,0,0,0,,Leave me, I want to be alone with my thoughts.
+Dialogue: 0,0:12:04.60,0:12:07.04,Default,,0,0,0,,Agh! Those humans, I'll never understand!
+Dialogue: 0,0:12:07.09,0:12:10.87,Default,,0,0,0,,There's no reason to twist one's wires\Nto help them! I will never learn!
+Dialogue: 0,0:12:11.64,0:12:12.86,Default,,0,0,0,,{\i1}- Yes, Maestro?{\i0}
+Dialogue: 0,0:12:12.90,0:12:17.18,Default,,0,0,0,,- I don't want any disruptions, you understand?\NYou cannot disturb me.
+Dialogue: 0,0:12:45.32,0:12:48.88,Default,,0,0,0,,Yes, geometry is in its place...
+Dialogue: 0,0:12:48.98,0:12:51.12,Default,,0,0,0,,Yes, that could work...
+Dialogue: 0,0:12:51.18,0:12:55.30,Default,,0,0,0,,As well there are other values,\Nother forces in all of this...
+Dialogue: 0,0:13:09.99,0:13:13.96,Default,,0,0,0,,There, you see? If we turn off our engines\Nand head towards the star of Howard, –
+Dialogue: 0,0:13:13.99,0:13:17.79,Default,,0,0,0,,we can get behind them. Before they\Neven notice, we're already on them.
+Dialogue: 0,0:13:17.83,0:13:20.52,Default,,0,0,0,,- The Star of Howard? Watch out for it,\Nit's unstable.
+Dialogue: 0,0:13:20.54,0:13:21.79,Default,,0,0,0,,- Yes, I do know that.
+Dialogue: 0,0:13:21.82,0:13:25.06,Default,,0,0,0,,- Colonel, an unidentified flying object\Nis arriving to our field, come quickly!
+Dialogue: 0,0:13:31.25,0:13:34.71,Default,,0,0,0,,You see that it flies past really close by.\N- It can't be from Yama.
+Dialogue: 0,0:13:34.74,0:13:38.21,Default,,0,0,0,,It comes from the opposite direction\Nand it only leaves one radar signature.
+Dialogue: 0,0:13:38.24,0:13:41.80,Default,,0,0,0,,So it can't be them. It doesn't concern us.\NWe have other things to do.
+Dialogue: 0,0:13:41.86,0:13:45.87,Default,,0,0,0,,{\i1}- The Aldebaran fleet is declaring its arrival.\NAsking for clearance to land.{\i0}
+Dialogue: 0,0:13:45.91,0:13:47.57,Default,,0,0,0,,- Clearance to land granted.
+Dialogue: 0,0:13:49.65,0:13:51.58,Default,,0,0,0,,{\i1}- The Aldebaran fleet is approaching.{\i0}
+Dialogue: 0,0:14:05.81,0:14:09.43,Default,,0,0,0,,{\i1}- Clearance to land to Omega granted.\NWelcome, gentlemen.{\i0}
+Dialogue: 0,0:14:22.43,0:14:24.21,Default,,0,0,0,,Do we already have to die?
+Dialogue: 0,0:14:24.43,0:14:27.00,Default,,0,0,0,,I was expecting a lot more from life.
+Dialogue: 0,0:14:27.99,0:14:31.63,Default,,0,0,0,,{\i1}Have faith. The forces of evil musn't win.{\i0}
+Dialogue: 0,0:14:32.81,0:14:36.18,Default,,0,0,0,,What can we do? We're weak. Defenseless.
+Dialogue: 0,0:14:36.25,0:14:39.61,Default,,0,0,0,,{\i1}Physical strength is not all.\NKeep having faith.{\i0}
+Dialogue: 0,0:14:39.74,0:14:43.94,Default,,0,0,0,,{\i1}We will let you know what to do,\Nwhen the time comes. Sleep in peace.{\i0}
+Dialogue: 0,0:14:59.04,0:15:02.07,Default,,0,0,0,,{\i1}- Colonel, we've just received a message \Nfrom Yama's forces.{\i0}
+Dialogue: 0,0:15:02.69,0:15:04.19,Default,,0,0,0,,{\i1}I will send it to you now.{\i0}
+Dialogue: 0,0:15:06.23,0:15:12.19,Default,,0,0,0,,{\i1}- Your attempts at resistance are childish.\NIn 24 hours our forces will be in your territory.{\i0}
+Dialogue: 0,0:15:12.32,0:15:14.64,Default,,0,0,0,,{\i1}That will be your last chance to surrender.{\i0}
+Dialogue: 0,0:15:14.68,0:15:18.10,Default,,0,0,0,,{\i1}Do not force us to have you\N share the fate of Cassiopeia.{\i0}
+Dialogue: 0,0:15:18.32,0:15:19.65,Default,,0,0,0,,- Yeah.
+Dialogue: 0,0:15:19.77,0:15:22.53,Default,,0,0,0,,{\i1}- Colonel, Earth's ships are approaching now.{\i0}
+Dialogue: 0,0:15:23.19,0:15:27.25,Default,,0,0,0,,- Yes, and what of Hydra's ships?\N{\i1}- They just declared themselves, Colonel.{\i0}
+Dialogue: 0,0:15:27.31,0:15:30.66,Default,,0,0,0,,- Good. Say that they don't land here.\NLet them stay on orbit.
+Dialogue: 0,0:15:30.70,0:15:34.54,Default,,0,0,0,,We have no time to receive delegations,\Nand speculation is enough.
+Dialogue: 0,0:15:34.58,0:15:36.29,Default,,0,0,0,,Now we have to act.
+Dialogue: 0,0:15:36.32,0:15:38.56,Default,,0,0,0,,All fleets to formation.
+Dialogue: 0,0:15:39.18,0:15:42.04,Default,,0,0,0,,I will download the launch progams\Nto every ship.
+Dialogue: 0,0:15:42.24,0:15:46.48,Default,,0,0,0,,At 4 o'clock everything is ready and joined\Nwith those above.
+Dialogue: 0,0:15:47.18,0:15:48.71,Default,,0,0,0,,- Great!
+Dialogue: 0,0:15:49.61,0:15:53.28,Default,,0,0,0,,Call in Maestro, quickly!\NHe should already be here.
+Dialogue: 0,0:15:53.34,0:15:56.50,Default,,0,0,0,,- Colonel, the professor asked that he is \Nnot to be disturbed.\N- What?!
+Dialogue: 0,0:15:57.15,0:16:00.32,Default,,0,0,0,,At a moment like this? He has gone mad!
+Dialogue: 0,0:16:09.58,0:16:12.43,Default,,0,0,0,,- I'm here again, just alright.
+Dialogue: 0,0:16:12.63,0:16:14.77,Default,,0,0,0,,What an amazing star journey it was!
+Dialogue: 0,0:16:14.80,0:16:17.27,Default,,0,0,0,,Well, any good news, Colonel?
+Dialogue: 0,0:16:17.59,0:16:20.39,Default,,0,0,0,,- Let's go! The fleet is ready, Maestro.
+Dialogue: 0,0:16:20.93,0:16:23.83,Default,,0,0,0,,We're departing, there's no time to sit\Nhere daydreaming!
+Dialogue: 0,0:16:23.87,0:16:29.30,Default,,0,0,0,,- Good friend, now you don't understand.\NI went away to confirm our fate.
+Dialogue: 0,0:16:29.31,0:16:35.22,Default,,0,0,0,,Our battle was materialistic, and we would've\Nlost to materialists stronger than ourselves.
+Dialogue: 0,0:16:35.28,0:16:38.72,Default,,0,0,0,,But there exists a different type of\Nuniverse out there. Now I know it.
+Dialogue: 0,0:16:38.73,0:16:40.53,Default,,0,0,0,,We're not alone in space!
+Dialogue: 0,0:16:40.59,0:16:44.39,Default,,0,0,0,,- Well, my children. Now we have to part.\NI know your duty.
+Dialogue: 0,0:16:45.82,0:16:49.12,Default,,0,0,0,,But this sight...\NLeaving without me like that...
+Dialogue: 0,0:16:49.17,0:16:50.76,Default,,0,0,0,,It's so heavy.
+Dialogue: 0,0:16:50.82,0:16:53.62,Default,,0,0,0,,- I know that it's hard for you \Nto stay in the background.
+Dialogue: 0,0:16:54.57,0:16:57.88,Default,,0,0,0,,We have a battle to worry about.\NWe don't have time to be sentimental.
+Dialogue: 0,0:16:57.95,0:17:00.28,Default,,0,0,0,,- No worries. I will remain here.
+Dialogue: 0,0:17:00.52,0:17:02.82,Default,,0,0,0,,Now, dear, it's time to go.
+Dialogue: 0,0:17:03.29,0:17:05.08,Default,,0,0,0,,Don't cry.
+Dialogue: 0,0:17:13.83,0:17:16.31,Default,,0,0,0,,Now is your turn, Captain.
+Dialogue: 0,0:17:16.47,0:17:20.08,Default,,0,0,0,,I haven't told you before, but now\Nthat we may not meet again, Pierrot, –
+Dialogue: 0,0:17:20.28,0:17:22.13,Default,,0,0,0,,I want you to know...
+Dialogue: 0,0:17:23.50,0:17:26.26,Default,,0,0,0,,Your father and I are so proud of you.
+Dialogue: 0,0:17:30.52,0:17:32.14,Default,,0,0,0,,My two men.
+Dialogue: 0,0:17:42.22,0:17:43.66,Default,,0,0,0,,- Captain.
+Dialogue: 0,0:17:44.09,0:17:45.09,Default,,0,0,0,,- Yes, Colonel?
+Dialogue: 0,0:17:45.31,0:17:49.67,Default,,0,0,0,,Regarding your attack plan...\NNo initiatives. Wait for my orders.
+Dialogue: 0,0:17:50.37,0:17:51.42,Default,,0,0,0,,- Yes, Colonel.
+Dialogue: 0,0:18:02.28,0:18:06.35,Default,,0,0,0,,Even in times like this we can't be but\Nan ordinary couple.
+Dialogue: 0,0:18:13.16,0:18:16.70,Default,,0,0,0,,{\i1}- This is Colonel Pierre. All units.{\i0}
+Dialogue: 0,0:18:16.89,0:18:20.96,Default,,0,0,0,,{\i1}All units! All crew members of the\NOmega Confederacy!{\i0}
+Dialogue: 0,0:18:21.06,0:18:23.85,Default,,0,0,0,,{\i1}All units of the Omega Confederacy!{\i0}
+Dialogue: 0,0:18:40.35,0:18:42.71,Default,,0,0,0,,Will you still do what you threatened to do?
+Dialogue: 0,0:18:45.23,0:18:48.88,Default,,0,0,0,,And just as you got to be\Nthe commander of such a nice ship.
+Dialogue: 0,0:18:48.94,0:18:51.92,Default,,0,0,0,,I admit, it will be a real shame to sacrifice it.\NA real big shame.
+Dialogue: 0,0:18:52.27,0:18:54.31,Default,,0,0,0,,- Whatever fate brings us...
+Dialogue: 0,0:18:54.63,0:18:58.99,Default,,0,0,0,,Let's go. Separate from the formation now,\Nand then we will head away.
+Dialogue: 0,0:18:59.07,0:19:00.75,Default,,0,0,0,,- No, wait Pierrot!
+Dialogue: 0,0:19:00.81,0:19:02.69,Default,,0,0,0,,- Wait what? We have to go!
+Dialogue: 0,0:19:02.73,0:19:06.18,Default,,0,0,0,,- Be kind and wait a moment.\NI ask that you don't do it yet.
+Dialogue: 0,0:19:14.38,0:19:19.50,Default,,0,0,0,,Well, Maestro. Soon we shall see in practice what your new ships are capable of withstanding.
+Dialogue: 0,0:19:19.76,0:19:22.42,Default,,0,0,0,,- Maybe we will, or maybe we won't.
+Dialogue: 0,0:19:22.47,0:19:26.02,Default,,0,0,0,,{\i1}- Unidentified object detected on radar.\NOnly one, very large.{\i0}
+Dialogue: 0,0:19:26.12,0:19:28.77,Default,,0,0,0,,{\i1}Moving straight towards us. Over.{\i0}
+Dialogue: 0,0:19:29.63,0:19:34.73,Default,,0,0,0,,- One object? What now? What is happening?\NMaximum zoom on the display!
+Dialogue: 0,0:19:38.07,0:19:41.46,Default,,0,0,0,,{\i1}Omega's fleet. We are here to help.{\i0}
+Dialogue: 0,0:19:41.65,0:19:46.30,Default,,0,0,0,,{\i1}Do not fulfill your plans.\NDo not approach the star of Howard.{\i0}
+Dialogue: 0,0:19:46.37,0:19:50.58,Default,,0,0,0,,{\i1}Let your enemies go there.\NYou, take a different course.{\i0}
+Dialogue: 0,0:19:50.62,0:19:56.04,Default,,0,0,0,,{\i1}To intergalactic space, towards star NX-5A,\Nsecond planet. We will meet you there.{\i0}
+Dialogue: 0,0:19:56.12,0:19:57.68,Default,,0,0,0,,But, how–
+Dialogue: 0,0:19:57.93,0:19:59.98,Default,,0,0,0,,{\i1}You have no hope in the coming battle.{\i0}
+Dialogue: 0,0:20:00.05,0:20:03.29,Default,,0,0,0,,{\i1}Follow our instructions.\NWe are your friends, allies.{\i0}
+Dialogue: 0,0:20:03.32,0:20:06.77,Default,,0,0,0,,Now you see! Didn't I tell you? They're allies!
+Dialogue: 0,0:20:07.46,0:20:10.69,Default,,0,0,0,,Well, Pierre?\NYou can't be denying their instructions.
+Dialogue: 0,0:20:11.56,0:20:15.95,Default,,0,0,0,,{\i1}Colonel, I beg of you, do as they say.\NThere's no time to waste.{\i0}
+Dialogue: 0,0:20:15.99,0:20:18.18,Default,,0,0,0,,{\i1}Colonel, I can feel your doubt.{\i0}
+Dialogue: 0,0:20:18.22,0:20:21.24,Default,,0,0,0,,{\i1}In the name of all that trust that you\Nfeel towards me, –{\i0}
+Dialogue: 0,0:20:21.28,0:20:24.22,Default,,0,0,0,,{\i1}I sincerely ask you to follow their request.{\i0}
+Dialogue: 0,0:20:24.25,0:20:26.61,Default,,0,0,0,,{\i1}The fate of the universe is in your hands.{\i0}
+Dialogue: 0,0:20:29.76,0:20:33.03,Default,,0,0,0,,- This is Colonel Pierre. \NOrder for the entire fleet.
+Dialogue: 0,0:20:33.08,0:20:37.89,Default,,0,0,0,,Set course to intergalactic space,\Nstar NX-5A, second planet, immediately.
+Dialogue: 0,0:21:49.72,0:21:53.69,Default,,0,0,0,,How can we believe this?\NVanished all into a black hole, –
+Dialogue: 0,0:21:53.80,0:21:55.80,Default,,0,0,0,,almost as if they never even existed!
+Dialogue: 0,0:21:56.75,0:22:00.06,Default,,0,0,0,,Look Pierre, that's what I meant\Nwhen I tried to explain.
+Dialogue: 0,0:22:00.10,0:22:03.08,Default,,0,0,0,,There are forces in the cosmos\Nthat exceed our science.
+Dialogue: 0,0:22:03.15,0:22:06.68,Default,,0,0,0,,I foresaw it beforehand.\NI knew they spoke the truth.
+Dialogue: 0,0:22:14.65,0:22:19.31,Default,,0,0,0,,{\i1}Colonel Pierre to all units.\NWe are approaching our meeting spot.{\i0}
+Dialogue: 0,0:22:25.22,0:22:29.44,Default,,0,0,0,,{\i1}- We have kept our promise.\NNow you must keep your own promise.{\i0}
+Dialogue: 0,0:22:30.50,0:22:33.86,Default,,0,0,0,,What we must do? Tell us, we'll listen.
+Dialogue: 0,0:22:33.95,0:22:39.64,Default,,0,0,0,,{\i1}- Let your best representatives come to us.\NWe shall wait.{\i0}
+Dialogue: 0,0:22:39.92,0:22:43.40,Default,,0,0,0,,Commander, prepare a shuttle\Nand form a delegation.
+Dialogue: 0,0:22:43.96,0:22:45.64,Default,,0,0,0,,We shall do the same here.
+Dialogue: 0,0:22:46.77,0:22:51.81,Default,,0,0,0,,So shall we. {\i1}Hummingbird-1{\i0}, {\i1}Bluebird{\i0},\Nescort mission for the delegation.
+Dialogue: 0,0:23:50.22,0:23:52.92,Default,,0,0,0,,{\i1}I do not know why these humans are of interest.{\i0}
+Dialogue: 0,0:23:53.12,0:23:57.56,Default,,0,0,0,,{\i1}They're brutes. Fools. \NOnly interested in fighting.{\i0}
+Dialogue: 0,0:23:57.59,0:24:01.50,Default,,0,0,0,,{\i1}- Now now, let's be merciful.\NTheir history is only beginning.{\i0}
+Dialogue: 0,0:24:01.66,0:24:04.15,Default,,0,0,0,,{\i1}- True. Only a few millenia.{\i0}
+Dialogue: 0,0:24:04.26,0:24:07.55,Default,,0,0,0,,{\i1}- They're like children.\N- Let them change.{\i0}
+Dialogue: 0,0:24:07.59,0:24:08.78,Default,,0,0,0,,{\i1}- Alright, be quiet.{\i0}
+Dialogue: 0,0:24:09.33,0:24:12.66,Default,,0,0,0,,- As you requested, here we are.\NWill you tell us what do you want?
+Dialogue: 0,0:24:12.87,0:24:17.30,Default,,0,0,0,,{\i1}- Very early, in the very beginning,\Nman was a pure spirit.{\i0}
+Dialogue: 0,0:24:18.01,0:24:23.41,Default,,0,0,0,,{\i1}He didn't withstand timelessness and took up \Na physical form, which eventually became you.{\i0}
+Dialogue: 0,0:24:24.33,0:24:28.17,Default,,0,0,0,,{\i1}You must now complete the wheel.\NBecome a spirit once more.{\i0}
+Dialogue: 0,0:24:28.95,0:24:31.56,Default,,0,0,0,,- How does that happen? Tell us.
+Dialogue: 0,0:24:31.80,0:24:35.58,Default,,0,0,0,,{\i1}In your current form you're only\Nsuperficial humans.{\i0}
+Dialogue: 0,0:24:35.75,0:24:38.53,Default,,0,0,0,,{\i1}Only those, that have won over the desires\Nof the body, –{\i0}
+Dialogue: 0,0:24:38.61,0:24:44.10,Default,,0,0,0,,{\i1}only those respecting one another, friends\Nof equality, only they are human.{\i0}
+Dialogue: 0,0:24:44.16,0:24:48.74,Default,,0,0,0,,{\i1}Deep in your feelings, until it controls\Nall creations, all.{\i0}
+Dialogue: 0,0:24:48.76,0:24:51.05,Default,,0,0,0,,- We fumble in the dark. Give us your light.
+Dialogue: 0,0:24:51.53,0:24:56.30,Default,,0,0,0,,{\i1}No. You must sort out your life and\Nsociety according to your conscience.{\i0}
+Dialogue: 0,0:24:56.49,0:25:00.06,Default,,0,0,0,,{\i1}How could you find your own path, \Nif we held you by hand?{\i0}
+Dialogue: 0,0:25:00.17,0:25:05.52,Default,,0,0,0,,But is that right? You could spare us\Nmany errors, a lot of agony, –
+Dialogue: 0,0:25:05.55,0:25:08.17,Default,,0,0,0,,and you refuse?\N{\i1}- Your fate is your own.{\i0}
+Dialogue: 0,0:25:08.53,0:25:15.01,Default,,0,0,0,,{\i1}Truth only has meaning as grown, not given.\NOne has to walk their own path.{\i0}
+Dialogue: 0,0:25:15.18,0:25:17.38,Default,,0,0,0,,And how much time do we have?
+Dialogue: 0,0:25:17.79,0:25:20.09,Default,,0,0,0,,{\i1}Time has no meaning.{\i0}
+Dialogue: 0,0:25:20.16,0:25:25.04,Default,,0,0,0,,{\i1}Only due to our timelessness have we\Ngiven up ambition and our desires.{\i0}
+Dialogue: 0,0:25:25.09,0:25:26.91,Default,,0,0,0,,Why did you come to help us?
+Dialogue: 0,0:25:28.08,0:25:34.24,Default,,0,0,0,,{\i1}Cosmos is one coherent whole.\NIt is intelligent, like an anthill, or the human body.{\i0}
+Dialogue: 0,0:25:34.27,0:25:37.39,Default,,0,0,0,,{\i1}The ones we destroyed were threatening\Nthe natural order.{\i0}
+Dialogue: 0,0:25:37.47,0:25:41.87,Default,,0,0,0,,{\i1}We did naught less than \Nmove the already existing forces.{\i0}
+Dialogue: 0,0:25:41.90,0:25:45.17,Default,,0,0,0,,{\i1}And know this: You all have \Na great deal of goodness in you.{\i0}
+Dialogue: 0,0:25:45.22,0:25:50.48,Default,,0,0,0,,{\i1}Walk the path to generousity,\Nunderstanding, brotherhood, –{\i0}
+Dialogue: 0,0:25:50.51,0:25:53.59,Default,,0,0,0,,{\i1}look for the shores of the sea of tranquility.{\i0}
+Dialogue: 0,0:25:53.74,0:25:57.98,Default,,0,0,0,,{\i1}And when you are at the shore of the sea,\Nwe shall be there to welcome you among us.{\i0}
+Dialogue: 0,0:25:58.02,0:26:01.05,Default,,0,0,0,,{\i1}Fare thee well.{\i0}\N- So we will meet you again?
+Dialogue: 0,0:26:01.19,0:26:05.06,Default,,0,0,0,,{\i1}Yes. When the centuries are right\Nfor fulfillment.{\i0}
+Dialogue: 0,0:26:05.12,0:26:09.34,Default,,0,0,0,,Didn't we say the same back then\Nto those cave people?
+Dialogue: 0,0:26:23.63,0:26:26.92,Default,,0,0,0,,Translation and subtitles: Liskomato
+Dialogue: 0,0:26:27.60,0:26:31.07,Default,,0,0,0,,Based on PAN Vision's 2000's Finnish dub of\N"Once Upon a Time... Space"
+Dialogue: 0,0:26:31.62,0:26:35.52,Default,,0,0,0,,This is a fansub that has no relation to\Nthe original creators.
+Dialogue: 0,0:26:39.42,0:26:42.19,Default,,0,0,0,,Subtitles made: 16th October 2023

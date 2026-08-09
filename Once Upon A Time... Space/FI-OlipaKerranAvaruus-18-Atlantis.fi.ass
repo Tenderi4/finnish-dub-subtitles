@@ -1,0 +1,288 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.41,0:00:43.99,Default,,0,0,0,,OLIPA KERRAN... AVARUUS
+Dialogue: 0,0:01:44.42,0:01:46.89,Default,,0,0,0,,Jakso 18: Atlantis
+Dialogue: 0,0:01:53.41,0:01:55.55,Default,,0,0,0,,Sinun ei siis tarvitse tehdä mitään.
+Dialogue: 0,0:01:55.61,0:01:58.49,Default,,0,0,0,,Sain tiedon että aluksemme on nyt {\i1}Cosmopolitan{\i0}in kannella.
+Dialogue: 0,0:01:58.55,0:01:59.64,Default,,0,0,0,,Hienoa!
+Dialogue: 0,0:02:01.39,0:02:05.72,Default,,0,0,0,,Siis kotimatkasi Omegaan tulee olemaan mukavuusristeily.\NSepä hyvä!
+Dialogue: 0,0:02:05.99,0:02:09.55,Default,,0,0,0,,Jaa, niin kai. Mutta olisin halunnut tehdä ensin vaikka mitä, -
+Dialogue: 0,0:02:09.57,0:02:11.87,Default,,0,0,0,,Vaikka käydä\Nmerenalaisissa kaupungeissa.
+Dialogue: 0,0:02:11.97,0:02:15.33,Default,,0,0,0,,No siinä on loistava syy\Ntulla tänne uudelleen kyläilemään!
+Dialogue: 0,0:02:15.17,0:02:19.17,Default,,0,0,0,,- Teillä kävi hyvin kun saitte jäädä, sinä ja Psi.\NMyönnän olevani vähän kateellinen.
+Dialogue: 0,0:02:19.41,0:02:23.04,Default,,0,0,0,,Jos Psi olisi ollut matkustuskunnossa, \Nolisimme palanneet myös, -
+Dialogue: 0,0:02:23.06,0:02:25.38,Default,,0,0,0,,mutta tulemme kyllä seuraavalla aluksella.
+Dialogue: 0,0:02:26.18,0:02:27.98,Default,,0,0,0,,Näkemiin ja suurkiitokset.
+Dialogue: 0,0:02:28.89,0:02:32.17,Default,,0,0,0,,{\i1}Port Doppleriin matkaajat, lähtö välittömästi.{\i0}
+Dialogue: 0,0:02:34.30,0:02:36.49,Default,,0,0,0,,Hei, pidä hyvää huolta Metrosta!
+Dialogue: 0,0:02:44.37,0:02:49.92,Default,,0,0,0,,Ihmiseltä meni pitkään huomata, että \Nkiloon tonnikalaa tarvitaan kymmenen kiloa sardiineja, -
+Dialogue: 0,0:02:50.08,0:02:54.54,Default,,0,0,0,,ja kymmeneen kiloon sardiineja tarvitaan \Nsata kiloa eläinplanktonia, -
+Dialogue: 0,0:02:54.57,0:02:58.16,Default,,0,0,0,,johon taas tarvitaan tuhat kiloa kasvisplanktonia.
+Dialogue: 0,0:02:58.30,0:03:02.86,Default,,0,0,0,,Ruokapulan kovina aikoina tuhat kiloa \Nproteiinia oli parempi kuin yksi.
+Dialogue: 0,0:03:03.03,0:03:05.09,Default,,0,0,0,,Eikö se ole aivan selvää?
+Dialogue: 0,0:03:06.38,0:03:10.94,Default,,0,0,0,,Nuo ovat muinaisia öljynporauslauttoja,\Njotka jäivät käyttämättä.
+Dialogue: 0,0:03:10.97,0:03:13.12,Default,,0,0,0,,Öljy loppui vuosisatoja sitten.
+Dialogue: 0,0:03:13.14,0:03:15.40,Default,,0,0,0,,Sitä paitsi mitä öljyllä enää tekisi?
+Dialogue: 0,0:03:18.37,0:03:21.81,Default,,0,0,0,,Tuolla taas näet merilämpövoimalan.
+Dialogue: 0,0:03:22.34,0:03:23.40,Default,,0,0,0,,Lämpöenergiaa?
+Dialogue: 0,0:03:23.43,0:03:27.69,Default,,0,0,0,,- Niin, joka tuhannen syvyysmetrin välillä \Non parinkymmenen asteen ero.
+Dialogue: 0,0:03:27.81,0:03:34.28,Default,,0,0,0,,Ja lämmön vaihtelu muodostaa energiaa, \Ntietysti se on muinainen keino. Pitkään käyttämätön.
+Dialogue: 0,0:03:34.87,0:03:39.31,Default,,0,0,0,,Tuolla on paljon kasvisplanktonia,\Nja tuolla eläinplanktonia.
+Dialogue: 0,0:03:39.34,0:03:40.91,Default,,0,0,0,,Hei, voisimmeko nähdä valaitakin?
+Dialogue: 0,0:03:41.00,0:03:43.05,Default,,0,0,0,,- Valaat pitävät planktonista!\N- Valaat pitävät planktonista!
+Dialogue: 0,0:03:44.60,0:03:47.18,Default,,0,0,0,,Miksei? Ne saattavat tulla pintaan.
+Dialogue: 0,0:03:53.05,0:03:56.08,Default,,0,0,0,,Valaat näet luulevat että jokainen on Joona.
+Dialogue: 0,0:03:58.78,0:04:00.93,Default,,0,0,0,,Tuo on todella upeaa!
+Dialogue: 0,0:04:00.98,0:04:04.70,Default,,0,0,0,,Olen ollut monessa universumin kolkassa mutta\Nen ole nähnyt mitään noin suurta!
+Dialogue: 0,0:04:16.36,0:04:20.98,Default,,0,0,0,,Tämä on hienoa! Parasta mitä olen nähnyt!\NKerro onko niitä paljonkin täällä?
+Dialogue: 0,0:04:21.17,0:04:25.99,Default,,0,0,0,,Kyllä! Satoja tuhansia! \NTavallaan valaat ovat mallitilojamme.
+Dialogue: 0,0:04:26.02,0:04:29.81,Default,,0,0,0,,Proteiinivarastoja! Voit kuvitella,\Nmiten huolehdimme niistä!
+Dialogue: 0,0:04:30.27,0:04:33.42,Default,,0,0,0,,Niitä suojellaan hyvin\Ntäydellisessä vapaudessa!
+Dialogue: 0,0:04:33.33,0:04:35.30,Default,,0,0,0,,- Tuolla päin on liikettä!
+Dialogue: 0,0:04:35.65,0:04:38.27,Default,,0,0,0,,Upeaa! Tosi ihmeellistä!
+Dialogue: 0,0:04:39.04,0:04:43.95,Default,,0,0,0,,Melkein kuin leikkiä!\N- Niin ne leikkivät! Voisin katsella tunteja, -
+Dialogue: 0,0:04:44.05,0:04:48.51,Default,,0,0,0,,mutta paras olla menemättä mukaan.\NTuossa pelissä joutuisimme palloksi.
+Dialogue: 0,0:04:58.33,0:05:01.63,Default,,0,0,0,,Tuo rakennelma on osa Poseidia-kompleksia, -
+Dialogue: 0,0:05:01.65,0:05:04.61,Default,,0,0,0,,Erästä vanhaa vedenalaista kaupunkia,\Njoista kerroin.
+Dialogue: 0,0:05:04.80,0:05:10.03,Default,,0,0,0,,Sinne on helpompi mennä merenalaista\Ntunnelia pitkin, mutta kun olemme jo täällä...
+Dialogue: 0,0:05:10.10,0:05:11.48,Default,,0,0,0,,Antaa mennä vain!
+Dialogue: 0,0:05:14.56,0:05:16.67,Default,,0,0,0,,Täällä on vaikka mitä tiloja!
+Dialogue: 0,0:05:16.72,0:05:20.77,Default,,0,0,0,,Hotelleja, yksityisasuntoja, \Nsairaaloita, kaikkea!
+Dialogue: 0,0:05:20.95,0:05:24.92,Default,,0,0,0,,Mitä näet täällä pinnan päällä\Non vain murto-osa siitä.
+Dialogue: 0,0:05:24.94,0:05:26.89,Default,,0,0,0,,Kaikki muu on veden alla.
+Dialogue: 0,0:05:34.56,0:05:36.87,Default,,0,0,0,,Täällä on kaupungin yksi osa.
+Dialogue: 0,0:05:37.13,0:05:41.05,Default,,0,0,0,,Vuosisatojen ajan ihmiset ovat olleet \Nmeressä kuin kotonaan.
+Dialogue: 0,0:05:41.32,0:05:43.79,Default,,0,0,0,,Me kylvämme sitä, hyödynnämme sitä, -
+Dialogue: 0,0:05:43.92,0:05:46.33,Default,,0,0,0,,elämme siinä ja nautimme siitä.
+Dialogue: 0,0:05:45.97,0:05:48.08,Default,,0,0,0,,- Sehän on aivan kuin avaruudessa olemista!
+Dialogue: 0,0:05:48.10,0:05:50.02,Default,,0,0,0,,Niin, olet aivan oikeassa.
+Dialogue: 0,0:05:50.07,0:05:54.79,Default,,0,0,0,,Ulkoavaruuden lisäksi meri oli ihmiskunnan\Nviimeinen suuri seikkailu.
+Dialogue: 0,0:05:54.96,0:05:59.34,Default,,0,0,0,,Siellä ihmisen raivaushenki sai\Nhallita vapaasti jonkin aikaa.
+Dialogue: 0,0:05:59.05,0:06:00.00,Default,,0,0,0,,- Mitäs nämä ovat?
+Dialogue: 0,0:06:00.11,0:06:02.15,Default,,0,0,0,,Hylättyjä tehtaita.
+Dialogue: 0,0:06:02.23,0:06:06.79,Default,,0,0,0,,Vuosisatoja sitten täällä jalostettiin \Nraakaöljyä, maakaasua, -
+Dialogue: 0,0:06:06.81,0:06:08.73,Default,,0,0,0,,hiiltä, kaikkea saatiin merestä.
+Dialogue: 0,0:06:08.79,0:06:11.25,Default,,0,0,0,,Täällä käsitellään yhä proteiinia.
+Dialogue: 0,0:06:11.65,0:06:15.16,Default,,0,0,0,,On metallinjalostusta, kobolttia,\Nuraania, nikkeliä, -
+Dialogue: 0,0:06:15.18,0:06:17.25,Default,,0,0,0,,kuparia, ja muitakin saadaan merestä.
+Dialogue: 0,0:06:17.28,0:06:18.60,Default,,0,0,0,,Tulehan, näytän sinulle!
+Dialogue: 0,0:06:20.08,0:06:22.20,Default,,0,0,0,,Timantteja merestä,\Nkuten muutakin.
+Dialogue: 0,0:06:22.27,0:06:24.60,Default,,0,0,0,,Tulehan, Pierrot.\NEmme tahdo myöhästyä.
+Dialogue: 0,0:06:25.96,0:06:30.13,Default,,0,0,0,,Kultaa, kultahippuja, \Nkiintoisaa, eikös ole?
+Dialogue: 0,0:06:30.18,0:06:32.57,Default,,0,0,0,,Ei se ole enää niin arvokasta.
+Dialogue: 0,0:06:32.60,0:06:35.22,Default,,0,0,0,,Sitä syntetisoidaan,\Njos halutaan.
+Dialogue: 0,0:06:35.25,0:06:36.86,Default,,0,0,0,,Meidän on jatkettava.
+Dialogue: 0,0:06:41.00,0:06:44.41,Default,,0,0,0,,Metallia.\NUpeaa, kun sitä ajattelee.
+Dialogue: 0,0:06:44.52,0:06:50.04,Default,,0,0,0,,Mutta kuulehan, on eräs outo seikka. \NMäärät ovat nopeasti huvenneet.
+Dialogue: 0,0:06:50.10,0:06:53.81,Default,,0,0,0,,Rikkaat esiintymät ovat köyhtyneet\Naivan kuin ryövättynä.
+Dialogue: 0,0:06:53.91,0:06:55.79,Default,,0,0,0,,Ryövättynä? Meren alla?
+Dialogue: 0,0:06:55.82,0:06:58.46,Default,,0,0,0,,Niin. Yllättävä ajatus, myönnetään.
+Dialogue: 0,0:06:58.48,0:07:01.74,Default,,0,0,0,,Mutta ystäväni kertoo sinulle enemmän, \Nkun kohtaammme.
+Dialogue: 0,0:07:02.62,0:07:07.31,Default,,0,0,0,,Kerroinko, että tämä neuvokas nuori mies\Non vedenalaisen poliisin kapteeni?
+Dialogue: 0,0:07:07.39,0:07:08.54,Default,,0,0,0,,Ymmärräthän?
+Dialogue: 0,0:07:08.60,0:07:12.16,Default,,0,0,0,,Hänen olkapäänsä ovat vaivanneet, \Nei tiedetä miksi.
+Dialogue: 0,0:07:12.34,0:07:14.55,Default,,0,0,0,,Tiedän kuitenkin, että tulette toimeen.
+Dialogue: 0,0:07:30.31,0:07:36.35,Default,,0,0,0,,Pallon laskeutuessa sisäinen paine nousee \Nvastaamaan veden painetta automaattisesti.
+Dialogue: 0,0:07:36.68,0:07:38.35,Default,,0,0,0,,Mikä ihme häntä viivyttää?
+Dialogue: 0,0:07:43.86,0:07:47.36,Default,,0,0,0,,Anteeksi, olen myöhässä.\NTutkimme parhaillaan kadonneita hippuja.
+Dialogue: 0,0:07:47.44,0:07:49.50,Default,,0,0,0,,Tärkeintä, että olet nyt täällä.
+Dialogue: 0,0:07:49.74,0:07:52.76,Default,,0,0,0,,Saanko esitellä luutnantti Pierrotin\NOmegalta?
+Dialogue: 0,0:07:52.86,0:07:56.94,Default,,0,0,0,,On suuri kunnia tavata mies,\Njoka pelasti Maan. Hyvää päivää.
+Dialogue: 0,0:07:57.06,0:08:01.02,Default,,0,0,0,,Niin, Pierrot. Tämä on kapteeni Euphenos, \Nystäville Pete.
+Dialogue: 0,0:08:01.09,0:08:04.31,Default,,0,0,0,,Eräs parhaista vedenalaisten\Nongelmien erikoismiehistämme.
+Dialogue: 0,0:08:04.40,0:08:08.96,Default,,0,0,0,,Hän taitaa viihtyä paremmin meressä\Nkuin maalla. Ehkä olet osaksi kala, Kapteeni.
+Dialogue: 0,0:08:09.40,0:08:11.34,Default,,0,0,0,,Kiusaako olkapää vielä?
+Dialogue: 0,0:08:11.49,0:08:14.08,Default,,0,0,0,,No se paranee aikanaan.\NJa ajasta puheen ollen, -
+Dialogue: 0,0:08:14.11,0:08:16.70,Default,,0,0,0,,olemme myöhässä lounaalta ja ainakin\Nminulla on nälkä.
+Dialogue: 0,0:08:22.49,0:08:25.49,Default,,0,0,0,,No, Pierrot? Lounas meren pohjassa,\Nmitäs pidät?
+Dialogue: 0,0:08:25.51,0:08:28.60,Default,,0,0,0,,On varmaan kiintoisaa asua\Naivan toisenlaisessa maailmassa.
+Dialogue: 0,0:08:28.62,0:08:31.54,Default,,0,0,0,,Käsitätkö, että paine täällä on kolme \Ntonnia neliösenttiä kohti?
+Dialogue: 0,0:08:31.57,0:08:34.05,Default,,0,0,0,,- Kolme tonnia neliösenttiä kohti on valtavasti!
+Dialogue: 0,0:08:34.07,0:08:38.44,Default,,0,0,0,,- Olemme 7 000 metrissä. Näin syvälle\Nei kukaan voi sukeltaa ilman varusteita.
+Dialogue: 0,0:08:38.48,0:08:40.34,Default,,0,0,0,,Kuinka syvälle menet kun käyt uimassa?
+Dialogue: 0,0:08:40.37,0:08:42.52,Default,,0,0,0,,- 150:een, ehkä 200:een.
+Dialogue: 0,0:08:42.54,0:08:43.56,Default,,0,0,0,,- Aika hyvin.
+Dialogue: 0,0:08:43.58,0:08:49.11,Default,,0,0,0,,- Ja useimmat ihmiset menettävät harkinta-\Nkykynsä alle sadassa metrissä.
+Dialogue: 0,0:08:49.27,0:08:52.38,Default,,0,0,0,,Sitä kutsutaan syvyyshumalaksi.\NOlet varmaan kuullut siitä.
+Dialogue: 0,0:08:52.40,0:08:55.39,Default,,0,0,0,,Olen, toki. Kuinka selviydyt?\NHarjoittelulla?
+Dialogue: 0,0:08:55.41,0:08:59.37,Default,,0,0,0,,Ystävämme on erikoistapaus.\NHän on varmaan Atlantikselta.
+Dialogue: 0,0:08:59.39,0:09:01.57,Default,,0,0,0,,Ei, itse asiassa olen Kanariansaarilta.
+Dialogue: 0,0:09:01.59,0:09:05.97,Default,,0,0,0,,Ystävämme on saanut kimmokkeen\Nkehitellä kaikenlaisia Atlantis-teorioita.
+Dialogue: 0,0:09:06.00,0:09:09.64,Default,,0,0,0,,Hoh, sano mitä haluat. Mielipiteeni\Non järkähtämätön.
+Dialogue: 0,0:09:09.69,0:09:13.91,Default,,0,0,0,,Ei se siitä muutu. Ei sen enempää\Nkuin että metallivarkaat ovat teikäläisiä.
+Dialogue: 0,0:09:13.93,0:09:16.27,Default,,0,0,0,,- Sinuthan pitäisi värvätä poliisiksi.
+Dialogue: 0,0:09:18.20,0:09:21.42,Default,,0,0,0,,Olisi kiva sukeltaa kanssasi.\NJärjestyisikö se?
+Dialogue: 0,0:09:21.45,0:09:23.79,Default,,0,0,0,,Totta kai, Luutnantti.\NSe käy helposti.
+Dialogue: 0,0:09:23.94,0:09:26.54,Default,,0,0,0,,Voisimme myös harrastaa meriarkeologiaa.
+Dialogue: 0,0:09:26.57,0:09:28.19,Default,,0,0,0,,Pitäisit siitä varmasti.
+Dialogue: 0,0:09:34.37,0:09:37.05,Default,,0,0,0,,Vanha ystävä, oletko varma, ettet tahdo mukaan?
+Dialogue: 0,0:09:37.10,0:09:40.64,Default,,0,0,0,,Olen. Voin kuvitella itseni pörröisenä kalana.
+Dialogue: 0,0:09:40.67,0:09:44.26,Default,,0,0,0,,Partani olisi niin suuri vastus, \Nettä menisin takaperin.
+Dialogue: 0,0:09:44.75,0:09:50.66,Default,,0,0,0,,Sinun ei tarvitse käydä paineistuskoulutusta, eikä\Nhiilidioksidinsieto- tai typpinarkoositestejä.
+Dialogue: 0,0:09:50.69,0:09:53.22,Default,,0,0,0,,Olet käynyt ne osana avaruuskadetin koulutusta.
+Dialogue: 0,0:09:53.48,0:09:55.02,Default,,0,0,0,,Emme mene liian syvälle.
+Dialogue: 0,0:09:55.04,0:09:58.32,Default,,0,0,0,,Jos erkanemme, älä mene alle 80:n metrin.
+Dialogue: 0,0:09:59.03,0:10:01.23,Default,,0,0,0,,Muuten voit joutua syvyyshumalaan.
+Dialogue: 0,0:10:02.22,0:10:07.09,Default,,0,0,0,,{\i1}Ja suorita kolme paineistusta.\NPintaan on noustava todella hitaasti.{\i0}
+Dialogue: 0,0:10:09.51,0:10:13.97,Default,,0,0,0,,{\i1}Tämä on kasviplanktonia. Se on koko merenalaisen \Nkulttuurimme perusta, - {\i0}
+Dialogue: 0,0:10:14.00,0:10:17.13,Default,,0,0,0,,{\i1}ja kaiken eläinplanktonimme, ja siis myös\Nkalavarastomme.{\i0}
+Dialogue: 0,0:10:17.16,0:10:20.75,Default,,0,0,0,,{\i1}Lisäksi fotosynteesin avulla se puhdistaa \NMaan ilmakehää.{\i0}
+Dialogue: 0,0:10:20.82,0:10:24.04,Default,,0,0,0,,{\i1}Se kuluttaa hiilidioksidia, ja luovuttaa happea.{\i0}
+Dialogue: 0,0:10:29.44,0:10:31.89,Default,,0,0,0,,{\i1}Pidä minut koko ajan näköpiirissä.{\i0}
+Dialogue: 0,0:10:41.31,0:10:44.07,Default,,0,0,0,,Jättiläistursas, se ei vahingoita meitä.
+Dialogue: 0,0:10:47.13,0:10:49.77,Default,,0,0,0,,Tule lähemmäs katsomaan, se on vaaraton.
+Dialogue: 0,0:10:59.74,0:11:01.33,Default,,0,0,0,,Uponnut kaupunki.
+Dialogue: 0,0:11:28.21,0:11:29.55,Default,,0,0,0,,Katso.
+Dialogue: 0,0:11:58.88,0:12:02.26,Default,,0,0,0,,{\i1}Älä sukella liian syvälle, -{\i0}
+Dialogue: 0,0:12:02.31,0:12:07.82,Default,,0,0,0,,{\i1}tai voit joutua syvyyshumalaan...{\i0}
+Dialogue: 0,0:12:14.25,0:12:15.59,Default,,0,0,0,,{\i1}Uneksinko?{\i0}
+Dialogue: 0,0:12:17.27,0:12:19.45,Default,,0,0,0,,He kutsuvat minua...
+Dialogue: 0,0:12:19.78,0:12:21.23,Default,,0,0,0,,{\i1}Varo!{\i0}
+Dialogue: 0,0:12:23.38,0:12:24.99,Default,,0,0,0,,{\i1}Varo!!{\i0}
+Dialogue: 0,0:12:26.91,0:12:30.21,Default,,0,0,0,,{\i1}Varo syvyyshumalaa...{\i0}
+Dialogue: 0,0:12:30.29,0:12:35.99,Default,,0,0,0,,{\i1}Menetät todellisuudentajusi ja\Nmyös suuntavaistosi...{\i0}
+Dialogue: 0,0:12:36.02,0:12:38.63,Default,,0,0,0,,{\i1}Eksyt helposti!{\i0}\N- Pete, auta!
+Dialogue: 0,0:12:43.83,0:12:50.10,Default,,0,0,0,,Ja jos Kapteeni ei olisi löytänyt sinua ajoissa,\Nolisit sekavana voinut repiä happinaamarisi, -
+Dialogue: 0,0:12:50.13,0:12:51.69,Default,,0,0,0,,ja olisit kalanruokaa.
+Dialogue: 0,0:12:51.93,0:12:55.95,Default,,0,0,0,,Onni että Kapteeni on alansa huippu,\Nkoska olit sekaisin.
+Dialogue: 0,0:12:56.25,0:12:59.91,Default,,0,0,0,,Kiitos hänelle. Mutta oli omituista,\Naivan kuin todellista.
+Dialogue: 0,0:12:59.94,0:13:02.24,Default,,0,0,0,,Sillä hetkellä se ei ollut kuin unta.
+Dialogue: 0,0:13:02.79,0:13:07.82,Default,,0,0,0,,Todelta se tuntuukin, mutta tuo nuori kapteeni,\Nkuinka hän pystyi löytämään sinut?
+Dialogue: 0,0:13:08.40,0:13:09.97,Default,,0,0,0,,Ehkä se oli telepatiaa?
+Dialogue: 0,0:13:10.05,0:13:12.68,Default,,0,0,0,,- Mistä sen tietää?\NTaidan kysyä häneltä.
+Dialogue: 0,0:13:12.77,0:13:18.32,Default,,0,0,0,,Tosi arvoitus, se kaveri. Hänen pitäisi tulla\Njuuri nyt, ellei ole taas myöhässä.
+Dialogue: 0,0:13:18.52,0:13:20.61,Default,,0,0,0,,Kas, Pete tuli ajallaan!
+Dialogue: 0,0:13:22.45,0:13:26.17,Default,,0,0,0,,Onko olo jo hyvä, Luutnantti?\NKunnossa taas?
+Dialogue: 0,0:13:26.29,0:13:28.26,Default,,0,0,0,,Pete, tahtoisin esitellä sinut, -
+Dialogue: 0,0:13:28.45,0:13:30.93,Default,,0,0,0,,Ystävälleni luutnantti\NMercedekselle.
+Dialogue: 0,0:13:31.15,0:13:34.15,Default,,0,0,0,,Psi kavereiden kesken.\N- Jaa, ööh...
+Dialogue: 0,0:13:36.11,0:13:38.50,Default,,0,0,0,,Minä... Tuota...
+Dialogue: 0,0:13:39.17,0:13:43.61,Default,,0,0,0,,- Kuule, Kapteeni. Minusta tuntuu, että olemme \Njo tavanneet. Siltäkö sinustakin tuntuu?
+Dialogue: 0,0:13:43.83,0:13:47.07,Default,,0,0,0,,- Niin, totta. Tunnen sinut. Outoa...
+Dialogue: 0,0:13:47.25,0:13:49.57,Default,,0,0,0,,Olet ilmestynyt minulle unessa.
+Dialogue: 0,0:13:49.60,0:13:51.71,Default,,0,0,0,,- Olemmeko tunteneet toisessa elämässä?
+Dialogue: 0,0:13:51.80,0:13:55.43,Default,,0,0,0,,- Niin... Tai luulisin... Toisessa elämässä...
+Dialogue: 0,0:14:02.50,0:14:08.72,Default,,0,0,0,,Nyt minulla on kolme toipilasta. Jos ette pistä pahaksi, \Nniin minun aikana oltiin lujempaa tekoa.
+Dialogue: 0,0:14:11.06,0:14:13.09,Default,,0,0,0,,- Anteeksi, yksi kysymys...
+Dialogue: 0,0:14:13.33,0:14:16.35,Default,,0,0,0,,Haluaisin tietää, miten tunsimme toisemme?
+Dialogue: 0,0:14:16.59,0:14:20.07,Default,,0,0,0,,Ja koska? Tieto olisi minulle todella tärkeää.
+Dialogue: 0,0:14:21.33,0:14:26.24,Default,,0,0,0,,{\i1}- Viimeksi näin sinut veneessä.\NMaailma murentui ympärillämme.{\i0}
+Dialogue: 0,0:14:27.06,0:14:32.23,Default,,0,0,0,,{\i1}- Niin, totta. Vene. Ja edessämme\NPoseidonis vaipui syvyyksiin, -{\i0}
+Dialogue: 0,0:14:32.27,0:14:34.14,Default,,0,0,0,,{\i1}Poseidonis, Atlantiksen pääkaupunki.{\i0}
+Dialogue: 0,0:14:34.16,0:14:37.58,Default,,0,0,0,,Nykyinen kaupunkimme on rakennettu sen uppoamispaikkaan.
+Dialogue: 0,0:14:37.60,0:14:42.91,Default,,0,0,0,,Siksi tulin tänne. Minun on kohdattava vanhat\Nkuvitelmani. Unet ovat totta!
+Dialogue: 0,0:14:42.98,0:14:44.84,Default,,0,0,0,,Ja olin oikeassa.
+Dialogue: 0,0:14:45.39,0:14:49.25,Default,,0,0,0,,{\i1}Vedessä en osaa enää erottaa totta kuvitelmasta.{\i0}
+Dialogue: 0,0:14:49.46,0:14:53.08,Default,,0,0,0,,{\i1}Näen. Näen määrättyjä paikkoja, ihmisiä.{\i0}
+Dialogue: 0,0:14:53.10,0:14:55.49,Default,,0,0,0,,- Juuri sellaista näin siellä alhaalla!
+Dialogue: 0,0:14:57.20,0:14:59.01,Default,,0,0,0,,- Mitä tiedämme unistamme?
+Dialogue: 0,0:14:59.04,0:15:02.72,Default,,0,0,0,,Eivätkö ne ole tulevan enteitä, \Ntai muistoja menneisyydestä?
+Dialogue: 0,0:15:03.08,0:15:06.50,Default,,0,0,0,,Tiedän voivani kertoa, mitä on\Nsydämelläni. Yritän siis.
+Dialogue: 0,0:15:13.16,0:15:19.14,Default,,0,0,0,,{\i1}Ensimmäiset atlantidit olivat kaukaa,\Nja tulivat tänne yli miljoona vuotta sitten.{\i0}
+Dialogue: 0,0:15:23.61,0:15:27.22,Default,,0,0,0,,{\i1}He olivat kaikin puolin täydellisiä ja\Npuhdassydämmisiä.{\i0}
+Dialogue: 0,0:15:27.29,0:15:31.86,Default,,0,0,0,,{\i1}He ottivat ihmismuodon mahdollisesti erottuakseen\NAustralopithecuksesta, -{\i0}
+Dialogue: 0,0:15:31.88,0:15:34.51,Default,,0,0,0,,{\i1}niistä apinan kehittyneistä olennoista{\i0}
+Dialogue: 0,0:15:35.00,0:15:38.83,Default,,0,0,0,,{\i1}Mutta elämä kaukana kotiplaneetalta\Npitkästytti heitä.{\i0}
+Dialogue: 0,0:15:38.85,0:15:43.67,Default,,0,0,0,,{\i1}Joka tapauksessa he auttoivat Australopithecusta\Nkehittymään Homo sapiensiksi.{\i0}
+Dialogue: 0,0:15:56.60,0:15:59.16,Default,,0,0,0,,{\i1}Ja he myös kokeilivat monenlaista.{\i0}
+Dialogue: 0,0:16:00.27,0:16:01.81,Default,,0,0,0,,{\i1}Vaihtelevin tuloksin.{\i0}
+Dialogue: 0,0:16:11.44,0:16:14.42,Default,,0,0,0,,{\i1}Se ei miellyttänyt heidät lähettäneitä.{\i0}
+Dialogue: 0,0:16:16.59,0:16:19.98,Default,,0,0,0,,Kaikki atlantidit lähetettiin kotiin\Nrangaistavaksi, aivan kaikki.
+Dialogue: 0,0:16:20.75,0:16:24.75,Default,,0,0,0,,Muistoni noilta ajoilta häilyvät. Tiedän\Nheidän palanneen myöhemmin.
+Dialogue: 0,0:16:24.90,0:16:29.53,Default,,0,0,0,,Heidän läsnäolonsa sijoittuu Neanderthalien\Nkatoamisen, ja Cro-Magnonin -
+Dialogue: 0,0:16:29.55,0:16:32.36,Default,,0,0,0,,- kehittymisen väliseen viiteen vuosimiljoonaan.
+Dialogue: 0,0:16:32.38,0:16:37.20,Default,,0,0,0,,Egyptiläiset papit puhuivat heidän paluustaan \Nkymmeniä vuosituhansia sitten, etäisinä aikoina.
+Dialogue: 0,0:16:37.23,0:16:39.38,Default,,0,0,0,,Tutkin vanhoja kirjoituksia.
+Dialogue: 0,0:16:40.08,0:16:43.33,Default,,0,0,0,,Tiesin, mitä löytäisin, ennen kuin\Nkatsoinkaan.
+Dialogue: 0,0:16:43.88,0:16:48.29,Default,,0,0,0,,Olin jotenkin jo elänyt sen.\NMyös Platon kertoo Atlantiksesta.
+Dialogue: 0,0:16:50.22,0:16:54.95,Default,,0,0,0,,"Gibraltarin tuolla puolen on maa,\Nhienompi kuin Libya tai Vähä-Aasia."
+Dialogue: 0,0:17:34.38,0:17:37.91,Default,,0,0,0,,- Veljeni ja kuningas, sotilaamme veltostuvat jouten.
+Dialogue: 0,0:17:38.01,0:17:41.11,Default,,0,0,0,,Yhdellä eleellä lähdemme uusin valloituksiin, -
+Dialogue: 0,0:17:41.14,0:17:43.59,Default,,0,0,0,,Atlantiksen suuremman loiston koitto!
+Dialogue: 0,0:17:43.61,0:17:46.59,Default,,0,0,0,,- Viisaus ja sopusointu ovat aina olleet ohjenuoranamme.
+Dialogue: 0,0:17:46.65,0:17:50.04,Default,,0,0,0,,Vähät olemme välittäneet väkivallasta\Nja valloituksista.
+Dialogue: 0,0:17:50.09,0:17:52.12,Default,,0,0,0,,Puuttuko sotilailtamme avaimet onneen?
+Dialogue: 0,0:17:52.15,0:17:56.02,Default,,0,0,0,,Se on Atlantiksen suurin valloitus ja\Njoka kaupunkimme hyve.
+Dialogue: 0,0:17:56.57,0:18:00.46,Default,,0,0,0,,- Miehemme häilyvät hyveellisyyden\Nja pitkästymisen välillä!
+Dialogue: 0,0:18:00.50,0:18:05.73,Default,,0,0,0,,- Ystävyys ja viisaus ovat ohjanneet miehiämme.\NNe ovat Atlantiksen aarteet.
+Dialogue: 0,0:18:05.75,0:18:09.83,Default,,0,0,0,,Esi, varo mitä sanot, ettet vaaranna\NAtlantiksen onnea.
+Dialogue: 0,0:18:09.85,0:18:13.87,Default,,0,0,0,,- Ja sinä, ylipappi, tarkkaile huoltasi\Nvihollisesta porteillamme.
+Dialogue: 0,0:18:13.96,0:18:18.25,Default,,0,0,0,,Sinuun on iskenyt sisäinen peto!\NMieheni ovat rauhattomia...
+Dialogue: 0,0:18:28.02,0:18:31.56,Default,,0,0,0,,- Ei, ei, eih...\N- Toivottavasti tämä petturi kelpaa edes\Nkalanruoaksi!
+Dialogue: 0,0:18:44.93,0:18:47.91,Default,,0,0,0,,- No, Osir-veljeni, oletko harkinnut?
+Dialogue: 0,0:18:47.93,0:18:52.29,Default,,0,0,0,,Sallitko nyt meidän menevän vai tarvitaanko\Nlisää väkivaltaa, jotta ymmärtäisit?
+Dialogue: 0,0:18:52.32,0:18:55.89,Default,,0,0,0,,- Mene siis, veljeni. Opi matkallasi\Ntärkeä läksy.
+Dialogue: 0,0:18:56.03,0:19:00.81,Default,,0,0,0,,Suuruus lepää pikemminkin oikeudenmukaisuuden\Nkuin vallanhimon varassa.
+Dialogue: 0,0:19:01.37,0:19:05.09,Default,,0,0,0,,- Mittapuun varassa! Ja mekö muka suuria?
+Dialogue: 0,0:19:05.82,0:19:07.75,Default,,0,0,0,,Sinun on täytettävä mittapuusi!
+Dialogue: 0,0:19:09.11,0:19:12.75,Default,,0,0,0,,- Äiti, he lähtevät sotaan. Minä haluan mukaan!
+Dialogue: 0,0:19:13.58,0:19:18.44,Default,,0,0,0,,- Olet vain neljäntoista, Hor.\NMinun silmissä olet yhä pikkupoikani, -
+Dialogue: 0,0:19:18.47,0:19:21.30,Default,,0,0,0,,enkä salli sinun käyvän turhaan taisteluun.
+Dialogue: 0,0:19:21.53,0:19:25.81,Default,,0,0,0,,- Meidän voittoisa armeijamme on valloittanut\Nkaikki Välimerta ympäröivät alueet.
+Dialogue: 0,0:19:25.84,0:19:28.10,Default,,0,0,0,,Pian on kreikkalaisten vuoro, ja Egyptin.
+Dialogue: 0,0:19:28.12,0:19:33.31,Default,,0,0,0,,Armeijamme on todella Atlantiksen armeija,\Nkun sen kerskaus piirittää taivasta \Nsuuremmalla melulla kuin teoillaan.
+Dialogue: 0,0:19:33.33,0:19:36.56,Default,,0,0,0,,- Olit heikko, Osir. Et ollut tehtäväsi tasalla.
+Dialogue: 0,0:19:36.59,0:19:40.06,Default,,0,0,0,,Onko tämä Atlantiksen todellista puhtautta?
+Dialogue: 0,0:19:40.11,0:19:45.79,Default,,0,0,0,,Emmekö ole valittuja? Säädetyt holhoamaan\Nsivistystä kukoistukseen tässä maailmassa?
+Dialogue: 0,0:19:45.85,0:19:51.07,Default,,0,0,0,,Alkaa olla myöhä. Suuri tuho kaatuu yllemme,\Nja maailmamme loppu on lähellä.
+Dialogue: 0,0:19:55.77,0:19:59.17,Default,,0,0,0,,Tehtävämme on koota armeija Atlantikseen, oi herra.
+Dialogue: 0,0:19:59.37,0:20:03.24,Default,,0,0,0,,Muuten arvoisat esi-isämme kaatavat\Ntuhon meidän päällemme.
+Dialogue: 0,0:20:03.46,0:20:04.82,Default,,0,0,0,,Herra!
+Dialogue: 0,0:20:05.25,0:20:07.37,Default,,0,0,0,,...Hyvä on. Me lähdemme täältä.
+Dialogue: 0,0:20:07.39,0:20:09.84,Default,,0,0,0,,Emme ole enää vastuussa kaupungin asioista.
+Dialogue: 0,0:20:09.96,0:20:13.34,Default,,0,0,0,,- Ainakin sinä, uskollinen ystävä, pysyt luonani.
+Dialogue: 0,0:20:14.96,0:20:18.28,Default,,0,0,0,,- Kuinka voisin jättää, herra? Kohta se on ohi.
+Dialogue: 0,0:20:18.31,0:20:20.75,Default,,0,0,0,,On aika valmistaa väki kohtaloonsa.
+Dialogue: 0,0:20:21.27,0:20:25.77,Default,,0,0,0,,Isä. Jos tämä sota on väärin, mikset määrää\Nveljeäsi palaamaan?
+Dialogue: 0,0:20:26.67,0:20:29.62,Default,,0,0,0,,Luuletko, että hän tottelisi vaikka käskisin?
+Dialogue: 0,0:20:29.65,0:20:32.70,Default,,0,0,0,,Häntä on aina vaivannut se, \Nettei ole kuningas.
+Dialogue: 0,0:20:32.76,0:20:37.86,Default,,0,0,0,,Armeijansa johtajana hän on nyt kuningas\Nja voi heiluttaa miekkaansa kuin valtias.
+Dialogue: 0,0:20:37.88,0:20:41.09,Default,,0,0,0,,- Eikö veljesten hyvinvointi ole sama kuin koko kansan?
+Dialogue: 0,0:20:41.75,0:20:44.54,Default,,0,0,0,,Hor, poikani. Puhut viisaita.
+Dialogue: 0,0:20:44.63,0:20:47.43,Default,,0,0,0,,Mutta jotkut on määrätty ohjaamaan väkeä, -
+Dialogue: 0,0:20:47.46,0:20:51.05,Default,,0,0,0,,ja uskon yhä että minusta on siihen\Nenemmän kuin hänestä.
+Dialogue: 0,0:20:51.18,0:20:55.89,Default,,0,0,0,,Kas, viisaus ei välity ilman valtaa.\NViisaus itsessään on tyhjää.
+Dialogue: 0,0:21:00.92,0:21:06.00,Default,,0,0,0,,Ja niin isäni sanoi 9 560 vuotta ennen aikaamme.
+Dialogue: 0,0:21:07.10,0:21:12.55,Default,,0,0,0,,Kerran sitten saimme uutisia. Armeijamme oli\Nperääntymässä paetessaan Kreikan armeijaa.
+Dialogue: 0,0:21:12.65,0:21:17.01,Default,,0,0,0,,Kyltymätön on valloittajan ahneus,\Npohjaton, mittaamaton, ikuinen!
+Dialogue: 0,0:21:22.12,0:21:24.18,Default,,0,0,0,,{\i1}Setäni Esi palasi.{\i0}
+Dialogue: 0,0:21:24.66,0:21:30.83,Default,,0,0,0,,{\i1}Hallitus ei ollut tukenut häntä toivotusti.\NHän kiukkusi ja raivosi kulkiessaan.{\i0}
+Dialogue: 0,0:21:36.10,0:21:40.42,Default,,0,0,0,,- On puhuttava Esin kanssa. Vain siten\Nvoimme välttää katastrofin.
+Dialogue: 0,0:21:40.48,0:21:45.49,Default,,0,0,0,,Jos minulle käy huonosti, pidä huoli äidistäsi\Nja väestäni, Herran armossa.
+Dialogue: 0,0:21:56.83,0:22:00.32,Default,,0,0,0,,- Kuolevaisella ei ole lupa asettua \Nkohtaloaan vastaan.
+Dialogue: 0,0:22:08.56,0:22:11.72,Default,,0,0,0,,Kuningas... He murhasivat kuninkaan!
+Dialogue: 0,0:22:12.52,0:22:16.92,Default,,0,0,0,,Isäni veri kutsuu. On mentävä, äiti.\NSe on kunnian hinta!
+Dialogue: 0,0:22:17.29,0:22:20.31,Default,,0,0,0,,Se on kallis hinta. Mene, poikani.
+Dialogue: 0,0:22:21.47,0:22:26.89,Default,,0,0,0,,Mitä hyötyä sinun on mennä, koska\Nkohtalomme on jo käsillä?
+Dialogue: 0,0:23:41.96,0:23:44.63,Default,,0,0,0,,Nyt olen Atlantiksen kuningas!
+Dialogue: 0,0:23:47.84,0:23:51.23,Default,,0,0,0,,Olen kuningas! Hallitsen tuhat vuotta!
+Dialogue: 0,0:23:59.75,0:24:05.05,Default,,0,0,0,,Poikanne elää. Tulee elämään\Nyhtä kauan kuin mekin, armon rouva.
+Dialogue: 0,0:24:17.68,0:24:21.34,Default,,0,0,0,,Nopeasti. Teidän on jätettävä maa \Nniin nopeasti kuin voitte.
+Dialogue: 0,0:24:21.36,0:24:23.23,Default,,0,0,0,,Se on ainoa toivonne, kuningattareni.
+Dialogue: 0,0:25:09.75,0:25:12.37,Default,,0,0,0,,Ja siitä lähtien olkapääni on vaivannut.
+Dialogue: 0,0:25:12.53,0:25:16.39,Default,,0,0,0,,Vain viisaat pakenivat kanssamme.\NNe pahuuden vastustajat.
+Dialogue: 0,0:25:24.03,0:25:29.65,Default,,0,0,0,,Heidän panoksensa muistetaan. Heidän\Ntäytyy yhä elää meressä, meren ehdoilla.
+Dialogue: 0,0:25:29.78,0:25:34.89,Default,,0,0,0,,Jos vauva syntyy lämpimään veteen, hän voi\Nelää siinä kuin äitinsä kohdussa.
+Dialogue: 0,0:25:35.28,0:25:39.01,Default,,0,0,0,,Pierrot ja minä kenties näimme heidän \Njälkeläistensä tanssivan.
+Dialogue: 0,0:25:42.68,0:25:45.96,Default,,0,0,0,,Pystyivätkö he kommunikoimaan ylhäällä\Nolevien kanssa?
+Dialogue: 0,0:25:49.78,0:25:53.64,Default,,0,0,0,,Uskon, että jonain päivänä merestä\Nnousee suuri hopeanuoli, -
+Dialogue: 0,0:25:53.67,0:25:56.55,Default,,0,0,0,,joka lentää taivaalle muinaisen laulun sävelin.
+Dialogue: 0,0:25:56.72,0:26:01.20,Default,,0,0,0,,Ja sinä päivänä Atlantiksen väki vapautuu\Nmärästä kiirastulestaan, -
+Dialogue: 0,0:26:01.22,0:26:04.50,Default,,0,0,0,,ja palaavat taas kotiinsa maailmankaikkeuteen.
+Dialogue: 0,0:26:13.76,0:26:16.03,Default,,0,0,0,,Tekstitys: Liskomato
+Dialogue: 0,0:26:16.79,0:26:19.22,Default,,0,0,0,,Perustuu PAN Visionin 2000-luvun "Olipa kerran Avaruus" -dubbiin
+Dialogue: 0,0:26:20.41,0:26:23.06,Default,,0,0,0,,Tämä on fanitekstitys, jolla ei ole tekemistä\Nalkuperäisten tekijöiden kanssa.
+Dialogue: 0,0:26:26.08,0:26:30.55,Default,,0,0,0,,Tehty: 10. syyskuuta 2023

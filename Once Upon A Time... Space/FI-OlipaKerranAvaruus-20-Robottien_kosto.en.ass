@@ -1,0 +1,281 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.41,0:00:44.12,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:01:44.11,0:01:47.40,Default,,0,0,0,,Episode 20: The Robot Rematch
+Dialogue: 0,0:02:05.59,0:02:07.89,Default,,0,0,0,,- Those young officers have been excellent,\Nright?
+Dialogue: 0,0:02:07.91,0:02:11.55,Default,,0,0,0,,- Really, haven't they been also great-\N- Silence, please!
+Dialogue: 0,0:02:12.70,0:02:15.48,Default,,0,0,0,,Colonel Pierre would like to say a few words.
+Dialogue: 0,0:02:16.29,0:02:20.75,Default,,0,0,0,,- For services that have exceeded the requirements\Nof his office, risking his life and shell, -
+Dialogue: 0,0:02:20.78,0:02:24.85,Default,,0,0,0,,I therefore grant our own Metro a badge of highest honor.
+Dialogue: 0,0:02:24.75,0:02:27.52,Default,,0,0,0,,- It's nothing! Every android would've done\Nthe same.
+Dialogue: 0,0:02:27.85,0:02:31.46,Default,,0,0,0,,- And of course, for Metro's honor\Nwe can also honor his creator, -
+Dialogue: 0,0:02:31.48,0:02:35.04,Default,,0,0,0,,the internationally known,\Nunimitable professor Maestro, -
+Dialogue: 0,0:02:35.11,0:02:36.99,Default,,0,0,0,,the most intelligent person in our Confederacy.
+Dialogue: 0,0:02:37.60,0:02:41.48,Default,,0,0,0,,- What does he have to do with this?\NHe did nothing, he just thinks!
+Dialogue: 0,0:02:41.44,0:02:45.48,Default,,0,0,0,,- And now, let's raise our glasses for the\Npromoted Captain Pierrot, -
+Dialogue: 0,0:02:45.52,0:02:49.32,Default,,0,0,0,,who earned his promotion with exceptional\Ncourage and wits.
+Dialogue: 0,0:02:49.41,0:02:51.18,Default,,0,0,0,,Thank you, Captain Pierrot.
+Dialogue: 0,0:02:51.28,0:02:54.45,Default,,0,0,0,,The youngest officer, for whom\Nthe Confederacy has granted that title.
+Dialogue: 0,0:02:54.51,0:02:56.16,Default,,0,0,0,,We're proud of you.
+Dialogue: 0,0:02:56.27,0:03:01.61,Default,,0,0,0,,And you, Lieutenant Petit Gros, your full\NLieutenant's title proves of sense of duty -
+Dialogue: 0,0:03:01.65,0:03:05.01,Default,,0,0,0,,and the courage that you have served\Nyour office with.
+Dialogue: 0,0:03:05.17,0:03:09.54,Default,,0,0,0,,We're proud of you, Lieutenant.\NI'm sure that the rank of Captain is in sight for you.
+Dialogue: 0,0:03:11.51,0:03:16.29,Default,,0,0,0,,I've spared for the last Lieutenant\NMercedes, who is also called Psi.
+Dialogue: 0,0:03:16.70,0:03:21.60,Default,,0,0,0,,Using her unique skills, which have often\Nturned certain loss to victory, -
+Dialogue: 0,0:03:21.62,0:03:24.96,Default,,0,0,0,,she has shown composure and bravery upon\Ndanger.
+Dialogue: 0,0:03:26.24,0:03:31.02,Default,,0,0,0,,Her youth and seeming fragility hide within\Nan unbreakable will.
+Dialogue: 0,0:03:31.10,0:03:34.22,Default,,0,0,0,,Be an example to other young women in the future, too.
+Dialogue: 0,0:03:34.34,0:03:36.74,Default,,0,0,0,,I'm sure you will have an excellent \Ncareer ahead of you.
+Dialogue: 0,0:03:36.90,0:03:40.96,Default,,0,0,0,,How grateful our Confederacy can perhaps\Nbe some day?
+Dialogue: 0,0:03:41.01,0:03:44.32,Default,,0,0,0,,My best wishes to you, Psi,\Nand all the best for you!
+Dialogue: 0,0:03:51.66,0:03:53.80,Default,,0,0,0,,- Excuse me sir, express message from Leto.
+Dialogue: 0,0:03:54.01,0:03:55.46,Default,,0,0,0,,- One moment, please.
+Dialogue: 0,0:03:55.64,0:03:59.47,Default,,0,0,0,,The official part is over!\NNow the youth can have fun, -
+Dialogue: 0,0:03:59.49,0:04:02.90,Default,,0,0,0,,let the dances begin!\NMaestro, music!
+Dialogue: 0,0:04:12.55,0:04:16.12,Default,,0,0,0,,- Well, my little friend, I'm really happy!\NWe did it, right?
+Dialogue: 0,0:04:16.17,0:04:20.09,Default,,0,0,0,,- We? What "we"?\N- Well, I'll always stand behind you.
+Dialogue: 0,0:04:20.14,0:04:25.47,Default,,0,0,0,,- Yes, it's the right spot for you.\NTake care to stay behind so you don't get in my way!
+Dialogue: 0,0:04:30.15,0:04:33.13,Default,,0,0,0,,- You're needed, madam.\N- Pardon me.
+Dialogue: 0,0:04:34.98,0:04:38.17,Default,,0,0,0,,The young have earned their rest, \Nsome relaxation.
+Dialogue: 0,0:04:38.30,0:04:41.52,Default,,0,0,0,,They have been in stressful action for\Nmany moons.
+Dialogue: 0,0:04:41.66,0:04:44.56,Default,,0,0,0,,We do, after all, have many other\Ncompetent groups.
+Dialogue: 0,0:04:44.84,0:04:49.02,Default,,0,0,0,,- But they were requested. They especially\Nwish Metro in the crew.
+Dialogue: 0,0:04:49.06,0:04:52.08,Default,,0,0,0,,He is wanted.\N- Metro? That's strange.
+Dialogue: 0,0:04:52.32,0:04:57.56,Default,,0,0,0,,- Well, I mean, they make a good team.\N- Why don't we ask opinion from those \Nwhom this relates to?
+Dialogue: 0,0:04:57.68,0:05:01.38,Default,,0,0,0,,- Do you remember your adventures on planet Leto?\N- I beat Goldenbar!
+Dialogue: 0,0:05:01.70,0:05:05.42,Default,,0,0,0,,- There's been new problems.\NEverything's strange, I don't quite understand, -
+Dialogue: 0,0:05:05.44,0:05:07.67,Default,,0,0,0,,this time {\i1}humans{\i0} are revolting.
+Dialogue: 0,0:05:07.72,0:05:13.70,Default,,0,0,0,,That's how I at least interpreted their\Nmessage. There is some sort of ceasefire\Nbetween men and robots.
+Dialogue: 0,0:05:13.71,0:05:20.70,Default,,0,0,0,,They're waiting for you. But the strange thing\Nis that they're waiting for a certain someone: Metro.
+Dialogue: 0,0:05:21.15,0:05:25.85,Default,,0,0,0,,- But why him?\N- Is that really so special? I gave a good lesson while there.
+Dialogue: 0,0:05:25.94,0:05:28.79,Default,,0,0,0,,- In any case you three are a team.
+Dialogue: 0,0:05:28.86,0:05:32.73,Default,,0,0,0,,- You know, you don't have to go against your\Nwill. You're on vacation after all.
+Dialogue: 0,0:05:32.81,0:05:37.86,Default,,0,0,0,,- No need to bother them, I'll go alone.\N- Aah, so now you can pilot spaceships as well?
+Dialogue: 0,0:05:38.01,0:05:42.49,Default,,0,0,0,,- It's just routine. After an hour or two I can\Nany ship I want.
+Dialogue: 0,0:05:43.01,0:05:46.35,Default,,0,0,0,,- Maybe it's alright, madam President?\NRight, Pierrot?
+Dialogue: 0,0:05:46.51,0:05:51.53,Default,,0,0,0,,- We already had our vacation on Earth.\NI'm well and we work the best together, right?
+Dialogue: 0,0:06:02.47,0:06:05.41,Default,,0,0,0,,Here we three are again,\Njust like before.
+Dialogue: 0,0:06:05.61,0:06:09.33,Default,,0,0,0,,It's a shame to think that this is one\Nof our last tasks on this ship.
+Dialogue: 0,0:06:09.39,0:06:13.95,Default,,0,0,0,,Good old Dragonfly. Pretty soon, Captain, \Nyou will command a Hummingbird class cruiser.
+Dialogue: 0,0:06:14.02,0:06:18.43,Default,,0,0,0,,- And when that happens, Lieutenant,\NI will have to choose a co-pilot.
+Dialogue: 0,0:06:18.46,0:06:20.03,Default,,0,0,0,,Perhaps you shall do.
+Dialogue: 0,0:06:20.07,0:06:22.73,Default,,0,0,0,,- And I will again get the boring \Nmaintenance duties.
+Dialogue: 0,0:06:22.77,0:06:26.07,Default,,0,0,0,,- A robot of the highest order has greater\Ntasks than that.
+Dialogue: 0,0:06:26.36,0:06:29.18,Default,,0,0,0,,- That's right, Metro.\NYou belong to the bridge.
+Dialogue: 0,0:06:29.32,0:06:32.58,Default,,0,0,0,,And then you can help us from need\Na lot more.
+Dialogue: 0,0:06:32.80,0:06:36.53,Default,,0,0,0,,For starters, it looks like you have\Nthe main responsibility for this mission.
+Dialogue: 0,0:06:36.78,0:06:38.80,Default,,0,0,0,,Funny that they asked for you, right?
+Dialogue: 0,0:06:38.90,0:06:43.92,Default,,0,0,0,,- What funny is in that? I should remind you\Nthat I was pretty impressive against that giant bot.
+Dialogue: 0,0:06:43.98,0:06:46.98,Default,,0,0,0,,The golden metal piles on the scrapyard\Nspeak for me!
+Dialogue: 0,0:06:49.50,0:06:51.29,Default,,0,0,0,,- We're approaching planet Leto.
+Dialogue: 0,0:06:51.59,0:06:57.03,Default,,0,0,0,,- They did everything they could to aid with the\Nlanding, so I don't understand. I wouldn't have thought.
+Dialogue: 0,0:06:57.05,0:06:59.89,Default,,0,0,0,,- Ooh, they might've been glad to see us again!
+Dialogue: 0,0:06:59.94,0:07:03.38,Default,,0,0,0,,- They were glad to see Metro.\NBarely could get their eyes away from him.
+Dialogue: 0,0:07:03.40,0:07:06.90,Default,,0,0,0,,It's true. Your actions are known everywhere.\NYou're a star here, Metro.
+Dialogue: 0,0:07:07.02,0:07:10.61,Default,,0,0,0,,- Can we talk about the situation, Governor?\NWhat's wrong? Why the revolt?
+Dialogue: 0,0:07:10.79,0:07:15.37,Default,,0,0,0,,After your departure the robots have acted exceptionally. \NThe agreement has been followed to the letter.
+Dialogue: 0,0:07:15.42,0:07:18.69,Default,,0,0,0,,Actually a lot more. They did their best\Nfor us.
+Dialogue: 0,0:07:18.74,0:07:23.36,Default,,0,0,0,,They were polite and friendly.\NWanted to make us comfortable by all means.
+Dialogue: 0,0:07:23.43,0:07:24.67,Default,,0,0,0,,And we liked it!
+Dialogue: 0,0:07:26.08,0:07:27.16,Default,,0,0,0,,- Daddy!
+Dialogue: 0,0:07:32.22,0:07:33.99,Default,,0,0,0,,{\i1}- There you go.{\i0}
+Dialogue: 0,0:07:35.23,0:07:36.67,Default,,0,0,0,,- Bye, daddy!
+Dialogue: 0,0:08:20.92,0:08:24.19,Default,,0,0,0,,- Why work, when robots did everything for us?
+Dialogue: 0,0:08:24.21,0:08:29.00,Default,,0,0,0,,In factories, offices, construction sites,\Nand they work at least as well as we do.
+Dialogue: 0,0:08:29.27,0:08:31.27,Default,,0,0,0,,But things started to become boring.
+Dialogue: 0,0:08:31.32,0:08:35.02,Default,,0,0,0,,However, if we tried to complain,\Nthey just gave a new toy for us.
+Dialogue: 0,0:08:49.97,0:08:52.95,Default,,0,0,0,,{\i1}We started to wonder, were they trying\Nto take our energy?{\i0}
+Dialogue: 0,0:08:53.05,0:08:55.28,Default,,0,0,0,,{\i1}The worst part was the boredom.{\i0}
+Dialogue: 0,0:08:55.58,0:08:59.21,Default,,0,0,0,,- You still agreed to it, though. No complaints\Nwere sent to Omega.
+Dialogue: 0,0:08:59.71,0:09:04.90,Default,,0,0,0,,- Yes, that's true. And I still wonder how\Nwe even got the energy for any kind of uprising.
+Dialogue: 0,0:09:05.31,0:09:08.86,Default,,0,0,0,,- How everything began?\N- We have a place outside the city, -
+Dialogue: 0,0:09:09.11,0:09:12.63,Default,,0,0,0,,- They are old ruins. Neoclassical architecture,\NDorian, -
+Dialogue: 0,0:09:12.65,0:09:17.72,Default,,0,0,0,,we call it Acropolis. I don't think there's many\Nwho know the origin of that name.
+Dialogue: 0,0:09:17.78,0:09:21.56,Default,,0,0,0,,It's our symbol - the idol of democracy\Nand freedom.
+Dialogue: 0,0:09:21.78,0:09:24.73,Default,,0,0,0,,The measure of man in everything -\Nsome kind of myth.
+Dialogue: 0,0:09:24.92,0:09:28.96,Default,,0,0,0,,Families went there on holiday.\NOf course it is in ruins.
+Dialogue: 0,0:09:29.24,0:09:33.77,Default,,0,0,0,,But when the head robot decided\Nto demolish it, in order to "build a new project", -
+Dialogue: 0,0:09:33.96,0:09:37.50,Default,,0,0,0,,we fought against them with all our\Nlowly weapons.
+Dialogue: 0,0:09:37.66,0:09:40.63,Default,,0,0,0,,It was suicide, there were ten of them against\None, -
+Dialogue: 0,0:09:40.98,0:09:43.27,Default,,0,0,0,,but they continued being nice.
+Dialogue: 0,0:09:43.41,0:09:48.32,Default,,0,0,0,,They refused to fight. Refused to crush us,\Nas they said.
+Dialogue: 0,0:09:48.39,0:09:53.97,Default,,0,0,0,,They said: "We are not your enemies", and they\Nasked an embassy from Omega to work as an arbiter.
+Dialogue: 0,0:09:54.04,0:09:55.26,Default,,0,0,0,,And that's why you're here.
+Dialogue: 0,0:09:56.88,0:10:00.84,Default,,0,0,0,,{\i1}- Governor, the head robot's limousine is\Nhere for Omega's embassy.{\i0}
+Dialogue: 0,0:10:08.61,0:10:12.54,Default,,0,0,0,,We're now VIP class, Metro. How'd you like it?\N- That's what we've earned!
+Dialogue: 0,0:10:32.23,0:10:35.61,Default,,0,0,0,,{\i1}- Robots, always remember to be helpful!{\i0}
+Dialogue: 0,0:10:38.77,0:10:42.49,Default,,0,0,0,,{\i1}Obedience is every robot's virtue and honor.{\i0}
+Dialogue: 0,0:10:56.23,0:10:57.82,Default,,0,0,0,,{\i1}- Omega's embassy.{\i0}
+Dialogue: 0,0:10:58.21,0:11:02.29,Default,,0,0,0,,{\i1}- Direct them here and notify the council\Nthat the meeting begins in a moment.{\i0}
+Dialogue: 0,0:11:03.90,0:11:07.47,Default,,0,0,0,,{\i1}Welcome to planet Leto, Captain,\NLieutenant and Mister...?{\i0}
+Dialogue: 0,0:11:07.50,0:11:09.08,Default,,0,0,0,,- What a polite fellow, that one.
+Dialogue: 0,0:11:09.11,0:11:12.80,Default,,0,0,0,,{\i1}You have spoken with the Governor. I assume\Nyou know his point of view.{\i0}
+Dialogue: 0,0:11:12.85,0:11:15.15,Default,,0,0,0,,- And what is your opinion, Colonel?
+Dialogue: 0,0:11:15.22,0:11:18.68,Default,,0,0,0,,{\i1}Our council believes you are irrational\Ncreatures.{\i0}
+Dialogue: 0,0:11:18.74,0:11:21.33,Default,,0,0,0,,{\i1}That is the only conclusion. I'll explain.{\i0}
+Dialogue: 0,0:11:21.57,0:11:25.48,Default,,0,0,0,,{\i1}Humans made robots to serve\Nefficiently and well.{\i0}
+Dialogue: 0,0:11:25.57,0:11:28.41,Default,,0,0,0,,{\i1}And when we accomplish our task,\Nyou complain.{\i0}
+Dialogue: 0,0:11:28.44,0:11:31.82,Default,,0,0,0,,{\i1}Only conclusion: We robots are rational,\Nyou aren't.{\i0}
+Dialogue: 0,0:11:32.64,0:11:35.62,Default,,0,0,0,,- Humans are individuals, different,\Nnot machines.
+Dialogue: 0,0:11:35.68,0:11:39.29,Default,,0,0,0,,- Humans reason, choose,\Nyou aren't able to do that.
+Dialogue: 0,0:11:39.31,0:11:43.58,Default,,0,0,0,,{\i1}- Man is fallible, volatile,\Nman is most interested in everything unattainable.{\i0}
+Dialogue: 0,0:11:43.61,0:11:48.59,Default,,0,0,0,,- Colonel, you speak words of truth. But why\Ncan't you let man choose their own best?
+Dialogue: 0,0:11:48.68,0:11:51.15,Default,,0,0,0,,{\i1}- They cannot hold their choices.{\i0}
+Dialogue: 0,0:11:51.36,0:11:53.44,Default,,0,0,0,,- Is changing one's mind not acceptable\Nthen?
+Dialogue: 0,0:11:53.60,0:11:56.44,Default,,0,0,0,,{\i1}- We do not change our minds,\Nhence why we are superior.{\i0}
+Dialogue: 0,0:11:57.28,0:12:00.15,Default,,0,0,0,,- Humans have feelings of pleasure\Nand displeasure, -
+Dialogue: 0,0:12:00.23,0:12:04.45,Default,,0,0,0,,but because these complex emotions have\Nnot been programmed into you, you do not understand -
+Dialogue: 0,0:12:04.47,0:12:05.87,Default,,0,0,0,,and feel superior.
+Dialogue: 0,0:12:06.13,0:12:08.75,Default,,0,0,0,,{\i1}- To you we are just objects, isn't that right?{\i0}
+Dialogue: 0,0:12:08.82,0:12:13.68,Default,,0,0,0,,{\i1}But we are just as real as you are.\NAnd experience has shown that we are more powerful, -{\i0}
+Dialogue: 0,0:12:13.72,0:12:16.39,Default,,0,0,0,,{\i1}better and wiser than men.{\i0}
+Dialogue: 0,0:12:16.48,0:12:19.04,Default,,0,0,0,,{\i1}In one word: superior!{\i0}
+Dialogue: 0,0:12:19.86,0:12:22.53,Default,,0,0,0,,- This colonel starts to get on my nerves.
+Dialogue: 0,0:12:22.56,0:12:26.32,Default,,0,0,0,,You are nothing more than a string of\Ncables, copper pipes, -
+Dialogue: 0,0:12:26.37,0:12:29.56,Default,,0,0,0,,circuits and plastic wrapped in a metall shell.
+Dialogue: 0,0:12:29.67,0:12:33.32,Default,,0,0,0,,{\i1}- May I remind you, sir, that\Nyou are of the same make.{\i0}
+Dialogue: 0,0:12:33.36,0:12:36.88,Default,,0,0,0,,{\i1}But because you so insistently equal\Nyourself to your makers, -{\i0}
+Dialogue: 0,0:12:36.95,0:12:42.37,Default,,0,0,0,,{\i1}I should remind you that in theory, you are the same, although from distinct materials.{\i0}
+Dialogue: 0,0:12:42.42,0:12:45.86,Default,,0,0,0,,{\i1}Carbon derivatives packed into a soft skin.\NThat's it for humans.{\i0}
+Dialogue: 0,0:12:45.92,0:12:50.62,Default,,0,0,0,,- Colonel, this discussion is quite academic\Nto me. This is why we were called here?
+Dialogue: 0,0:12:50.71,0:12:55.37,Default,,0,0,0,,{\i1}- We think the old ruins called "Acropolis"\Ntake space without meaning.{\i0}
+Dialogue: 0,0:12:55.42,0:12:59.75,Default,,0,0,0,,{\i1}We have decided to build in the area \Na sample of tomorrow's reality.{\i0}
+Dialogue: 0,0:13:00.48,0:13:03.57,Default,,0,0,0,,- Reality? But what kind of reality?
+Dialogue: 0,0:13:03.95,0:13:05.59,Default,,0,0,0,,{\i1}- Listen for once:{\i0}
+Dialogue: 0,0:13:05.75,0:13:09.75,Default,,0,0,0,,{\i1}Humans fight for their ideals and traditions,\Nand so do we.{\i0}
+Dialogue: 0,0:13:09.92,0:13:13.97,Default,,0,0,0,,- What do you suggest?\N{\i1}- Perhaps you remember your last visit on our planet?{\i0}
+Dialogue: 0,0:13:14.06,0:13:18.68,Default,,0,0,0,,{\i1}We had to avoid great losses, and so\Nyou suggested a duel on the champion level.{\i0}
+Dialogue: 0,0:13:18.87,0:13:21.16,Default,,0,0,0,,{\i1}At this point we have no weapons.{\i0}
+Dialogue: 0,0:13:21.23,0:13:25.25,Default,,0,0,0,,{\i1}We know we robots are stronger, but we \Ndo not want to harm.{\i0}
+Dialogue: 0,0:13:25.36,0:13:28.56,Default,,0,0,0,,{\i1}We challenge you now. Do you accept?{\i0}
+Dialogue: 0,0:13:28.68,0:13:31.20,Default,,0,0,0,,{\i1}Championship battle to the end!{\i0}
+Dialogue: 0,0:13:31.30,0:13:32.55,Default,,0,0,0,,- And after that?
+Dialogue: 0,0:13:32.86,0:13:35.05,Default,,0,0,0,,{\i1}- The victor shall name the conditions, -{\i0}
+Dialogue: 0,0:13:35.14,0:13:41.29,Default,,0,0,0,,{\i1}but the battle will be in two phases,\Nand to win you must win both.{\i0}
+Dialogue: 0,0:13:41.55,0:13:45.55,Default,,0,0,0,,{\i1}The opponent needn't be the same,\Nif the previous one is in bad condition.{\i0}
+Dialogue: 0,0:13:45.62,0:13:49.00,Default,,0,0,0,,- So two different battles?\N- And I have to win both?
+Dialogue: 0,0:13:49.13,0:13:54.67,Default,,0,0,0,,{\i1}- Exactly. The whole planet has sung your\Nglory, since you beat the unbeatable Goldenbar.{\i0}
+Dialogue: 0,0:13:54.92,0:13:58.43,Default,,0,0,0,,{\i1}Now I grant the chance to settle the score!{\i0}
+Dialogue: 0,0:13:58.64,0:14:00.72,Default,,0,0,0,,- But that doesn't sound fair to me.
+Dialogue: 0,0:14:05.55,0:14:10.42,Default,,0,0,0,,Colonel, why do you want a fight again?\N{\i1}- Let's say, maybe to prove our superiority.{\i0}
+Dialogue: 0,0:14:10.46,0:14:14.56,Default,,0,0,0,,- You're not sure then?\N{\i1}- Uncertainty is a feeling. We do not have them.{\i0}
+Dialogue: 0,0:14:14.61,0:14:18.65,Default,,0,0,0,,{\i1}We sort out the evidence and\Nunderstand based on the results.{\i0}
+Dialogue: 0,0:14:18.83,0:14:23.76,Default,,0,0,0,,Listen, Colonel, what are we waiting for?\NIt isn't polite to hold out your champion.
+Dialogue: 0,0:14:24.26,0:14:27.95,Default,,0,0,0,,{\i1}- Forgive me, sir, but it is time.\NHere he is!{\i0}
+Dialogue: 0,0:14:30.62,0:14:33.84,Default,,0,0,0,,{\i1}Our fighter: General Goldenbar II!{\i0}
+Dialogue: 0,0:14:34.68,0:14:40.35,Default,,0,0,0,,- Omega's embassy, I presume?\NAnd this tin can here is that famous hero?
+Dialogue: 0,0:14:41.00,0:14:43.63,Default,,0,0,0,,- Yes, that's me.\NHow do you do?
+Dialogue: 0,0:14:43.79,0:14:48.49,Default,,0,0,0,,- Fine, thank you. I do not want any\Nnasty surprises from the last meeting.
+Dialogue: 0,0:14:48.51,0:14:50.88,Default,,0,0,0,,I've received some small upgrades:
+Dialogue: 0,0:14:51.04,0:14:56.24,Default,,0,0,0,,My new beryllium-iridium coating can \Nstand 6 and half degrees of fusion heat.
+Dialogue: 0,0:14:56.36,0:15:00.48,Default,,0,0,0,,I'm also equipped with an internal\Nrepairs system, that automatically -
+Dialogue: 0,0:15:00.51,0:15:03.96,Default,,0,0,0,,builds and installs new parts over\Ndamaged ones.
+Dialogue: 0,0:15:04.33,0:15:08.74,Default,,0,0,0,,And believe me: I can duplicate myself where\Nneeded.
+Dialogue: 0,0:15:08.92,0:15:10.29,Default,,0,0,0,,Okay boys, back.
+Dialogue: 0,0:15:10.48,0:15:14.57,Default,,0,0,0,,Well, what do you say?\N- Very good, very good, -
+Dialogue: 0,0:15:14.59,0:15:18.48,Default,,0,0,0,,but that isn't quite enough.\NWell, tell the truth, what else can you do?
+Dialogue: 0,0:15:18.85,0:15:24.35,Default,,0,0,0,,- Well, since you asked, I have a new gravitation\Ndevice, so I can fly. I'll show you.
+Dialogue: 0,0:15:34.72,0:15:38.53,Default,,0,0,0,,There you go. The early android\Ncatches the worm, it's said.
+Dialogue: 0,0:15:39.33,0:15:43.16,Default,,0,0,0,,But early or late, I'll catch you anyway!
+Dialogue: 0,0:15:43.42,0:15:46.36,Default,,0,0,0,,My own statement. How about your upgrades?
+Dialogue: 0,0:15:46.49,0:15:51.93,Default,,0,0,0,,- It doesn't help. You'd be the biggest, most \Nhandsome, strongest and the most \Nintelligent anyway, you golden giant.
+Dialogue: 0,0:15:52.42,0:15:55.21,Default,,0,0,0,,{\i1}- Gentlemen, let the battle begin!{\i0}
+Dialogue: 0,0:15:56.23,0:15:59.50,Default,,0,0,0,,- Goldie, if you want to this side, it's\Nfine for me.
+Dialogue: 0,0:16:01.94,0:16:06.49,Default,,0,0,0,,Alright! You claimed to be full of gadgets.\NLet's see what you can do, Goldie!
+Dialogue: 0,0:16:11.99,0:16:14.00,Default,,0,0,0,,Yo-hoo! Guess who!
+Dialogue: 0,0:16:14.84,0:16:16.60,Default,,0,0,0,,Ooh, I need glasses!
+Dialogue: 0,0:16:40.35,0:16:42.01,Default,,0,0,0,,- Did you see that?\N- I can't believe it!
+Dialogue: 0,0:17:14.07,0:17:15.35,Default,,0,0,0,,- Now we're getting somewhere!
+Dialogue: 0,0:17:31.52,0:17:34.18,Default,,0,0,0,,I suppose the demonstration is now over?
+Dialogue: 0,0:17:50.07,0:17:51.57,Default,,0,0,0,,And that's that!
+Dialogue: 0,0:17:54.26,0:17:57.33,Default,,0,0,0,,{\i1}Congratulations, sir. You have won again.{\i0}
+Dialogue: 0,0:17:57.48,0:18:02.59,Default,,0,0,0,,{\i1}However, there's still the battle's second phase.\NOur champion cannot be beaten so easily.{\i0}
+Dialogue: 0,0:18:19.82,0:18:22.36,Default,,0,0,0,,- Doesn't seem any worse than its predecessor!
+Dialogue: 0,0:18:22.99,0:18:26.28,Default,,0,0,0,,Watch out Metro, and don't get too cocky.\NIt can get into your head.
+Dialogue: 0,0:18:27.99,0:18:30.03,Default,,0,0,0,,- Hey, no worries!
+Dialogue: 0,0:18:31.01,0:18:35.52,Default,,0,0,0,,{\i1}- The strongest of warrior chieftains:\NGeneral Goldenbar, Mark III!{\i0}
+Dialogue: 0,0:18:35.18,0:18:37.45,Default,,0,0,0,,- Listen, you seem to have a lot of these!
+Dialogue: 0,0:18:37.61,0:18:42.02,Default,,0,0,0,,{\i1}- Listen, huh? Wimp! I didn't even notice!{\i0}
+Dialogue: 0,0:18:42.36,0:18:45.36,Default,,0,0,0,,- You yourself are a wimp, iron mountain!
+Dialogue: 0,0:18:45.85,0:18:52.08,Default,,0,0,0,,{\i1}In the second battle phase, so that the fight is \Nfair, we shall reveal our general's special abilities.{\i0}
+Dialogue: 0,0:18:52.41,0:18:56.23,Default,,0,0,0,,{\i1}He doesn't have gravitation devices.\NHe doesn't fly.{\i0}
+Dialogue: 0,0:18:56.71,0:18:59.35,Default,,0,0,0,,{\i1}He also cannot repair himself.{\i0}
+Dialogue: 0,0:18:59.41,0:19:03.28,Default,,0,0,0,,{\i1}His only ability is multiplication.{\i0}
+Dialogue: 0,0:19:04.80,0:19:08.81,Default,,0,0,0,,- But that isn't fair!\N- Can he multiply infinitely?
+Dialogue: 0,0:19:09.31,0:19:12.07,Default,,0,0,0,,{\i1}- No he can't. Capacity is limited.{\i0}
+Dialogue: 0,0:19:12.14,0:19:14.53,Default,,0,0,0,,{\i1}For now he can create four copies, -{\i0}
+Dialogue: 0,0:19:14.57,0:19:17.48,Default,,0,0,0,,{\i1}But under works is a new model, much better.{\i0}
+Dialogue: 0,0:19:17.18,0:19:19.83,Default,,0,0,0,,- So all in all, I have five of those against me?
+Dialogue: 0,0:19:19.95,0:19:22.83,Default,,0,0,0,,- That's wrong! Five against one?
+Dialogue: 0,0:19:23.07,0:19:27.53,Default,,0,0,0,,{\i1}- You can at any time forfeit the match,\Nand spare yourself the unneeded damage, -{\i0}
+Dialogue: 0,0:19:27.61,0:19:29.37,Default,,0,0,0,,{\i1}if you just ask.{\i0}
+Dialogue: 0,0:19:29.83,0:19:32.37,Default,,0,0,0,,- As you I wouldn't place my hopes to that.
+Dialogue: 0,0:19:32.43,0:19:35.22,Default,,0,0,0,,- Hey...\N- No worries, I will be alright, I promise you.
+Dialogue: 0,0:19:35.39,0:19:40.36,Default,,0,0,0,,On the other hand, those family-sized tin cans\Nare going to need quite a few junk ships -
+Dialogue: 0,0:19:40.39,0:19:43.27,Default,,0,0,0,,to clean the space junk to which I slice them to.
+Dialogue: 0,0:19:43.93,0:19:46.92,Default,,0,0,0,,- We're with you Metro. Watch yourself.\NDon't get injured.
+Dialogue: 0,0:19:47.19,0:19:50.70,Default,,0,0,0,,{\i1}- When you've finished your talks, \Nwe can start, huh?{\i0}
+Dialogue: 0,0:19:50.96,0:19:53.60,Default,,0,0,0,,{\i1}- Gentlemen, be ready! Let the battle begin!{\i0}
+Dialogue: 0,0:19:58.00,0:20:01.38,Default,,0,0,0,,- Hey, don't think that will work twice!
+Dialogue: 0,0:20:27.58,0:20:32.83,Default,,0,0,0,,{\i1}- We know everything about that, little\Ntin termite! You must try quite a lot harder!{\i0}
+Dialogue: 0,0:20:32.91,0:20:36.08,Default,,0,0,0,,- I try, don't worry.\NHow about this?
+Dialogue: 0,0:20:38.00,0:20:40.04,Default,,0,0,0,,{\i1}- Who wants to play tennis?{\i0}
+Dialogue: 0,0:20:44.12,0:20:46.65,Default,,0,0,0,,- Come after me, don't be shy!
+Dialogue: 0,0:20:46.72,0:20:48.95,Default,,0,0,0,,Faster, faster, {\i1}faster{\i0}!
+Dialogue: 0,0:20:52.15,0:20:54.34,Default,,0,0,0,,No robot can be that stupid!
+Dialogue: 0,0:20:57.57,0:21:00.76,Default,,0,0,0,,I believe we have won the first round.
+Dialogue: 0,0:21:09.28,0:21:13.35,Default,,0,0,0,,Are there others coming to the party?\NCome on in, let's have fun!
+Dialogue: 0,0:21:15.56,0:21:18.78,Default,,0,0,0,,Already seen that. New tricks, please!
+Dialogue: 0,0:21:22.44,0:21:25.11,Default,,0,0,0,,Oh well, if it's fun, so why not?
+Dialogue: 0,0:21:36.90,0:21:40.50,Default,,0,0,0,,So long as everyone is enjoying themselves,\NI have the ball at hand.
+Dialogue: 0,0:21:40.69,0:21:46.49,Default,,0,0,0,,{\i1}- You needn't transform into a ball anymore.\NAll of your tricks so far have been saved to our\Nmemory bank, -{\i0}
+Dialogue: 0,0:21:46.53,0:21:48.77,Default,,0,0,0,,{\i1}and correct countermeasures have been\Ncalculated for them.{\i0}
+Dialogue: 0,0:21:48.97,0:21:51.90,Default,,0,0,0,,- Oh, being smart aren't we? \NThen something new, please!
+Dialogue: 0,0:21:52.05,0:21:56.14,Default,,0,0,0,,{\i1}- Enough! Now's the time to stop the farce!\NSurround, crush, destroy!{\i0}
+Dialogue: 0,0:21:56.53,0:21:59.38,Default,,0,0,0,,- Aah, good. At least I know what to expect!
+Dialogue: 0,0:21:59.49,0:22:01.83,Default,,0,0,0,,One moment, please. A moment.
+Dialogue: 0,0:22:02.02,0:22:05.75,Default,,0,0,0,,Have you ever heard of the Horatii\Nand Curiatii?
+Dialogue: 0,0:22:06.81,0:22:11.48,Default,,0,0,0,,{\i1}- Our memory is not burdened by fairy tales.\NResponse negative.{\i0}
+Dialogue: 0,0:22:11.86,0:22:15.20,Default,,0,0,0,,- Oh well, sometimes it's good to\Nknow a little bit of mythology.
+Dialogue: 0,0:22:15.22,0:22:18.42,Default,,0,0,0,,The story is quite interesting, I could\Ntell it. Follow me!
+Dialogue: 0,0:22:20.08,0:22:23.64,Default,,0,0,0,,{\i1}- Where are you going? Stay! We fight!\NThis is unheard of!{\i0}
+Dialogue: 0,0:22:33.34,0:22:36.19,Default,,0,0,0,,- Well, let's try this. Who knows?
+Dialogue: 0,0:22:37.52,0:22:42.69,Default,,0,0,0,,Rats in trap. I've seen this often,\Nand it always works in western films.
+Dialogue: 0,0:22:57.17,0:23:01.10,Default,,0,0,0,,Pretty good. Now they're coming. I have my\Ntricks!
+Dialogue: 0,0:23:02.52,0:23:04.49,Default,,0,0,0,,Only the stupidest go here!
+Dialogue: 0,0:23:07.00,0:23:08.03,Default,,0,0,0,,Yo-hoo!
+Dialogue: 0,0:23:15.51,0:23:16.36,Default,,0,0,0,,One!
+Dialogue: 0,0:23:30.10,0:23:32.38,Default,,0,0,0,,And that's all of them, I think I'll head home -
+Dialogue: 0,0:23:32.46,0:23:34.77,Default,,0,0,0,,Wait, there's one, I thought I counted\Nthat one as well.
+Dialogue: 0,0:23:49.83,0:23:50.88,Default,,0,0,0,,Hey!
+Dialogue: 0,0:23:58.26,0:24:00.83,Default,,0,0,0,,That must've been the last one. That's it.
+Dialogue: 0,0:24:10.02,0:24:12.43,Default,,0,0,0,,Hopefully it'd even be fun.
+Dialogue: 0,0:24:13.11,0:24:16.68,Default,,0,0,0,,Over here, gentlemen! Who's next?\NThe chance of my life!
+Dialogue: 0,0:24:32.73,0:24:34.50,Default,,0,0,0,,You must be able to fly.
+Dialogue: 0,0:24:40.71,0:24:44.44,Default,,0,0,0,,Well, was that the last one? No others?\NI can go home!
+Dialogue: 0,0:24:55.02,0:24:57.77,Default,,0,0,0,,{\i1}- May I once again thank you for an\Nexcellent lesson.{\i0}
+Dialogue: 0,0:24:58.11,0:25:02.86,Default,,0,0,0,,- Colonel, I still don't understand.\NWhy are we here? Why did you call us here?
+Dialogue: 0,0:25:02.94,0:25:04.83,Default,,0,0,0,,{\i1}- Lieutenant, that is obvious.{\i0}
+Dialogue: 0,0:25:04.88,0:25:10.88,Default,,0,0,0,,{\i1}So you could crush us, and show us that there\Nare still tricks and skills that we don't understand.{\i0}
+Dialogue: 0,0:25:11.11,0:25:14.72,Default,,0,0,0,,{\i1}This case is a victory for us. Victory.{\i0}
+Dialogue: 0,0:25:15.43,0:25:18.01,Default,,0,0,0,,{\i1}We see it as the next phase of progress.{\i0}
+Dialogue: 0,0:25:18.09,0:25:22.47,Default,,0,0,0,,{\i1}Loss is a side matter. It's only important,\Nand finally our victory.{\i0}
+Dialogue: 0,0:25:22.50,0:25:25.35,Default,,0,0,0,,{\i1}And regardless of the end result, we shall\Nwin by the end.{\i0}
+Dialogue: 0,0:25:25.42,0:25:30.10,Default,,0,0,0,,{\i1}But for now, safe journey home,\NLieutenant, Captain, and the victorious hero.{\i0}
+Dialogue: 0,0:25:54.46,0:25:56.82,Default,,0,0,0,,Translation and subtitles: Liskomato
+Dialogue: 0,0:25:57.82,0:26:00.08,Default,,0,0,0,,Based on PAN Vision's 2000's Finnish dub of\N"Once Upon a Time... Space"
+Dialogue: 0,0:26:02.17,0:26:04.78,Default,,0,0,0,,This is a fansub that has no relation to\Nthe original creators.
+Dialogue: 0,0:26:07.79,0:26:10.02,Default,,0,0,0,,Made in: 23rd September 2023

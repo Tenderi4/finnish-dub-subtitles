@@ -1,0 +1,302 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 768
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: Spore,Palatino Sans EA,30.0,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.34,0:00:43.94,Default,,0,0,0,,OLIPA KERRAN... AVARUUS
+Dialogue: 0,0:01:44.47,0:01:47.82,Default,,0,0,0,,Jakso 26: Ääretön avaruus
+Dialogue: 0,0:01:58.86,0:02:03.08,Default,,0,0,0,,Meillä on kolme päivää aikaa ilmoittaa \Npäätöksestämme suurelle tietokoneelle.
+Dialogue: 0,0:02:03.11,0:02:05.05,Default,,0,0,0,,Antautua tai taistella.
+Dialogue: 0,0:02:05.50,0:02:08.54,Default,,0,0,0,,Kolme päivää. Ukaasi. Ei enempää\Ntai vähempää.
+Dialogue: 0,0:02:08.87,0:02:12.70,Default,,0,0,0,,Tiedätte kaikki eversti Pierren raportin\Nsisällön, ja komentajan raportin, –
+Dialogue: 0,0:02:12.87,0:02:15.12,Default,,0,0,0,,ja Kassiopeian agenttiemme.
+Dialogue: 0,0:02:15.50,0:02:18.19,Default,,0,0,0,,Kaikki pitävät mahdollisuuksiamme huonoina.
+Dialogue: 0,0:02:18.31,0:02:22.35,Default,,0,0,0,,Ei edes yhden suhde miljoonaan, herrat.\NTämä on tehtävä selväksi.
+Dialogue: 0,0:02:22.70,0:02:25.77,Default,,0,0,0,,Meillä ei ole mahdollisuuksia.\NMikä on siis päätöksenne?
+Dialogue: 0,0:02:25.82,0:02:29.13,Default,,0,0,0,,Täysin uskon, että meidän on vasten-\Ntahtoisesti myönnyttävä.
+Dialogue: 0,0:02:29.18,0:02:31.29,Default,,0,0,0,,Ehdotan, että äänestämme kädennostolla.
+Dialogue: 0,0:02:36.88,0:02:38.39,Default,,0,0,0,,Asemamme on huono.
+Dialogue: 0,0:02:38.42,0:02:42.51,Default,,0,0,0,,Olemme aivan liian kaukana, jotta aluksemme \Nehtisivät ajoissa taisteluihin.
+Dialogue: 0,0:02:42.62,0:02:45.92,Default,,0,0,0,,Pelkään pahoin, että emme voi auttaa teitä.
+Dialogue: 0,0:02:46.11,0:02:48.28,Default,,0,0,0,,Me taas, vakuutan sen neuvostolle!
+Dialogue: 0,0:02:48.38,0:02:52.43,Default,,0,0,0,,Tiedämme Skorpionin tähtikuvion joukkojen\Nolevan jo matkalla!
+Dialogue: 0,0:02:53.26,0:02:56.35,Default,,0,0,0,,{\i1}20 isoa alusta ehtii ajoissa.{\i0}
+Dialogue: 0,0:02:56.91,0:02:58.80,Default,,0,0,0,,Myös meidän ovat matkalla.
+Dialogue: 0,0:02:59.21,0:03:03.18,Default,,0,0,0,,{\i1}10 risteilijää, 6 frigattia ja \N10 ultrahävittäjää{\i0}
+Dialogue: 0,0:03:03.21,0:03:06.07,Default,,0,0,0,,- Olen pahoillani, mutta myös \Nme olemme kaukana.
+Dialogue: 0,0:03:06.10,0:03:09.13,Default,,0,0,0,,Alukset ovat matkalla. Ehkä taistelun\Npitkittyessä...
+Dialogue: 0,0:03:09.18,0:03:12.22,Default,,0,0,0,,- Meidän ovat lähteneet Rigeliltä,\Nehtivät varmasti ajoissa.
+Dialogue: 0,0:03:12.28,0:03:15.06,Default,,0,0,0,,16 isoa alusta saattojoukkoineen.
+Dialogue: 0,0:03:16.80,0:03:19.62,Default,,0,0,0,,Meidän on tulossa, olen saanut siitä tiedon.
+Dialogue: 0,0:03:19.74,0:03:23.86,Default,,0,0,0,,- Laivueemme on täällä pian.\NAinakin 14 isoa taistelualusta.
+Dialogue: 0,0:03:26.99,0:03:29.71,Default,,0,0,0,,Meihin voi luottaa. 12 alusta.
+Dialogue: 0,0:03:29.92,0:03:31.38,Default,,0,0,0,,- Kiitos, hyvät herrat.
+Dialogue: 0,0:03:31.74,0:03:35.09,Default,,0,0,0,,Tiesin, että liittouma voi \Nluottaa uskollisuuteenne.
+Dialogue: 0,0:03:37.41,0:03:40.19,Default,,0,0,0,,{\i1}Maa on myös luvannut tehdä osansa.{\i0}
+Dialogue: 0,0:03:41.67,0:03:44.74,Default,,0,0,0,,Ja kenet toivotte nimettäväksi joukon johtoon?
+Dialogue: 0,0:03:46.82,0:03:49.68,Default,,0,0,0,,Eversti Pierre johtakoon koko liittoumaamme!
+Dialogue: 0,0:03:50.39,0:03:53.94,Default,,0,0,0,,Uskon puhuvani kaikkien puolesta.\NHän on täysin pätevä johtoomme.
+Dialogue: 0,0:03:53.97,0:03:55.24,Default,,0,0,0,,- Kiitos, herrat.
+Dialogue: 0,0:03:55.24,0:03:58.93,Default,,0,0,0,,Meillä on siis suurin avaruuslaivasto, \Njonka ihmiskunta on koskaan koonnut.
+Dialogue: 0,0:03:59.02,0:04:04.52,Default,,0,0,0,,Ajatelkaa, että Omegan ja Maan alukset\Nmukaan lukien, komennamme yli sataa taistelualusta.
+Dialogue: 0,0:04:04.57,0:04:09.62,Default,,0,0,0,,Tämä laivue on Yamaan verrattuna\Nriittämätön kohtaamaan ylivertaisen voiman.
+Dialogue: 0,0:04:09.81,0:04:14.45,Default,,0,0,0,,Herrat! Riskeeraammeko aluksemme ja\Nmiehemme hyödyttömään taisteluun, –
+Dialogue: 0,0:04:14.48,0:04:15.87,Default,,0,0,0,,jota ei voi voittaa?
+Dialogue: 0,0:04:16.02,0:04:18.14,Default,,0,0,0,,- Eversti, kuinka voit kysyä tuollaista?!
+Dialogue: 0,0:04:18.61,0:04:21.94,Default,,0,0,0,,- Eversti, olemme kaikki yhtä mieltä.\NKyse on ihmisarvosta!
+Dialogue: 0,0:04:22.05,0:04:24.06,Default,,0,0,0,,- Vaikka emme voisikaan voittaa, –
+Dialogue: 0,0:04:24.12,0:04:27.89,Default,,0,0,0,,menemme omaan tuhoomme ihmiskunnan\Narvon ja kunnian vuoksi!
+Dialogue: 0,0:04:27.98,0:04:29.31,Default,,0,0,0,,Meidän on taisteltava!
+Dialogue: 0,0:04:29.33,0:04:32.41,Default,,0,0,0,,- Täsmälleen, mitä toivoinkin teiltä.\NKiitos kaikille.
+Dialogue: 0,0:04:32.84,0:04:37.59,Default,,0,0,0,,- Täytyy olla jokin suunnitelma, jota seurata.\NSellainen, joka voi toimia!
+Dialogue: 0,0:04:37.92,0:04:41.68,Default,,0,0,0,,- Nuoret upseerimme, eikö heillä ollut joku\Ntoimiva suunnitelma?
+Dialogue: 0,0:04:42.11,0:04:45.20,Default,,0,0,0,,- Niin, lapsemme onnistuivat \Nmahdottomasta tehtävästä, –
+Dialogue: 0,0:04:45.22,0:04:47.92,Default,,0,0,0,,mutta tuskin se toimisi uudelleen.
+Dialogue: 0,0:04:48.68,0:04:50.88,Default,,0,0,0,,Ja mitä suunnittelemiseen tulee, –
+Dialogue: 0,0:04:50.95,0:04:56.29,Default,,0,0,0,,minun on kai kutsuttava loistava strategimme,\Nprofessori Maestro. Ole hyvä.
+Dialogue: 0,0:04:58.30,0:05:00.85,Default,,0,0,0,,Meidän on pidettävä mielessämme \Nkaksi seikkaa.
+Dialogue: 0,0:05:00.93,0:05:04.34,Default,,0,0,0,,Kaksi tekijää, jotka muodostavat\NYaman ylivoiman.
+Dialogue: 0,0:05:04.50,0:05:09.14,Default,,0,0,0,,Ensiksi: aseiden hirvittävä teho,\Nemmekä voi sille mitään. Niin.
+Dialogue: 0,0:05:09.22,0:05:14.82,Default,,0,0,0,,Voimme parantaa suojavalmiuttamme, \Nmutta aikaa on vähän, alkaa olla myöhäistä.
+Dialogue: 0,0:05:15.20,0:05:19.85,Default,,0,0,0,,Toiseksi: Mikä tekee heidät voittamattomiksi\Non heidän suojakentän vahvuus.
+Dialogue: 0,0:05:19.95,0:05:24.77,Default,,0,0,0,,Sen subnukleonisen voimakentän,\Njoka reagoi materiaan itseensä.
+Dialogue: 0,0:05:25.00,0:05:29.20,Default,,0,0,0,,Yksikään räjähde tai säde ei pääse sen läpi,\Njopa gammasäteet torjutaan.
+Dialogue: 0,0:05:29.25,0:05:34.92,Default,,0,0,0,,Ja siis yritän löytää keinon muuntaa paholaismaisen \Novelan kentän voimansaannin jatkuvuutta, –
+Dialogue: 0,0:05:34.95,0:05:38.35,Default,,0,0,0,,ja jos löydän ratkaisun teoriassa,\Nsaatamme jopa voittaa.
+Dialogue: 0,0:05:38.39,0:05:40.16,Default,,0,0,0,,Se vain ei ole yhtään varmaa.
+Dialogue: 0,0:05:42.06,0:05:44.55,Default,,0,0,0,,Voisimme myös kokeilla ultraääniaaltoja, –
+Dialogue: 0,0:05:44.59,0:05:49.19,Default,,0,0,0,,keskittäisimme ne aivopiireihin,\Ntoivoen vaurioittavamme ohjelmaa, –
+Dialogue: 0,0:05:49.23,0:05:50.71,Default,,0,0,0,,ja sitten lamauttaa olennot.
+Dialogue: 0,0:05:50.79,0:05:53.68,Default,,0,0,0,,Mutta korostan, että kyseisellä matkalla\Nse on vaikeaa.
+Dialogue: 0,0:05:53.97,0:05:57.41,Default,,0,0,0,,- Tuo ei ole kovin rohkaisevaa, professori.\N- Niin, eipä niin.
+Dialogue: 0,0:05:57.65,0:05:59.81,Default,,0,0,0,,Ehkä etsimmekin väärästä paikasta.
+Dialogue: 0,0:05:59.96,0:06:03.82,Default,,0,0,0,,Tämä koko konflikti näyttää kumpuavan\Nmaterialistisesta ajattelusta.
+Dialogue: 0,0:06:03.87,0:06:09.29,Default,,0,0,0,,Maailmassa on muutakin kuin tavaraa.\NMiksemme etsisi niitä ja liittoutuisi niiden kanssa?
+Dialogue: 0,0:06:10.91,0:06:13.27,Default,,0,0,0,,- Mitä tarkoitat? Mitä muuta?
+Dialogue: 0,0:06:13.91,0:06:16.85,Default,,0,0,0,,- Määrittelemättömiä voimia,\Njoita on vaikea kuvata.
+Dialogue: 0,0:06:16.90,0:06:20.65,Default,,0,0,0,,Niitä, jotka etsivät arvokkuutta,\Noikeutta, kauneutta ja iloa.
+Dialogue: 0,0:06:21.11,0:06:23.15,Default,,0,0,0,,- Professori taitaa nyt uneksia.
+Dialogue: 0,0:06:25.22,0:06:27.08,Default,,0,0,0,,- Professori on menettänyt järkensä.
+Dialogue: 0,0:06:27.13,0:06:31.75,Default,,0,0,0,,- Ei, vakuutan, ette nyt ole ymmärtäneet\Nkaikkea. Mutta ei sillä väliä, antaa olla.
+Dialogue: 0,0:06:33.00,0:06:37.20,Default,,0,0,0,,Aion mennä nyt ja keskittää ajatukseni \Ntähän asiaan ja päätelmiin.
+Dialogue: 0,0:06:39.29,0:06:40.52,Default,,0,0,0,,Nenäni...
+Dialogue: 0,0:07:20.50,0:07:23.80,Default,,0,0,0,,Ja jos, kuten Maestro lupasi, hän pystyy\Njumittamaan tutkat, –
+Dialogue: 0,0:07:23.84,0:07:26.50,Default,,0,0,0,,ja häiritsemään viestintää, meillä on hommia.
+Dialogue: 0,0:08:08.21,0:08:13.24,Default,,0,0,0,,Mikä toimii kerran, voi toimia taas.\NEi ole syytä olla kokeilematta, mutta isosti, tietenkin.
+Dialogue: 0,0:08:13.83,0:08:15.33,Default,,0,0,0,,- Hetki vain!
+Dialogue: 0,0:08:15.80,0:08:19.22,Default,,0,0,0,,Suunnitelmassanne on liian paljon\Nsuoritettavia valmisteluja.
+Dialogue: 0,0:08:19.54,0:08:22.06,Default,,0,0,0,,Sitä paitsi ne oppivat edellisestä kerrasta.
+Dialogue: 0,0:08:22.22,0:08:25.21,Default,,0,0,0,,Ei, Yaman kaverit tulevat olemaan varuillaan!
+Dialogue: 0,0:08:25.38,0:08:28.05,Default,,0,0,0,,Ideani on yksinkertaisempi. Kuunnelkaa:
+Dialogue: 0,0:08:28.90,0:08:32.77,Default,,0,0,0,,{\i1}Siis ne päästäisivät kaupunkiinsa.\NLupaisimme kaiken halutun tiedon.{\i0}
+Dialogue: 0,0:08:32.80,0:08:36.93,Default,,0,0,0,,{\i1}Hyökkäysstrategiamme, liiton salaiset\Nkokouspöytäkirjat, mitä vain!{\i0}
+Dialogue: 0,0:08:37.29,0:08:41.66,Default,,0,0,0,,{\i1}On kyse elämästä ja kuolemasta!\NMeidän älystämme niiden voimaa vastaan!{\i0}
+Dialogue: 0,0:08:42.01,0:08:43.93,Default,,0,0,0,,{\i1}Kuitenkin ne ovat vain koneita.{\i0}
+Dialogue: 0,0:08:44.17,0:08:46.95,Default,,0,0,0,,{\i1}Sisällä Psi, Metro ja minä tiedämme, mitä tehdä.{\i0}
+Dialogue: 0,0:08:56.52,0:08:58.46,Default,,0,0,0,,{\i1}Ja tällä kertaa teemme sen hyvin.{\i0}
+Dialogue: 0,0:08:58.64,0:09:00.88,Default,,0,0,0,,Räjäytämme kaiken, hallinnon ja tietokoneen.
+Dialogue: 0,0:09:00.94,0:09:03.84,Default,,0,0,0,,- Hyvä suunnitelma. \NMutta ensin on päästävä sisään.
+Dialogue: 0,0:09:03.88,0:09:08.19,Default,,0,0,0,,Ja laskelmieni mukaan olet unohtanut \Nyhden kohdan. Kuinka pääsemme {\i1}ulos?{\i0}
+Dialogue: 0,0:09:08.96,0:09:13.23,Default,,0,0,0,,- Ei ole tärkeää, pääsemmekö vai emme, Metro.\NTärkeintä on, että onnistumme siinä.
+Dialogue: 0,0:09:13.45,0:09:16.68,Default,,0,0,0,,Kun olemme tuhonneet \Nkeskustietokoneen piirit, me voitamme.
+Dialogue: 0,0:09:16.99,0:09:20.74,Default,,0,0,0,,Eikö se olekin riskin arvoista?\NToinen vaihtoehto on mahdoton.
+Dialogue: 0,0:09:20.97,0:09:24.11,Default,,0,0,0,,- No jaa. Sitten taidan tajuta.\NSuunnitelma on hyvä.
+Dialogue: 0,0:09:24.67,0:09:27.34,Default,,0,0,0,,- Niin, jos vain pääsee sisään, se on hyvä.
+Dialogue: 0,0:09:27.49,0:09:30.80,Default,,0,0,0,,Huono puoli on se, \Nettä se on itsemurhatehtävä.
+Dialogue: 0,0:09:30.97,0:09:32.39,Default,,0,0,0,,Mitäs sanot, Psi?
+Dialogue: 0,0:09:32.84,0:09:36.87,Default,,0,0,0,,- Jos on mahdollisuus, vaikka pienikin,\Nniin on yritettävä.
+Dialogue: 0,0:09:37.40,0:09:41.59,Default,,0,0,0,,- Tällä haavaa on paras odottaa, kunnes\NMaestro kertoo suunnitelmansa.
+Dialogue: 0,0:09:41.61,0:09:46.82,Default,,0,0,0,,Strategisesti se on loistava suunnitelma.\NTaktisesti en näe paljon mahdollisuuksia.
+Dialogue: 0,0:09:47.08,0:09:51.07,Default,,0,0,0,,Mutta parempi se on, kuin hyökätä Yamaan,\Nvaikka kaikilla aluksilla.
+Dialogue: 0,0:09:51.10,0:09:54.21,Default,,0,0,0,,- Voi voi voi... Mihin kaikki loppuukaan?
+Dialogue: 0,0:09:54.75,0:09:57.13,Default,,0,0,0,,Tuleeko maailmamme katoamaan?
+Dialogue: 0,0:09:59.34,0:10:02.36,Default,,0,0,0,,Uhraamme henkemme, jos tarvis.
+Dialogue: 0,0:10:03.93,0:10:06.66,Default,,0,0,0,,Sen voin hyväksyä, mutta lapsemmekin...
+Dialogue: 0,0:10:08.48,0:10:12.79,Default,,0,0,0,,Kineettinen energia. Annetun kappaleen massa...
+Dialogue: 0,0:10:13.27,0:10:16.06,Default,,0,0,0,,No, Maestro? Vieläkö pähkäilet? \NMinä olen nopeampi!
+Dialogue: 0,0:10:16.82,0:10:18.95,Default,,0,0,0,,Aloitan alusta! Pois tieltäni!
+Dialogue: 0,0:10:18.99,0:10:20.26,Default,,0,0,0,,Minulle se olisi helppoa!
+Dialogue: 0,0:10:20.30,0:10:24.09,Default,,0,0,0,,Vai olisiko? Taidat pitää itseäsi \Nsuurenakin tietokoneena, niinkö?
+Dialogue: 0,0:10:24.13,0:10:28.19,Default,,0,0,0,,Ehkä pidänkin. Ehkä en.\NOletko sinä olevasi suuri Einstein?
+Dialogue: 0,0:10:33.25,0:10:37.13,Default,,0,0,0,,No katsos. Voit olla oikeassa.\NKokeilen sitä ajatussuuntaa.
+Dialogue: 0,0:10:37.27,0:10:40.83,Default,,0,0,0,,Mutta mihin se johtaa? Ei tuokaan käy.\NKokeile toista!
+Dialogue: 0,0:10:50.84,0:10:52.69,Default,,0,0,0,,Kentaurin alukset.
+Dialogue: 0,0:10:56.21,0:10:58.86,Default,,0,0,0,,Isäni ei todellakaan ihastunut suunnitelmaani.
+Dialogue: 0,0:10:59.05,0:11:03.37,Default,,0,0,0,,Yritän suorittaa sen tehtävän, vaikka \Njoutuisin uhmaamaan isäni arvovaltaa.
+Dialogue: 0,0:11:03.44,0:11:04.46,Default,,0,0,0,,Tuletko mukaan?
+Dialogue: 0,0:11:05.19,0:11:09.82,Default,,0,0,0,,Jos on pienikin mahdollisuus pelastaa maailma,\Nkyllä, lähden mukaasi Pierrot.
+Dialogue: 0,0:11:10.04,0:11:15.57,Default,,0,0,0,,Tiedät sen. En voisi jäädä pois sellaiselta \Nmatkalta, jolta sinä et ehkä koskaan palaa.
+Dialogue: 0,0:11:16.47,0:11:19.17,Default,,0,0,0,,Sinun kanssasi meillä voi ehkä\Nolla mahdollisuus.
+Dialogue: 0,0:11:32.30,0:11:34.78,Default,,0,0,0,,Ei ei, nyt se on ihan väärin! Ei tuo toimi!
+Dialogue: 0,0:11:34.83,0:11:38.33,Default,,0,0,0,,Saanko muistuttaa mieleesi teorian\Ndynaamisesta geometriasta?
+Dialogue: 0,0:11:38.34,0:11:43.51,Default,,0,0,0,,Topologiset madonreiät avaruusrakenteessa\Nsallii fyysisten kappaleiden siirtymisen paikasta toiseen.
+Dialogue: 0,0:11:43.63,0:11:48.45,Default,,0,0,0,,- Ei ei alkuunkaan! Metro, käytät aina tuota\Nvanhentunutta Wheelerin teoriaa, –
+Dialogue: 0,0:11:48.48,0:11:50.30,Default,,0,0,0,,jota et voisi muutenkaan käyttää tässä.
+Dialogue: 0,0:11:50.34,0:11:54.66,Default,,0,0,0,,Jos kohdatessamme niiden suojakilven\Nemme saa muutettua aineen koostumusta, –
+Dialogue: 0,0:11:54.69,0:11:56.48,Default,,0,0,0,,mikään ei tunkeudu sen läpi.
+Dialogue: 0,0:11:56.76,0:12:00.63,Default,,0,0,0,,Ei alukset, ei ammukset, ei ultraäänet tai\Nmikään muukaan täällä.
+Dialogue: 0,0:12:02.02,0:12:04.38,Default,,0,0,0,,Jätä minut, tahdon olla yksin ajattelemassa.
+Dialogue: 0,0:12:04.60,0:12:07.04,Default,,0,0,0,,Ah! Nuo ihmiset, en todella ymmärrä!
+Dialogue: 0,0:12:07.09,0:12:10.87,Default,,0,0,0,,Ei ole järkeä nyrjäyttää piuhojaan noita\Nauttaakseen! En koskaan opi!
+Dialogue: 0,0:12:11.64,0:12:12.86,Default,,0,0,0,,{\i1}- Niin, Maestro?{\i0}
+Dialogue: 0,0:12:12.90,0:12:17.18,Default,,0,0,0,,- En tahdo mitään häiriöitä, ymmärrättekö?\NEtte saa häiritä minua.
+Dialogue: 0,0:12:45.32,0:12:48.88,Default,,0,0,0,,Niin, geometria on suunnilleen kohdallaan...
+Dialogue: 0,0:12:48.98,0:12:51.12,Default,,0,0,0,,Niin, tuo onnistuisi...
+Dialogue: 0,0:12:51.18,0:12:55.30,Default,,0,0,0,,Yhtä kaikki on muitakin arvoja, \Nmuita voimia kaikessa tässä...
+Dialogue: 0,0:13:09.99,0:13:13.96,Default,,0,0,0,,Katso, näetkö? Jos sammutamme koneet\Nja suuntaamme Howardin tähteen, –
+Dialogue: 0,0:13:13.99,0:13:17.79,Default,,0,0,0,,me pääsemme niiden taakse. Mutta ennen \Nkuin huomaavat, olemme jo kimpussa.
+Dialogue: 0,0:13:17.83,0:13:20.52,Default,,0,0,0,,- Howardin tähti? Varo sitä, se on epävakaa.
+Dialogue: 0,0:13:20.54,0:13:21.79,Default,,0,0,0,,- Niin, kyllä tiedän sen.
+Dialogue: 0,0:13:21.82,0:13:25.06,Default,,0,0,0,,- Eversti, tunnistamaton lentävä esine\Nsaapuu kenttäämme, tulkaa pian!
+Dialogue: 0,0:13:31.25,0:13:34.71,Default,,0,0,0,,Näette, että se ohittaa todella läheltä.\N- Se ei voi olla Yamasta.
+Dialogue: 0,0:13:34.74,0:13:38.21,Default,,0,0,0,,Se tulee päinvastaisesta suunnasta \Nja jättää vain yhden tutkajäljen.
+Dialogue: 0,0:13:38.24,0:13:41.80,Default,,0,0,0,,Eivät siis ole ne. Se ei koske meitä.\NMeillä on muuta mielessä.
+Dialogue: 0,0:13:41.86,0:13:45.87,Default,,0,0,0,,{\i1}- Aldebaran laivue ilmoittaa tulostaan.\NPyytää laskeutumislupaa.{\i0}
+Dialogue: 0,0:13:45.91,0:13:47.57,Default,,0,0,0,,- Laskeutumislupa myönnetty.
+Dialogue: 0,0:13:49.65,0:13:51.58,Default,,0,0,0,,{\i1}- Aldebaran laivue lähestyy.{\i0}
+Dialogue: 0,0:14:05.81,0:14:09.43,Default,,0,0,0,,{\i1}- Laskeutumislupa Omegaan myönnetty.\NTervetuloa, herrat.{\i0}
+Dialogue: 0,0:14:22.43,0:14:24.21,Default,,0,0,0,,Täytyykö jo kuolla?
+Dialogue: 0,0:14:24.43,0:14:27.00,Default,,0,0,0,,Olin odottanut paljon enemmän elämää.
+Dialogue: 0,0:14:27.99,0:14:31.63,Default,,0,0,0,,{\i1}Uskoa. Pahan voimat eivät saa voittaa.{\i0}
+Dialogue: 0,0:14:32.81,0:14:36.18,Default,,0,0,0,,Mitä me voimme? Olemme heikkoja. \NPuolustuskyvyttömiä.
+Dialogue: 0,0:14:36.25,0:14:39.61,Default,,0,0,0,,{\i1}Fyysinen voima ei ole kaikkea.\NJaksa uskoa.{\i0}
+Dialogue: 0,0:14:39.74,0:14:43.94,Default,,0,0,0,,{\i1}Kerromme kyllä, mitä tehdä,\Nkun aika tulee. Nuku rauhassa.{\i0}
+Dialogue: 0,0:14:59.04,0:15:02.07,Default,,0,0,0,,{\i1}- Eversti, olemme juuri saaneet viestin\NYaman joukoilta.{\i0}
+Dialogue: 0,0:15:02.69,0:15:04.19,Default,,0,0,0,,{\i1}Lähetämme sen teille nyt.{\i0}
+Dialogue: 0,0:15:06.23,0:15:12.19,Default,,0,0,0,,{\i1}- Vastustusyrityksenne ovat lapsellisia.\NVuorokauden kuluttua joukkomme ovat alueellanne.{\i0}
+Dialogue: 0,0:15:12.32,0:15:14.64,Default,,0,0,0,,{\i1}Se on viimeinen tilaisuutenne antautua.{\i0}
+Dialogue: 0,0:15:14.68,0:15:18.10,Default,,0,0,0,,{\i1}Älkää pakottako meitä antamaan teille\NKassiopeian kohtaloa.{\i0}
+Dialogue: 0,0:15:18.32,0:15:19.65,Default,,0,0,0,,- Niin.
+Dialogue: 0,0:15:19.77,0:15:22.53,Default,,0,0,0,,{\i1}- Eversti, Maan alukset saapuvat nyt.{\i0}
+Dialogue: 0,0:15:23.19,0:15:27.25,Default,,0,0,0,,- Niin, entä Hydran alukset?\N{\i1}- Ne ilmoittautuivat juuri, eversti.{\i0}
+Dialogue: 0,0:15:27.31,0:15:30.66,Default,,0,0,0,,- Hyvä. Sano, etteivät laskeudu tänne.\NPysykööt kiertoradalla.
+Dialogue: 0,0:15:30.70,0:15:34.54,Default,,0,0,0,,Ei meillä ole aikaa vastaanottaa\Ndelegaatioita ja spekulointi riittää.
+Dialogue: 0,0:15:34.58,0:15:36.29,Default,,0,0,0,,Nyt meidän on toimittava.
+Dialogue: 0,0:15:36.32,0:15:38.56,Default,,0,0,0,,Kaikki laivueet muodostelmaan.
+Dialogue: 0,0:15:39.18,0:15:42.04,Default,,0,0,0,,Lataan lähtöohjelmat jokaiseen alukseen.
+Dialogue: 0,0:15:42.24,0:15:46.48,Default,,0,0,0,,Kello 4:ltä kaikki on valmiina ja\Nliittyneenä ylhäällä odottaviin.
+Dialogue: 0,0:15:47.18,0:15:48.71,Default,,0,0,0,,- Hienoa.
+Dialogue: 0,0:15:49.61,0:15:53.28,Default,,0,0,0,,Kutsu Maestro, nopeasti!\NHänen pitäisi olla jo täällä.
+Dialogue: 0,0:15:53.34,0:15:56.50,Default,,0,0,0,,{\i1}- Eversti, professori pyysi ettei häirittäisi.{\i0}\N- Mitä?
+Dialogue: 0,0:15:57.15,0:16:00.32,Default,,0,0,0,,Tällaisella hetkellä? Hänhän on tullut hulluksi!
+Dialogue: 0,0:16:09.58,0:16:12.43,Default,,0,0,0,,- Olen täällä taas, ihan kunnossa!
+Dialogue: 0,0:16:12.63,0:16:14.77,Default,,0,0,0,,Mikä upea tähtiretki se oli!
+Dialogue: 0,0:16:14.80,0:16:17.27,Default,,0,0,0,,No, onko hyviä uutisia, eversti?
+Dialogue: 0,0:16:17.59,0:16:20.39,Default,,0,0,0,,- Mennään jo! Laivue on valmiina, Maestro.
+Dialogue: 0,0:16:20.93,0:16:23.83,Default,,0,0,0,,Olemme lähdössä, ei ole aikaa\Nistua uneksimassa!
+Dialogue: 0,0:16:23.87,0:16:29.30,Default,,0,0,0,,- Ystävä hyvä, nyt et ymmärrä. \NMenin pois varmistuakseni kohtalostamme.
+Dialogue: 0,0:16:29.31,0:16:35.22,Default,,0,0,0,,Taistelumme oli materialistinen, ja olisimme \Nhävinneet itseämme voimakkaimmille materialisteille.
+Dialogue: 0,0:16:35.28,0:16:38.72,Default,,0,0,0,,Mutta on olemassa toisenlainen\Nuniversumi. Nyt sen tiedän.
+Dialogue: 0,0:16:38.73,0:16:40.53,Default,,0,0,0,,Emme ole yksin avaruudessa!
+Dialogue: 0,0:16:40.59,0:16:44.39,Default,,0,0,0,,- Noh, lapseni. On erottava.\NTiedän velvollisutenne.
+Dialogue: 0,0:16:45.82,0:16:49.12,Default,,0,0,0,,Mutta tämä näkymä...\NLähdette noin ilman minua...
+Dialogue: 0,0:16:49.17,0:16:50.76,Default,,0,0,0,,Se on niin raskasta.
+Dialogue: 0,0:16:50.82,0:16:53.62,Default,,0,0,0,,- Tiedän, että sinun on vaikea pysytellä taustalla.
+Dialogue: 0,0:16:54.57,0:16:57.88,Default,,0,0,0,,Meillä on taistelu huolenamme.\NEmme ehdi tunteilla.
+Dialogue: 0,0:16:57.95,0:17:00.28,Default,,0,0,0,,- Ei hätää. Minä jään tänne.
+Dialogue: 0,0:17:00.52,0:17:02.82,Default,,0,0,0,,Nyt kulta, on aika mennä.
+Dialogue: 0,0:17:03.29,0:17:05.08,Default,,0,0,0,,Älä itke.
+Dialogue: 0,0:17:13.83,0:17:16.31,Default,,0,0,0,,Nyt on sinun vuorosi, Kapteeni.
+Dialogue: 0,0:17:16.47,0:17:20.08,Default,,0,0,0,,En ole ennen kertonut, nyt kun \Nemme ehkä tapaa, Pierrot, –
+Dialogue: 0,0:17:20.28,0:17:22.13,Default,,0,0,0,,Haluan sinun tietävän...
+Dialogue: 0,0:17:23.50,0:17:26.26,Default,,0,0,0,,Isäsi ja minä olemme hyvin ylpeitä sinusta.
+Dialogue: 0,0:17:30.52,0:17:32.14,Default,,0,0,0,,Kaksi miestäni.
+Dialogue: 0,0:17:42.22,0:17:43.66,Default,,0,0,0,,- Kapteeni.
+Dialogue: 0,0:17:44.09,0:17:45.09,Default,,0,0,0,,- Niin, eversti?
+Dialogue: 0,0:17:45.31,0:17:49.67,Default,,0,0,0,,Koskien hyökkäyssuunnitelmaasi: \NEi aloitteita. Odota käskyjäni.
+Dialogue: 0,0:17:50.37,0:17:51.42,Default,,0,0,0,,- Kyllä, eversti.
+Dialogue: 0,0:18:02.28,0:18:06.35,Default,,0,0,0,,Edes tällaisina aikoina emme \Nvoi olla kuin tavallinen pari.
+Dialogue: 0,0:18:13.16,0:18:16.70,Default,,0,0,0,,{\i1}- Tässä eversti Pierre. Kaikki yksiköt.{\i0}
+Dialogue: 0,0:18:16.89,0:18:20.96,Default,,0,0,0,,{\i1}Kaikki yksiköt! Kaikki Omegan liittouman\Nmiehistön jäsenet!{\i0}
+Dialogue: 0,0:18:21.06,0:18:23.85,Default,,0,0,0,,{\i1}Kaikki Omegan liittouman yksiköt!{\i0}
+Dialogue: 0,0:18:40.35,0:18:42.71,Default,,0,0,0,,Aiotko yhä tehdä sen, mitä uhkasit?
+Dialogue: 0,0:18:45.23,0:18:48.88,Default,,0,0,0,,Ja juuri kun pääsit ensi kertaa \Nnäin hienon aluksen komentajaksi.
+Dialogue: 0,0:18:48.94,0:18:51.92,Default,,0,0,0,,Myönnän, että on tosi sääli uhrata se.\NSe on todella iso sääli.
+Dialogue: 0,0:18:52.27,0:18:54.31,Default,,0,0,0,,- Mitä kohtalo sitten tuokaan...
+Dialogue: 0,0:18:54.63,0:18:58.99,Default,,0,0,0,,Nyt mennään. Irrottaudu muodostelmasta heti,\Nja sitten häivymme tiehemme.
+Dialogue: 0,0:18:59.07,0:19:00.75,Default,,0,0,0,,- Ei, odota Pierrot!
+Dialogue: 0,0:19:00.81,0:19:02.69,Default,,0,0,0,,- Odota mitä? Nyt on mentävä!
+Dialogue: 0,0:19:02.73,0:19:06.18,Default,,0,0,0,,- Ole kiltti ja odota hetki. \NPyydän, ettet vielä tekisi sitä.
+Dialogue: 0,0:19:14.38,0:19:19.50,Default,,0,0,0,,No, Maestro. Pian näemme käytännön kokeen\Nsiitä, mitä uudet aluksesi kestävät.
+Dialogue: 0,0:19:19.76,0:19:22.42,Default,,0,0,0,,- Ehkä niin, tai ehkä ei.
+Dialogue: 0,0:19:22.47,0:19:26.02,Default,,0,0,0,,{\i1}- Tuntematon esine havaittu tutkalla.\NVain yksi, hyvin suuri.{\i0}
+Dialogue: 0,0:19:26.12,0:19:28.77,Default,,0,0,0,,{\i1}Matkalla suoraan kohti. Loppu.{\i0}
+Dialogue: 0,0:19:29.63,0:19:34.73,Default,,0,0,0,,- Yksi esine? Mitä nyt? Mitä tapahtuu?\NMaksimisuurennus näyttöön!
+Dialogue: 0,0:19:38.07,0:19:41.46,Default,,0,0,0,,{\i1}Omegan laivue. Olemme täällä auttamassa.{\i0}
+Dialogue: 0,0:19:41.65,0:19:46.30,Default,,0,0,0,,{\i1}Älkää toteuttako suunnitelmianne.\NÄlkää lähestykö Howardin tähteä.{\i0}
+Dialogue: 0,0:19:46.37,0:19:50.58,Default,,0,0,0,,{\i1}Antakaa vihollistenne mennä sinne.\NTe, ottakaa toinen kurssi.{\i0}
+Dialogue: 0,0:19:50.62,0:19:56.04,Default,,0,0,0,,{\i1}Galaktiseen avaruuteen, kohti tähteä NX-5A,\Ntoinen planeetta. Tapaamme teidät siellä.{\i0}
+Dialogue: 0,0:19:56.12,0:19:57.68,Default,,0,0,0,,Mutta, kuinka–
+Dialogue: 0,0:19:57.93,0:19:59.98,Default,,0,0,0,,{\i1}Teillä ei ole toivoakaan taistelussa.{\i0}
+Dialogue: 0,0:20:00.05,0:20:03.29,Default,,0,0,0,,{\i1}Seuratkaa ohjeitamme. \NOlemme ystäviänne, liittolaisia.{\i0}
+Dialogue: 0,0:20:03.32,0:20:06.77,Default,,0,0,0,,Nyt näette! Enkö sanonut? Ovat liittolaisia!
+Dialogue: 0,0:20:07.46,0:20:10.69,Default,,0,0,0,,Noh, Pierre? Et voi olla \Nnoudattamatta niiden ohjeita.
+Dialogue: 0,0:20:11.56,0:20:15.95,Default,,0,0,0,,{\i1}Eversti, pyydän, tehkää kuten he sanoivat.\NAikaa ei ole hukattavaksi.{\i0}
+Dialogue: 0,0:20:15.99,0:20:18.18,Default,,0,0,0,,{\i1}Eversti, tunnen teidän empivän.{\i0}
+Dialogue: 0,0:20:18.22,0:20:21.24,Default,,0,0,0,,{\i1}Kaiken sen luottamuksen nimissä,\Njota minua kohtaan tunnette, –{\i0}
+Dialogue: 0,0:20:21.28,0:20:24.22,Default,,0,0,0,,{\i1}pyydän teitä vilpittömästi seuraamaan \Nheidän pyyntöään.{\i0}
+Dialogue: 0,0:20:24.25,0:20:26.61,Default,,0,0,0,,{\i1}Universumin kohtalo on nyt käsissänne.{\i0}
+Dialogue: 0,0:20:29.76,0:20:33.03,Default,,0,0,0,,- Tässä eversti Pierre. Käsky koko laivueelle.
+Dialogue: 0,0:20:33.08,0:20:37.89,Default,,0,0,0,,Suuntana galaktinen avaruus,\NNX-5A, toinen planeetta, välittömästi.
+Dialogue: 0,0:21:49.72,0:21:53.69,Default,,0,0,0,,Kuinka voimme uskoa tämän?\NHaihtuivat kaikki mustaan aukkoon, –
+Dialogue: 0,0:21:53.80,0:21:55.80,Default,,0,0,0,,aivan kuin niitä ei olisi ollutkaan!
+Dialogue: 0,0:21:56.75,0:22:00.06,Default,,0,0,0,,Katsos Pierre, tuota tarkoitin,\Nkun yritin selittää.
+Dialogue: 0,0:22:00.10,0:22:03.08,Default,,0,0,0,,Kosmoksessa on meidän tieteemme\Nylittäviä voimia.
+Dialogue: 0,0:22:03.15,0:22:06.68,Default,,0,0,0,,Minä näin sen ennalta.\NTiesin hänen puhuvan totta.
+Dialogue: 0,0:22:14.65,0:22:19.31,Default,,0,0,0,,{\i1}Eversti Pierre kaikille yksiköille.\NLähestymme kohtauspaikkaamme.{\i0}
+Dialogue: 0,0:22:25.22,0:22:29.44,Default,,0,0,0,,{\i1}- Olemme pitäneet lupauksemme.\NPitäkää te myös oma lupauksenne.{\i0}
+Dialogue: 0,0:22:30.50,0:22:33.86,Default,,0,0,0,,Mitä meidän on tehtävä? Kerro meille,\Nme kuuntelemme.
+Dialogue: 0,0:22:33.95,0:22:39.64,Default,,0,0,0,,{\i1}- Antakaa parhaiden edustajienne tulla\Nluoksemme. Me odotamme.{\i0}
+Dialogue: 0,0:22:39.92,0:22:43.40,Default,,0,0,0,,Komentaja, valmistele sukkula \Nja muodosta delegaatio.
+Dialogue: 0,0:22:43.96,0:22:45.64,Default,,0,0,0,,Me teemme täällä saman.
+Dialogue: 0,0:22:46.77,0:22:51.81,Default,,0,0,0,,Näin teemme. {\i1}Hummingbird-1{\i0}, {\i1}Bluebird{\i0},\Nsaattotehtävä delegaatiolle.
+Dialogue: 0,0:23:50.22,0:23:52.92,Default,,0,0,0,,{\i1}En tiedä, miksi nämä ihmiset kiinnostavat.{\i0}
+Dialogue: 0,0:23:53.12,0:23:57.56,Default,,0,0,0,,{\i1}Ovat raakalaisia. Moukkia. \NKiinnostuneita vain tappelusta.{\i0}
+Dialogue: 0,0:23:57.59,0:24:01.50,Default,,0,0,0,,{\i1}- Noh noh, ollaan armollisia.\NHeidän historiansa on vasta alussa.{\i0}
+Dialogue: 0,0:24:01.66,0:24:04.15,Default,,0,0,0,,{\i1}- Totta. Vain muutama vuosituhat.{\i0}
+Dialogue: 0,0:24:04.26,0:24:07.55,Default,,0,0,0,,{\i1}- Ovat kuin lapsia.\N- Sallitaan niiden muuttua.{\i0}
+Dialogue: 0,0:24:07.59,0:24:08.78,Default,,0,0,0,,{\i1}- Hyvä on, hiljaa.{\i0}
+Dialogue: 0,0:24:09.33,0:24:12.66,Default,,0,0,0,,- Kuten pyysitte, tässä olemme.\NKerrotteko, mitä haluatte?
+Dialogue: 0,0:24:12.87,0:24:17.30,Default,,0,0,0,,{\i1}- Hyvin varhain, aivan alussa,\Nihminen oli puhdas henki.{\i0}
+Dialogue: 0,0:24:18.01,0:24:23.41,Default,,0,0,0,,{\i1}Hän ei kestänyt ajattomuutta ja otti fyysisen \Nmuodon, josta aikanaan tuli ihminen, eli te.{\i0}
+Dialogue: 0,0:24:24.33,0:24:28.17,Default,,0,0,0,,{\i1}Teidän on nyt täydennettävä kehä.\NTulla jälleen hengeksi.{\i0}
+Dialogue: 0,0:24:28.95,0:24:31.56,Default,,0,0,0,,- Miten se tapahtuu? Kerro meille.
+Dialogue: 0,0:24:31.80,0:24:35.58,Default,,0,0,0,,{\i1}Nykyisessä muodossanne olette vain\Npinnallisia ihmisiä.{\i0}
+Dialogue: 0,0:24:35.75,0:24:38.53,Default,,0,0,0,,{\i1}Vain ne, jotka ovat voittaneet ruumiin himot, –{\i0}
+Dialogue: 0,0:24:38.61,0:24:44.10,Default,,0,0,0,,{\i1}vain toisiaan kunnioittavat, tasa-arvoisuuden\Nystävät, vain he ovat inhimillisiä.{\i0}
+Dialogue: 0,0:24:44.16,0:24:48.74,Default,,0,0,0,,{\i1}Syvällä tunnossanne, kunnes se ohjaa\Nkaikkia luotuja,{\i0} kaikkia{\i1}.{\i0}
+Dialogue: 0,0:24:48.76,0:24:51.05,Default,,0,0,0,,- Hapuilemme pimeässä. Anna meille valosi.
+Dialogue: 0,0:24:51.53,0:24:56.30,Default,,0,0,0,,{\i1}Ei. Teidän on järjestettävä elämänne\Nja yhteisönne omantuntonne mukaan.{\i0}
+Dialogue: 0,0:24:56.49,0:25:00.06,Default,,0,0,0,,{\i1}Kuinka voitte löytää oman tienne, \Njos talutamme teitä kädestä?{\i0}
+Dialogue: 0,0:25:00.17,0:25:05.52,Default,,0,0,0,,Mutta onko se oikein? Voisitte säästää\Nmeiltä monet virheet, paljon tuskaa, –
+Dialogue: 0,0:25:05.55,0:25:08.17,Default,,0,0,0,,ja kieltäydytte?\N{\i1}- Kohtalonne on omanne.{\i0}
+Dialogue: 0,0:25:08.53,0:25:15.01,Default,,0,0,0,,{\i1}Totuudella on merkitystä vain kasvaneena,\Nei annettuna. On kuljettava omaa polkuaan.{\i0}
+Dialogue: 0,0:25:15.18,0:25:17.38,Default,,0,0,0,,Ja kuinka kauan tähän on aikaa?
+Dialogue: 0,0:25:17.79,0:25:20.09,Default,,0,0,0,,{\i1}Ajalla ei ole merkitystä.{\i0}
+Dialogue: 0,0:25:20.16,0:25:25.04,Default,,0,0,0,,{\i1}Juuri ajattomuutemme vuoksi olemme\Nluopuneet kunnianhimosta ja haluistamme.{\i0}
+Dialogue: 0,0:25:25.09,0:25:26.91,Default,,0,0,0,,Miksi te tulitte avuksemme?
+Dialogue: 0,0:25:28.08,0:25:34.24,Default,,0,0,0,,{\i1}Kosmos on yksi kiinteä kokonaisuus.\NSe on älykäs, kuin muurahaiskeko, tai ihmiskeho.{\i0}
+Dialogue: 0,0:25:34.27,0:25:37.39,Default,,0,0,0,,{\i1}Tuhoamamme uhmasivat luonnon järjestystä.{\i0}
+Dialogue: 0,0:25:37.47,0:25:41.87,Default,,0,0,0,,{\i1}Me emme tehneet muuta kuin liikautimme\Njo olemassa olevia voimia.{\i0}
+Dialogue: 0,0:25:41.90,0:25:45.17,Default,,0,0,0,,{\i1}Ja tietäkää: Teissä kaikissa on paljon hyvyyttä.{\i0}
+Dialogue: 0,0:25:45.22,0:25:50.48,Default,,0,0,0,,{\i1}Kulkekaa polkua auttavaisuuteen,\Nymmärtämykseen, veljeyteen, –{\i0}
+Dialogue: 0,0:25:50.51,0:25:53.59,Default,,0,0,0,,{\i1}etsikää tyyneyden meren rantoja.{\i0}
+Dialogue: 0,0:25:53.74,0:25:57.98,Default,,0,0,0,,{\i1}Ja kun olette meren äärellä, \Nme kutsumme teidät joukkoomme.{\i0}
+Dialogue: 0,0:25:58.02,0:26:01.05,Default,,0,0,0,,{\i1}Jääkää hyvästi.{\i0}\N- Siis tapaamme teidät taas?
+Dialogue: 0,0:26:01.19,0:26:05.06,Default,,0,0,0,,{\i1}Niin. Kun vuosisadat ovat sopivat\Ntäydentymiseen.{\i0}
+Dialogue: 0,0:26:05.12,0:26:09.34,Default,,0,0,0,,Emmekö me sanoneetkin samoin silloin\Naikanaan niille luolaihmisille?
+Dialogue: 0,0:26:23.63,0:26:26.92,Default,,0,0,0,,Tekstitys: Liskomato
+Dialogue: 0,0:26:27.60,0:26:31.07,Default,,0,0,0,,Perustuu PAN Visionin 2000-luvun \N"Olipa kerran... avaruus" -suomidubbiin.
+Dialogue: 0,0:26:31.62,0:26:35.52,Default,,0,0,0,,Tämä on fanitekstitys, jolla ei ole tekemistä\Nsarjan alkuperäisten tekijöiden kanssa.
+Dialogue: 0,0:26:39.42,0:26:42.19,Default,,0,0,0,,Tekstitys tehty: 15. lokakuuta 2023
