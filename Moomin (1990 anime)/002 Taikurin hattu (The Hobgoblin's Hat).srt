@@ -1,735 +1,769 @@
 1
-00:01:35,000 --> 00:01:41,000
+00:00:13,102 --> 00:00:20,924
+The Hobgoblin's Hat
+
+2
+00:01:41,800 --> 00:01:47,800
 Snufkin prefers to live on his own.
 This year he has set up his tent next to the creek.
 
-2
-00:01:41,100 --> 00:01:46,500
+3
+00:01:47,900 --> 00:01:53,300
 He will stay there at peace with the world until winter.
 
-3
-00:01:47,500 --> 00:01:53,300
-MoominTroll sometimes feels lonely and enjoys the company of Snufkin.
-
 4
-00:01:53,400 --> 00:01:57,400
+00:01:54,162 --> 00:01:59,962
+Moomin sometimes feels lonely and enjoys the company of Snufkin.
+
+5
+00:01:59,993 --> 00:02:03,993
 Snufkin?
 - Snufkin!
 
-5
-00:01:57,500 --> 00:02:02,700
+6
+00:02:04,224 --> 00:02:09,424
 He's not here.
 - He has forgotten and left to wander.
 
-6
-00:02:03,800 --> 00:02:08,300
+7
+00:02:10,160 --> 00:02:14,660
 Why does he like to be alone?
 - I also like to be alone sometimes.
 
-7
-00:02:08,600 --> 00:02:13,200
+8
+00:02:15,248 --> 00:02:19,848
 Should we go our separate ways?
 - Rather tomorrow.
 
-8
-00:02:13,300 --> 00:02:19,100
+9
+00:02:20,079 --> 00:02:25,879
 We decided to go today.
 - Yes we did. You can't sneak out from a mutual decision.
 
-9
-00:02:19,200 --> 00:02:25,800
+10
+00:02:26,000 --> 00:02:32,600
 You decided, not me.
 - You were there also. You have to come and look for the seashells too.
 
-10
-00:02:026,000 --> 00:02:28,000
+11
+00:02:32,800 --> 00:02:34,800
 I'm already going!
 
-11
-00:02:34,000 --> 00:02:35,500
+12
+00:02:40,800 --> 00:02:42,300
 It's Sniff!
 
-12
-00:02:36,000 --> 00:02:40,000
+13
+00:02:42,800 --> 00:02:46,800
 Where are you going?
 - I envy Snufkin.
 
-13
-00:02:40,400 --> 00:02:43,000
+14
+00:02:46,959 --> 00:02:49,559
 Why?
 - Just because.
 
-14
-00:02:46,500 --> 00:02:49,000
-I wonder where he is...
-
 15
-00:02:51,000 --> 00:02:58,000
-Maybe we will find something as interesting as the hat.
-- Yea it was something...
+00:02:52,983 --> 00:02:55,483
+I wonder where he went...
 
 16
-00:02:58,100 --> 00:03:04,000
-Did you really throw it in the river? You shouldn't...
-- It seemed to be dangerous.
+00:02:57,800 --> 00:03:04,800
+Maybe we will find something as interesting as the hat.
+- Yeah it was something...
 
 17
-00:03:04,100 --> 00:03:09,500
+00:03:04,900 --> 00:03:10,800
+Did you really throw it in the river? You shouldn't have...
+- It seemed to be dangerous.
+
+18
+00:03:10,900 --> 00:03:16,300
 The hat transformed me into a tarsier.
 - And the eggshells into clouds.
 
-18
-00:03:09,600 --> 00:03:12,400
-Yea that was fun.
-
 19
-00:03:12,700 --> 00:03:15,400
-I'm going to see if I can find a shell with a pearl!
+00:03:16,400 --> 00:03:19,200
+Yeah that was fun.
 
 20
-00:03:41,700 --> 00:03:45,000
-MoominTroll! Wake up. Snork Maiden is in trouble!
+00:03:19,500 --> 00:03:22,200
+I'm going to see if I can find a shell with a pearl!
 
 21
-00:03:45,500 --> 00:03:53,000
-What? What's wrong?
-- Snork Maiden fell into Antlion's hole when we were playing tag. Come!
+00:03:48,218 --> 00:03:51,518
+Moomin! Wake up. Snorkmaiden is in trouble!
 
 22
-00:03:54,400 --> 00:03:59,500
+00:03:51,867 --> 00:03:59,367
+What? What's wrong?
+- Snorkmaiden fell into an antlion's hole when we were playing tag. Come!
+
+23
+00:04:01,200 --> 00:04:06,300
 Push a little more!
 - Give me your hand! Give me your hand!
 
-23
-00:04:02,500 --> 00:04:04,000
-Antlion!
-
 24
-00:04:04,300 --> 00:04:09,300
+00:04:08,812 --> 00:04:10,312
+Aagh! The antlion!
+
+25
+00:04:10,969 --> 00:04:15,873
 Are you trying to mess up my hole?
 - No, I'm just leaving...
 
-25
-00:04:09,500 --> 00:04:13,500
-Stop immediately! You will scare my prey.
-
 26
-00:04:19,500 --> 00:04:23,700
-Snork Maiden, is everything okay?
-- I just can't reach her.
+00:04:15,963 --> 00:04:20,300
+Stop that immediately! 
+You are scaring my prey away.
 
 27
-00:04:24,000 --> 00:04:28,100
-I might not be eating ants today.
-- MoominTroll help!
+00:04:26,300 --> 00:04:30,376
+Snorkmaiden, is everything okay?
+- I just can't reach her.
 
 28
-00:04:28,200 --> 00:04:31,500
+00:04:30,408 --> 00:04:34,900
+I might not be eating ants today.
+- Moomin, help!
+
+29
+00:04:35,000 --> 00:04:38,114
 Sniff, drop into the hole.
 - What? Me?
 
-29
-00:04:31,600 --> 00:04:37,600
-Don't be afraid. I'm here.
+30
+00:04:38,193 --> 00:04:44,118
+Don't be afraid. I'll protect you.
 - You're tall enough to do this. Go!
 
-30
-00:04:37,700 --> 00:04:39,400
+31
+00:04:44,156 --> 00:04:46,200
 I'm going to eat you all!
 
-31
-00:04:41,000 --> 00:04:45,000
+32
+00:04:47,800 --> 00:04:51,607
 Sniff, quick!
 - But I...
 -- Go now you fool!
 
-32
-00:04:46,500 --> 00:04:49,000
-Go yourself, fool.
-
 33
-00:04:49,100 --> 00:04:52,000
-Snork Maiden, grab his foot!
+00:04:51,678 --> 00:04:54,404
+You're the real fool here!
 
 34
-00:04:57,000 --> 00:04:59,000
-Help, it's my tail!
+00:04:55,508 --> 00:04:58,408
+Snorkmaiden, grab his foot!
 
 35
-00:04:59,100 --> 00:04:51,800
+00:05:02,982 --> 00:05:05,456
+Help, it's going to eat my tail!
+
+36
+00:05:05,570 --> 00:05:07,900
 Grab onto me.
 - Thank you!
 
-36
-00:04:51,900 --> 00:05:03,000
+37
+00:05:08,157 --> 00:05:10,411
 Are you ready?
 
-37
-00:05:06,000 --> 00:05:08,200
+38
+00:05:12,800 --> 00:05:15,000
 My tail hurts!
 
-38
-00:05:42,500 --> 00:05:45,500
+39
+00:05:49,080 --> 00:05:52,080
 I know a secret.
 - Tell me.
 
-39
-00:05:45,800 --> 00:05:50,500
-The Magician's hat has floated to a sandbank.
+40
+00:05:52,579 --> 00:05:57,155
+The magic hat has floated to a sandbank.
 - Really?!
 
-40
-00:05:50,500 --> 00:05:54,000
-There's weird things happening.
-- Oh no.
-
 41
-00:05:59,500 --> 00:06:06,500
-You should have thrown it elsewhere.
-- Yes. The creek was not a good place.
+00:05:57,176 --> 00:06:00,800
+There's weird things happening.
+- Oh?
 
 42
-00:06:16,500 --> 00:06:20,000
-It's stuck there in the tree.
+00:06:06,300 --> 00:06:13,300
+We maybe should have thrown it elsewhere.
+- Yes. The creek was not a good place.
 
 43
-00:06:20,100 --> 00:06:26,100
-I don't quite see but the water has turned red.
+00:06:23,300 --> 00:06:26,800
+It's stuck there in the tree.
 
 44
-00:06:26,200 --> 00:06:30,100
-I think the water has changed into something else.
+00:06:26,900 --> 00:06:32,783
+I don't quite see, but heavens,
+the water has turned red.
 
 45
-00:06:30,200 --> 00:06:34,100
+00:06:32,848 --> 00:06:36,900
+I guess the water in the hat has 
+changed into something else.
+
+46
+00:06:37,000 --> 00:06:40,900
 Let's go get the hat.
 - Hopefully the red colour goes away.
 
-46
-00:06:34,600 --> 00:06:37,500
-Are you going to be okay?
-
 47
-00:06:43,200 --> 00:06:45,700
-Did you find the hat?
-- Yes I did.
+00:06:41,248 --> 00:06:44,148
+Are you going to be okay?
+- Yeah, yeah...
 
 48
-00:07:06,500 --> 00:07:09,000
-Raspberry juice!
+00:06:49,835 --> 00:06:52,335
+Did you find the hat?
+- Yes, I did.
 
 49
-00:07:10,500 --> 00:07:12,700
-What are we going to do with the hat?
+00:07:13,300 --> 00:07:15,800
+Raspberry juice!
 
 50
-00:07:13,000 --> 00:07:17,500
-We cannot just leave it. You don't know who will crawl into it.
+00:07:17,190 --> 00:07:19,390
+What are we going to do with the hat?
 
 51
-00:07:17,600 --> 00:07:21,900
-But we can drink raspberry juice whenever we pour water into the hat.
+00:07:19,566 --> 00:07:24,300
+We cannot just leave it. You don't know who will crawl into it.
 
 52
-00:07:22,000 --> 00:07:28,000
-Maybe the water turned into raspberry juice because it was from this river.
+00:07:24,400 --> 00:07:28,335
+But we can drink raspberry juice whenever we pour water into the hat.
 
 53
-00:07:28,800 --> 00:07:31,000
-We should test it.
+00:07:28,449 --> 00:07:34,800
+It could be the water turned into raspberry 
+juice because it was from this river.
 
 54
-00:07:47,000 --> 00:07:53,300
-MoominTroll, you look tired.
-- I woke up and couldn't get back to sleep.
+00:07:35,414 --> 00:07:37,614
+We should do an experiment.
 
 55
-00:07:54,800 --> 00:07:58,400
+00:07:53,800 --> 00:08:00,100
+Moomin, you look tired.
+- I woke up and couldn't get back to sleep.
+
+56
+00:08:01,359 --> 00:08:05,200
 Nonsense!
 - What do you mean?
 
-56
-00:07:58,500 --> 00:08:05,000
+57
+00:08:05,300 --> 00:08:11,800
 I know what you were doing. I was up too. You were with Snufkin.
 
-57
-00:08:05,500 --> 00:08:11,000
+58
+00:08:12,135 --> 00:08:17,800
 You have been dreaming. I'm busy. Thanks for breakfast.
 
-58
-00:08:12,000 --> 00:08:18,500
-I know what you did. I know!
-- It's boring listening to someone explain their dreams.
-
 59
-00:08:18,700 --> 00:08:24,000
-What's going on?
-- It's nothing, MoominPappa.
+00:08:18,683 --> 00:08:21,356
+I know what you did. I know!
 
 60
-00:08:26,500 --> 00:08:29,000
-Oh he left again...
+00:08:21,435 --> 00:08:25,300
+It's boring listening to someone explain their dreams.
 
 61
-00:08:36,750 --> 00:08:40,500
-You don't keep a secret from Little My!
+00:08:25,321 --> 00:08:30,800
+What's going on?
+- It's nothing, Moominpappa.
 
 62
-00:08:46,000 --> 00:08:48,500
-Snufkin!
+00:08:33,300 --> 00:08:35,800
+Oh, he left again...
 
 63
-00:08:52,500 --> 00:08:54,300
-I know who the hat belongs to.
+00:08:43,495 --> 00:08:47,245
+You don't keep a secret from Little My!
 
 64
-00:08:54,500 --> 00:08:56,600
-Who?
-- The Magician.
+00:08:52,800 --> 00:08:55,300
+Snufkin!
 
 65
-00:08:56,700 --> 00:09:02,200
-The Magician?!
-- I just saw Hemulen and he told me he saw The Magician.
+00:08:59,086 --> 00:09:00,886
+I know who the hat belongs to.
 
 66
-00:09:02,300 --> 00:09:06,800
-I had a dream about a flying witch... 
-- On the back of a black panther?
+00:09:01,011 --> 00:09:03,111
+Who?
+- The Hobgoblin.
 
 67
-00:09:07,000 --> 00:09:15,500
-The only thing he cares about are rubies. He searches the world for them atop his black panther.
+00:09:03,273 --> 00:09:08,773
+The Hobgoblin?!
+- I just saw Hemulen and he told me he saw the Hobgoblin.
 
 68
-00:09:19,400 --> 00:09:25,700
-And when he lost his hat...
-- He must have been in Moomin Valley searching for rubies.
+00:09:08,955 --> 00:09:13,455
+I had a dream about a flying witch...
+- On the back of a black panther?
 
 69
-00:09:25,800 --> 00:09:29,400
-I wonder if The Magician has more hats.
-- I don't know.
+00:09:13,703 --> 00:09:22,203
+The only thing he cares about are rubies. He searches the world for them atop his black panther.
 
 70
-00:09:29,600 --> 00:09:35,700
+00:09:26,035 --> 00:09:32,335
+And when he lost his hat...
+- He must have been in Moominvalley searching for rubies.
+
+71
+00:09:32,359 --> 00:09:35,959
+I wonder if the Hobgoblin has more hats.
+- I don't know.
+
+72
+00:09:36,193 --> 00:09:42,293
 He might not know where he has lost his hat.
 - It must be so.
 
-71
-00:09:36,800 --> 00:09:42,600
+73
+00:09:43,325 --> 00:09:49,125
 I want to try one thing with the hat.
 - What thing? Tell me.
 
-72
-00:09:47,000 --> 00:9:56,000
-Antlion's aren't worth their reputation.
+74
+00:09:53,800 --> 00:10:02,800
+Antlions aren't worth their reputation.
 - It takes hours before they bury themselves into the sand.
 
-73
-00:09:56,600 --> 00:10:00,500
-It takes only an hour.
-- You're lying now...
-
-74
-00:10:00,600 --> 00:010:03,700
-One hour is a long time to bury yourself in the sand.
-
 75
-00:10:04,000 --> 00:10:06,500
-Are you talking about me?
+00:10:03,035 --> 00:10:07,073
+It takes only an hour.
+- Surely you jest...
 
 76
-00:10:07,500 --> 00:10:11,000
-We are talking about how fast you can bury yourself into the sand.
+00:10:07,207 --> 00:10:10,500
+One hour is a long time to bury oneself in the sand.
 
 77
-00:10:11,100 --> 00:10:14,400
-Faster than you can imagine.
+00:10:10,800 --> 00:10:13,300
+Are you talking about me?
 
 78
-00:10:15,000 --> 00:10:19,500
-MoominTroll said you can do it in an hour but I don't believe it.
+00:10:14,107 --> 00:10:17,607
+We are talking about how fast you can bury yourself into the sand.
 
 79
-00:10:20,800 --> 00:10:24,800
-Snufkin says that you need hours to bury yourself.
+00:10:17,900 --> 00:10:21,200
+Faster than you can imagine.
 
 80
-00:10:25,400 --> 00:10:28,000
-I can show you!
+00:10:21,373 --> 00:10:25,873
+Moomin said you can do it in an hour but I don't believe it.
 
 81
-00:10:28,500 --> 00:10:36,500
-Quite fast. Can't say otherwise.
-- Yea that was quick, but she already has a hole dug in the sand.
+00:10:27,235 --> 00:10:31,235
+Snufkin says that you need hours to bury yourself.
 
 82
-00:10:38,500 --> 00:10:41,000
-No there's not!
-- Oh yea?
+00:10:32,200 --> 00:10:34,800
+I can show you!
 
 83
-00:10:41,300 --> 00:10:46,000
-I can dig myself anywhere. Anywhere!
+00:10:35,141 --> 00:10:43,141
+Quite fast. Can't say otherwise.
+- Yeah that was quick, but he already has a hole dug in the sand.
 
 84
-00:10:49,000 --> 00:10:53,000
+00:10:44,681 --> 00:10:47,181
+No there's not!
+- Oh yeah?
+
+85
+00:10:48,038 --> 00:10:52,738
+I can dig myself anywhere. <i>Anywhere!</i>
+
+86
+00:10:55,800 --> 00:10:59,800
 I think this is a good place.
 - I think so too. Here, under this rock...
 
-85
-00:10:54,000 --> 00:10:58,000
+87
+00:11:00,683 --> 00:11:04,683
 Hah! Show me the place!
 - Dig here.
 
-86
-00:10:59,300 --> 00:11:03,200
+88
+00:11:05,515 --> 00:11:11,010
 Exactly here...
 - Time me.
 
-87
-00:11:07,500 --> 00:11:09,700
+89
+00:11:14,300 --> 00:11:16,500
 Ahoy! A second and a half!
 
-88
-00:11:10,100 --> 00:11:13,700
+90
+00:11:16,900 --> 00:11:20,314
 That's something!
-- Yes it is.
+- Truly it is.
 
-89
-00:11:13,800 --> 00:11:17,500
+91
+00:11:20,352 --> 00:11:24,052
 I'll sit on top just in case.
 - Good. Try now to escape...
 
-90
-00:11:32,000 --> 00:11:36,400
+92
+00:11:38,800 --> 00:11:43,200
 So you caught the Antlion?
 - Little My!
 
-91
-00:11:36,500 --> 00:11:39,800
+93
+00:11:43,300 --> 00:11:46,600
 I know what you're doing...
 - Did you follow us last night?
 
-92
-00:11:39,900 --> 00:11:42,700
+94
+00:11:46,700 --> 00:11:49,500
 Of course.
 - Have you told the others?
 
-93
-00:11:42,800 --> 00:11:46,000
+95
+00:11:49,600 --> 00:11:52,800
 Fool! But wake me up next time.
 
-94
-00:11:46,800 --> 00:11:49,800
+96
+00:11:53,600 --> 00:11:56,600
 Or otherwise you will tattle? Is that what you mean?
 
-95
-00:11:50,800 --> 00:11:55,400
+97
+00:11:57,490 --> 00:12:02,090
 You'll wake me up because I'm nice.
 - Ah, that's another thing...
 
-96
-00:11:58,100 --> 00:12:01,000
+98
+00:12:04,900 --> 00:12:07,800
 Look! Water!
 
-97
-00:12:07,000 --> 00:12:15,600
+99
+00:12:13,909 --> 00:12:22,509
 I can't see the hat.
 - Well, no indeed. Where did you last use it?
 
-98
-00:12:16,400 --> 00:12:21,400
-What a lot of water...
-- I think the sand has turned into water.
-
-99
-00:12:21,600 --> 00:12:26,000
-I think the Antlion has turned into something.
-- I think so too.
-
 100
-00:12:26,800 --> 00:12:29,000
-I've sat here long enough. I'll jump off!
+00:12:23,048 --> 00:12:28,048
+What a lot of water...
+- I believe the sand has turned into water.
 
 101
-00:12:31,500 --> 00:12:34,700
-I think I can remove the rock myself.
+00:12:28,400 --> 00:12:32,800
+I feel the Antlion has turned into something by now.
+- I think so too.
 
 102
-00:12:34,800 --> 00:12:38,500
+00:12:33,455 --> 00:12:35,655
+I've sat here long enough. I'll jump off!
+
+103
+00:12:38,300 --> 00:12:41,500
+Can he not lift the rock by himself?
+
+104
+00:12:41,600 --> 00:12:45,300
 Do we have to help him to get out?
 - This is horrifying!
 
-103
-00:12:38,800 --> 00:12:40,500
+105
+00:12:45,517 --> 00:12:47,217
 Well, let's get it done.
 
-104
-00:12:43,500 --> 00:12:47,400
-What has happened to her?
+106
+00:12:50,300 --> 00:12:54,200
+What has happened to him?
 - Let's turn the hat over.
 
-105
-00:12:47,400 --> 00:12:49,100
-The spring of life!
-
-106
-00:12:54,000 --> 00:12:56,000
-Mother!
-
 107
-00:13:10,000 --> 00:13:12,000
-Hedgehog.
+00:12:54,200 --> 00:12:55,900
+Oh spring of life!
 
 108
-00:13:46,000 --> 00:13:48,000
-MoominTroll.
+00:13:00,800 --> 00:13:02,800
+Mommy!
 
 109
-00:13:52,800 --> 00:13:55,100
+00:13:17,150 --> 00:13:19,150
+A hedgehog!
+
+110
+00:13:52,800 --> 00:13:54,800
+Moomin.
+
+111
+00:13:59,600 --> 00:14:01,900
 Don't push me.
 - Be quiet!
 
-110
-00:14:21,000 --> 00:14:26,700
-I just saw a magician.
-- It must have been him.
+112
+00:14:28,267 --> 00:14:33,500
+I just saw the Hobgoblin.
+- What?
+– It must have been him.
 
-111
-00:14:26,800 --> 00:14:31,400
+113
+00:14:33,600 --> 00:14:38,200
 Was he looking for his hat?
 - I'm afraid so. Did you hide it well?
 
-112
-00:14:31,600 --> 00:14:35,400
+114
+00:14:38,400 --> 00:14:42,200
 In the basement.
 - Is it a safe hiding place?
 
-113
-00:14:36,600 --> 00:14:41,000
+115
+00:14:43,400 --> 00:14:47,800
 Only Little My and I know where the hat is.
 
-114
-00:14:49,500 --> 00:14:51,800
+116
+00:14:56,300 --> 00:14:58,600
 A piece of string.
 
-115
-00:14:53,700 --> 00:14:58,000
+117
+00:15:00,898 --> 00:15:05,198
 That could turn into spaghetti.
 
-116
-00:15:12,700 --> 00:15:14,700
-It didn't turn into spaghetti.
-
-117
-00:15:19,700 --> 00:15:26,000
-MoominMamma! MoominMamma! You should know one thing.
-
 118
-00:15:26,200 --> 00:15:29,200
+00:15:19,396 --> 00:15:21,836
+It didn't quite turn into spaghetti.
+
+119
+00:15:26,829 --> 00:15:32,800
+Moominmamma! Moominmamma! You should know one thing.
+
+120
+00:15:33,000 --> 00:15:36,000
 What thing?
 - There's something going on in the house.
 
-119
-00:15:29,800 --> 00:15:33,000
+121
+00:15:36,600 --> 00:15:39,800
 In our house?
 - There's a tree growing in the basement!
 
-120
-00:15:33,300 --> 00:15:35,700
+122
+00:15:40,100 --> 00:15:42,500
 Well that's lovely.
 
-121
-00:15:38,000 --> 00:15:45,000
+123
+00:15:44,800 --> 00:15:51,800
 What on earth have you done?
-- I just put a piece of string into The Magician's hat...
+- I just put a piece of string into the magic hat...
 
-122
-00:15:45,300 --> 00:15:49,200
+124
+00:15:52,100 --> 00:15:56,000
 But we threw the hat away.
 - We took it back and put it in the basement.
 
-123
-00:15:49,700 --> 00:15:55,500
-Who is "us"?
-- Me and MoominTroll... It sure is growing beautifully.
-
-124
-00:15:56,000 --> 00:16:00,400
-We have to tell MoominPappa before it's too late.
-
 125
-00:16:04,000 --> 00:16:06,900
-Come in. The door isn't locked.
+00:15:56,500 --> 00:16:02,300
+Who is "us"?
+- Me and Moomin... It sure is growing beautifully.
 
 126
-00:16:10,400 --> 00:16:16,900
-Don't worry, just keep on growing. Who would have imagined I was such a green thumb.
+00:16:02,800 --> 00:16:07,200
+We have to tell Moominpappa before it's too late.
 
 127
-00:16:21,600 --> 00:16:25,000
-Tell me when you need water. And grow fruit soon!
+00:16:10,800 --> 00:16:13,700
+Come in. The door isn't locked.
 
 128
-00:16:29,000 --> 00:16:31,900
+00:16:17,200 --> 00:16:23,700
+Don't worry, just keep on growing. Who would have imagined I was such a green thumb.
+
+129
+00:16:28,400 --> 00:16:31,800
+Tell me when you need water. 
+And pray grow fruit soon!
+
+130
+00:16:35,800 --> 00:16:38,700
 Come in.
 - Sorry to disturb you.
 
-129
-00:16:32,000 --> 00:16:36,300
+131
+00:16:38,800 --> 00:16:43,100
 What's wrong?
 - Bad news.
 
-130
-00:16:36,500 --> 00:16:45,900
+132
+00:16:43,300 --> 00:16:52,700
 Oh, bad news?
 - You should come downstairs to see it for yourself before it's too late.
 
-131
-00:16:46,000 --> 00:16:53,000
-Too late? Sounds threatening, but don't worry I'll take care of you.
-
-132
-00:16:54,000 --> 00:16:56,000
-Come MoominMamma.
-
 133
-00:16:57,800 --> 00:17:04,000
+00:16:52,800 --> 00:16:59,800
+Too late? Sounds threatening, but don't worry. I'll take care of you.
+
+134
+00:17:00,800 --> 00:17:02,800
+Come Moominmamma.
+
+135
+00:17:04,517 --> 00:17:10,717
 Leave my husband's writing desk alone!
 I'm coming, my dear!
 
-134
-00:17:06,400 --> 00:17:11,400
+136
+00:17:13,351 --> 00:17:18,351
 Could you bring me the saw? This is a catastrophe!
 
-135
-00:17:12,000 --> 00:17:18,000
+137
+00:17:18,800 --> 00:17:24,800
 Unfortunately the saw is in the basement and it is not possible to go there.
 
-136
-00:17:18,700 --> 00:17:24,400
-Back to the nature then. I'll break the vines with my hands!
-
-137
-00:17:40,500 --> 00:17:45,000
-Oh, Moomin House!
-- Come Snork Maiden, this is fun!
-
 138
-00:17:45,100 --> 00:17:50,400
+00:17:25,500 --> 00:17:31,200
+Back to the nature then. I'll break the vines with my own hands!
+
+139
+00:17:46,860 --> 00:17:51,800
+Oh, the Moominhouse!
+- Come Snorkmaiden, this is fun!
+
+140
+00:17:51,900 --> 00:17:57,200
 But what has happened?
 - I have been gardening.
 
-139
-00:17:58,300 --> 00:18:03,400
-Catastrophe's shouldn't last this long. I want to have breakfast!
-
-140
-00:18:03,400 --> 00:18:07,800
-There's a bright side: We don't need any more firewood.
-
 141
-00:18:07,900 --> 00:18:12,700
-You will learn not to take over the Moomin House just like this...
+00:18:04,893 --> 00:18:09,993
+Catastrophes shouldn't be lasting this long. I want to have breakfast!
 
 142
-00:18:17,400 --> 00:18:28,000
-MoominPappa! MoominPappa! Look! Flowers! And fruits!
+00:18:10,124 --> 00:18:14,524
+There's a bright side, too: 
+We don't need any more firewood.
 
 143
-00:18:31,300 --> 00:18:34,300
-MoominPappa, try these...
+00:18:14,700 --> 00:18:19,500
+You will learn not to take over the Moominhouse just like this...
 
 144
-00:18:40,500 --> 00:18:44,900
+00:18:24,083 --> 00:18:28,130
+Moominpappa! Moominpappa!
+Look! Flowers!
+
+145
+00:18:31,412 --> 00:18:33,858
+Ooh! And fruits!
+
+146
+00:18:37,990 --> 00:18:41,100
+Moominpappa, try these...
+
+147
+00:18:47,300 --> 00:18:51,700
 Horrible!
 - Little My has definitely put something into the hat.
 
-145
-00:18:51,000 --> 00:18:53,000
-MoominTroll, where are you?
+148
+00:18:57,800 --> 00:18:59,800
+Moomin, where are you?
 
-146
-00:18:54,700 --> 00:18:59,800
-Snork Maiden.
-- Oh, MoominTroll, I was afraid you were inside.
+149
+00:19:01,500 --> 00:19:06,600
+Snorkmaiden.
+- Oh, Moomin, I was afraid you were inside.
 
-147
-00:19:00,600 --> 00:19:06,000
-Father! Mother! Little My!
+150
+00:19:07,400 --> 00:19:12,800
+Pappa! Mamma! Little My!
 - We have to get saws and axes.
 
-148
-00:19:06,200 --> 00:19:13,300
+151
+00:19:13,000 --> 00:19:20,100
 Saws and axes are in the basement and we cannot go there.
 - I will run for help.
 
-149
-00:19:13,700 --> 00:19:16,000
+152
+00:19:20,500 --> 00:19:22,800
 There's no need.
 
-150
-00:19:22,000 --> 00:19:27,600
-Are you The Magician?
+153
+00:19:28,800 --> 00:19:34,400
+Are you the Hobgoblin?
 - Yes. I notice that you have found my hat.
 
-151
-00:19:27,800 --> 00:19:35,700
+154
+00:19:34,600 --> 00:19:42,500
 It was on the top of a mountain.
 - That's weird. I thank that the tree is growing well.
 
-152
-00:19:39,500 --> 00:19:42,000
-You shall fade away now!
+155
+00:19:46,114 --> 00:19:48,421
+But to wither you must!
 
-153
-00:20:11,000 --> 00:20:17,000
-You have quite a hat.
+156
+00:20:06,026 --> 00:20:07,731
+Help!
+
+157
+00:20:17,800 --> 00:20:23,800
+Mister Hobgoblin, you have quite the hat.
 - Yes, it is. I apologise.
 
-154
-00:20:17,100 --> 00:20:21,100
+158
+00:20:23,900 --> 00:20:27,900
 We are thankful that you saved us.
 
-155
-00:20:21,200 --> 00:20:32,000
-That's nice of you to say.
+159
+00:20:27,986 --> 00:20:30,818
+Lovely of you to say that, missus.
+
+160
+00:20:30,945 --> 00:20:39,033
 Have you happened to see any unusually large rubies here?
 The hat being here seems to be an omen.
 
-156
-00:20:33,000 --> 00:20:38,500
+161
+00:20:39,800 --> 00:20:45,300
 Here you go. It was a present from my husband.
 
-157
-00:20:40,000 --> 00:20:46,800
-It's very pretty, but it's not the king ruby I am looking for.
-
-158
-00:20:46,900 --> 00:20:56,000
-King ruby?
-- I've been looking for it for hundreds of years but I cannot find it. I am obsessed with it.
-
-159
-00:20:56,200 --> 00:21:03,000
-We will light a signal fire if we find it.
-- That is very nice of you. I think we will see each other again.
-
-160
-00:21:15,000 --> 00:21:18,000
-He wasn't that bad.
-
-161
-00:21:21,000 --> 00:21:28,200
-Let's start to pile the firewood.
-- Understood!
-
 162
-00:21:41,300 --> 00:21:44,700
-And so The Magician's hat disappeared from Moomin Valley.
+00:20:46,800 --> 00:20:53,455
+It is very pretty, but 'tis not the King's Ruby I am looking for.
 
 163
-00:21:45,200 --> 00:21:53,000
-MoominTroll's parents were happy about it, but MoominTroll missed the unlimited raspberry juice.
+00:20:53,500 --> 00:20:55,497
+The King's Ruby?
+
+164
+00:20:55,548 --> 00:21:02,800
+I've been looking for it for hundreds of years. It haunts me, yet I can never find it.
+
+165
+00:21:02,910 --> 00:21:05,614
+We will light a signal fire if we see it.
+
+166
+00:21:05,638 --> 00:21:09,800
+That is very kind of you. I feel we will see each other again.
+
+167
+00:21:21,731 --> 00:21:24,731
+He wasn't that bad.
+
+168
+00:21:27,476 --> 00:21:34,676
+Hey! Let's start to pile the firewood.
+- Understood!
+
+169
+00:21:48,100 --> 00:21:51,500
+And so the Hobgoblin's hat disappeared from Moominvalley.
+
+170
+00:21:52,000 --> 00:21:59,800
+Moomin's parents were happy about it, but Moomin missed the unlimited raspberry juice.
+
