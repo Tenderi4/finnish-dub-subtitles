@@ -1,613 +1,672 @@
 1
-00:01:33,800 --> 00:01:37,800
-Letters are nice to receive. At least every now and then.
+00:00:14,477 --> 00:00:21,274
+Tiny Guests
 
 2
-00:01:38,500 --> 00:01:45,900
-Letters are rare in Moomin Valley, but they have post boxes and even a postman.
+00:01:39,780 --> 00:01:43,780
+<i>Letters are nice to receive. At least every now and then.</i>
 
 3
-00:01:58,900 --> 00:02:01,500
-Did you call for me?
+00:01:44,480 --> 00:01:51,880
+<i>Letters are rare in Moominvalley, but they do have mailboxes and even a mailman.</i>
 
 4
-00:02:06,500 --> 00:02:09,900
+00:02:04,880 --> 00:02:07,480
+Did you call for me?
+
+5
+00:02:12,480 --> 00:02:15,880
 There's a letter for you.
 - Fall in! Fall in!
 
-5
-00:02:11,700 --> 00:02:18,600
+6
+00:02:17,680 --> 00:02:24,580
 Now he's coming. Fall in! Fall in!... It worked!
 
-6
-00:02:19,000 --> 00:02:22,800
+7
+00:02:24,980 --> 00:02:28,780
 Did you dig that hole?
 - Yes! And it worked!
 
-7
-00:02:24,000 --> 00:02:26,800
+8
+00:02:29,980 --> 00:02:32,780
 Who did this trick?!
 
-8
-00:02:28,000 --> 00:02:32,000
-Are you hurt?
-- Did you dig this hole?!
-
 9
-00:02:32,300 --> 00:02:34,700
+00:02:33,980 --> 00:02:37,980
+Are you hurt?
+- Did you rascal dig this hole?!
+
+10
+00:02:38,280 --> 00:02:40,680
 Of course not.
 - Then who?
 
-10
-00:02:43,500 --> 00:02:49,000
-You little!...
-- Mr. Postman, can I get the letter please?
-
 11
-00:02:49,000 --> 00:02:51,800
-Stop! You annoying bully!
+00:02:49,480 --> 00:02:54,980
+You little!...
+- Mr. Mailman, can I get the letter please?
 
 12
-00:03:09,800 --> 00:03:13,600
-Mother! A letter came.
-- My dear! A letter?
+00:02:54,980 --> 00:02:57,780
+Stop! You pest!
 
 13
-00:03:13,900 --> 00:03:15,500
-From Mymble.
+00:03:15,780 --> 00:03:19,580
+Mamma! A letter came.
+- My dear! A letter?
 
 14
-00:03:18,600 --> 00:03:22,000
+00:03:19,880 --> 00:03:21,480
+From Mymble.
+
+15
+00:03:24,580 --> 00:03:27,980
 Where's My?
 - She is running around somewhere.
 
-15
-00:03:22,800 --> 00:03:28,300
+16
+00:03:28,780 --> 00:03:34,280
 Tell me about the letter. It's from my sister Mymble, right?
 - I don't know.
 
-16
-00:03:28,600 --> 00:03:40,000
-She went to have a vacation from me, but I guess now she is coming back.
-- No she's not if she has any sense. I fell into the hole for the third time.
-
 17
-00:03:40,700 --> 00:03:49,300
-I know. But the first two times I didn't see.
-- You are an annoying bully!
+00:03:34,394 --> 00:03:39,883
+She went to have a vacation from me, but I guess now she is coming back.
 
 18
-00:03:49,800 --> 00:03:53,100
+00:03:39,955 --> 00:03:45,980
+No she's not if she has any sense. I fell into the hole for the third time.
+
+19
+00:03:46,680 --> 00:03:55,280
+I know. But the first two times I didn't see.
+- You are a real menace! A terrible brat!
+
+20
+00:03:55,780 --> 00:03:59,080
 I almost fell!
 - Good.
 
-19
-00:03:56,200 --> 00:04:00,000
+21
+00:04:02,180 --> 00:04:05,980
 You awful child! Nothing good will happen to you!
 
-20
-00:04:02,200 --> 00:04:08,700
+22
+00:04:08,180 --> 00:04:14,680
 Mymble is coming back. She feels better now.
 - Terrific.
 
-21
-00:04:09,000 --> 00:04:16,500
+23
+00:04:14,980 --> 00:04:22,480
 We should go to clean Mymble's house.
 - Does Little My know that her sister is coming back?
 
-22
-00:04:17,000 --> 00:04:24,100
-No. I think the postman is still chasing her.
-- Nevermind telling me why.
-
-23
-00:04:26,500 --> 00:04:33,000
-MoominMamma, is the letter from Mymble? What is she writing?
-
 24
-00:04:37,400 --> 00:04:41,600
-After a few days Mymble got back to Moomin Valley.
+00:04:22,980 --> 00:04:30,080
+No. I think the mailman is still chasing her.
+- Don't bother telling me why.
 
 25
-00:04:43,600 --> 00:04:48,000
-Mymble is much bigger and calmer than My.
+00:04:32,480 --> 00:04:38,980
+Moominmamma, is the letter from Mymble? What is she writing?
 
 26
-00:04:51,100 --> 00:04:53,000
-There is Moomin Valley.
+00:04:43,380 --> 00:04:47,580
+<i>After a few days Mymble got back to Moominvalley.</i>
 
 27
-00:04:55,500 --> 00:04:59,300
+00:04:49,580 --> 00:04:53,980
+<i>Mymble is much bigger and calmer than My.</i>
+
+28
+00:04:57,080 --> 00:04:58,980
+There is the Moominvalley.
+
+29
+00:05:01,480 --> 00:05:05,280
 Is it full of evil creatures?
 - Not that I know of.
 
-28
-00:05:01,200 --> 00:05:06,100
-Look there is smoke. Smoke means food.
-- That is Moomin House.
-
-29
-00:05:12,500 --> 00:05:18,000
-Are you on your way to Moomin House too?
-- Yes, that's what we thought.
-
 30
-00:05:18,800 --> 00:05:23,000
-Well that's a coincidence. I'm going there too.
+00:05:07,180 --> 00:05:12,080
+Look there is smoke. Smoke means food.
+- That is the Moominhouse.
 
 31
-00:05:24,000 --> 00:05:30,700
+00:05:18,370 --> 00:05:23,870
+Are you on your way to the Moominhouse too?
+- Yes, that's what we were thinking of.
+
+32
+00:05:24,601 --> 00:05:28,801
+Well that's a coincidence. I'm going there too.
+
+33
+00:05:29,636 --> 00:05:36,336
 Your suitcase looks heavy. Do you want me to help carry it?
 - No! Never!
 
-32
-00:05:31,200 --> 00:05:35,000
-Well, okay then.
-- What kind of people live in Moomin House?
-
-33
-00:05:35,300 --> 00:05:38,900
-Do you plan to stay overnight?
-- If they are nice. 
-
 34
-00:05:39,000 --> 00:05:44,500
-They are very nice. My little sister lives with them.
+00:05:36,946 --> 00:05:40,746
+Well, okay then.
+- What kind of people live in the Moominhouse?
 
 35
-00:05:49,800 --> 00:05:53,200
+00:05:41,218 --> 00:05:44,818
+Do you plan to stay overnight?
+- If they are nice.
+
+36
+00:05:44,980 --> 00:05:50,480
+They are very nice. My little sister lives with them.
+
+37
+00:05:55,780 --> 00:05:59,180
 What's wrong?
 - You go ahead.
 
-36
-00:05:54,000 --> 00:05:55,900
-Fine.
+38
+00:05:59,883 --> 00:06:01,783
+Alright.
 
-37
-00:06:10,300 --> 00:06:16,200
+39
+00:06:09,701 --> 00:06:11,268
+Mymble!
+
+40
+00:06:16,176 --> 00:06:22,076
 How are you?
 - I'm fine. Have you rested up? Come! Everybody is waiting for you!
 
-38
-00:06:20,500 --> 00:06:25,500
-By the way, there are two little strangers coming here.
+41
+00:06:26,198 --> 00:06:31,198
+By the way, there are two small strangers on their way here.
 - Here?
 
-39
-00:06:25,800 --> 00:06:38,500
-Yes. They are about My's size and carrying a large suitcase.
-- I'll make really small beds for them.
+42
+00:06:31,690 --> 00:06:40,469
+Yes. They are about My's size. Very 
+queer, and they carry a large suitcase.
 
-40
-00:06:38,900 --> 00:06:44,600
+43
+00:06:41,015 --> 00:06:44,480
+I'll make a small double bed for them.
+
+44
+00:06:44,653 --> 00:06:50,353
 Well thanks for the coffee. Come, My, let's go home.
 - Not yet...
 
-41
-00:06:45,000 --> 00:06:55,000
-We have to go and clean the house. The rooms have to be aired out.
-- I wiped the floors yesterday and left the windows open.
-
-42
-00:06:56,000 --> 00:07:10,000
-It must have been easy when you have been asleep most of the time with My.
-- I haven't had a chance to bother anybody. Haven't I, MoominTroll?
-
-43
-00:07:17,500 --> 00:07:21,700
-Uhh huh.
-- Dad, what does "uhh huh" mean?
-
-44
-00:07:21,800 --> 00:07:27,000
-That finally I can hear my thoughts again.
-- When My is gone.
-
 45
-00:07:34,000 --> 00:07:38,000
-Go on, knock on the door, Thingumy.
-- What if somebody comes and starts to yell?
+00:06:50,973 --> 00:06:55,416
+We have to go and clean the house. The rooms have to be aired out.
 
 46
-00:07:39,000 --> 00:07:43,500
-Maybe they won't open it at all. Go now.
+00:06:55,495 --> 00:07:00,973
+I wiped the floors yesterday and left all the windows open.
 
 47
-00:07:54,500 --> 00:07:57,700
-Knock.
-- Excuse me?
+00:07:02,220 --> 00:07:09,314
+Thank you. It must've been a relief that you've
+hibernated most of the time My has been here.
 
 48
-00:08:09,500 --> 00:08:14,000
-What got into them? Don't forget your suitcase.
+00:07:09,434 --> 00:07:15,980
+I haven't had a chance to bother anybody yet. Haven't I, Moomin?
 
 49
-00:08:14,500 --> 00:08:25,000
-What should we do? What what what?
-- I won't bite. I'm a local policeman and have served in Moomin Valley for ages.
+00:07:19,694 --> 00:07:21,089
+Bye bye!
 
 50
-00:08:25,900 --> 00:08:34,000
-A policeman! We're not thieves! We're not thieves!
+00:07:23,480 --> 00:07:27,680
+I see.
+- Pappa, what does that "I see" mean?
 
 51
-00:08:34,500 --> 00:08:40,500
+00:07:27,780 --> 00:07:32,980
+That finally I can hear my thoughts again.
+- As My is gone.
+
+52
+00:07:39,980 --> 00:07:43,980
+Go on, knock on the door, Thingumy.
+- What if somebody comes and starts to scream?
+
+53
+00:07:44,980 --> 00:07:49,480
+Maybe they won't open it at all. Go now. Come on.
+
+54
+00:08:00,480 --> 00:08:03,680
+Knock!
+- Pardon me.
+
+55
+00:08:14,428 --> 00:08:19,980
+Oh dear, what got into you two? 
+Don't forget your suitcase.
+
+56
+00:08:20,480 --> 00:08:30,980
+What should we do? What what what?
+- I won't bite. I'm a local policeman and have served in Moominvalley for ages.
+
+57
+00:08:31,880 --> 00:08:39,980
+A policeman! We're not thieves! We're not thieves!
+
+58
+00:08:40,480 --> 00:08:46,480
 Has somebody accused you to be?
 - Hasn't anyone? Didn't you come to arrest us?
 
-52
-00:08:41,200 --> 00:08:47,000
+59
+00:08:47,180 --> 00:08:52,980
 Of course not. I'm going to greet the Moomins.
 
-53
-00:08:48,800 --> 00:08:57,000
+60
+00:08:54,491 --> 00:09:02,691
 This suitcase is ours.
 - Has anybody claimed otherwise? Take it.
 
-54
-00:09:01,000 --> 00:09:05,000
+61
+00:09:06,980 --> 00:09:10,980
 Ah, you are finally here.
 
-55
-00:09:06,000 --> 00:09:17,000
+62
+00:09:11,980 --> 00:09:22,980
 Are they your guests?
 - I guess so. And they have a suitcase so I suppose they are staying a while. Fun!
 
-56
-00:09:17,500 --> 00:09:23,000
+63
+00:09:23,480 --> 00:09:28,547
 Is that okay for you?
-- Of course. I am MoominMamma.
+- Of course. I am Moominmamma.
 
-57
-00:09:23,200 --> 00:09:30,800
+64
+00:09:28,609 --> 00:09:36,573
 I am Thingumy and this is Bob.
 - Welcome. Step in and be at home.
 
-58
-00:09:31,200 --> 00:09:39,000
-I think we can stay... Let's hide the suitcase.
+65
+00:09:36,595 --> 00:09:38,435
+I think we can stay...
 
-59
-00:09:40,800 --> 00:09:44,500
-They really are weird.
+66
+00:09:42,205 --> 00:09:44,663
+Let's hide the suitcase.
+
+67
+00:09:46,546 --> 00:09:50,480
+They really are strange.
 - Yes they are.
 
-60
-00:09:44,800 --> 00:09:51,900
+68
+00:09:50,518 --> 00:09:57,618
 How can I help you today?
 - Um, I heard Mymble is back...
 
-61
-00:09:52,000 --> 00:09:57,000
+69
+00:09:57,980 --> 00:10:02,980
 Yes she is.
 - Is she coming here?
 
-62
-00:09:57,500 --> 00:10:09,000
+70
+00:10:03,211 --> 00:10:14,711
 No, she left to go home with My a little while ago.
 - Well okay, as a policeman I have to check every small detail.
 
-63
-00:10:12,500 --> 00:10:16,500
-Well bye then MoominMamma.
+71
+00:10:18,480 --> 00:10:22,480
+Well, farewell then, Moominmamma.
 
-64
-00:10:17,000 --> 00:10:21,500
+72
+00:10:22,980 --> 00:10:27,480
 He has a crush on Mymble.
 - But does Mymble have a crush on him?
 
-65
-00:10:21,800 --> 00:10:26,000
-I don't know.
+73
+00:10:27,511 --> 00:10:31,980
+Who knows?
 - What are the guests doing?
--- Looking scared...
+– Looking scared...
 
-66
-00:10:47,000 --> 00:10:53,000
+74
+00:10:52,918 --> 00:10:58,918
 I have emptied the drawers for you.
 - Thank you.
 
-67
-00:11:00,500 --> 00:11:05,900
+75
+00:11:06,418 --> 00:11:11,818
 Where should we put the suitcase?
 - Into a drawer?
 
-68
-00:11:10,000 --> 00:11:15,000
+76
+00:11:15,931 --> 00:11:20,931
 It can easily be hid in here.
 - Oh look, they have made such cute beds for us!
 
-69
-00:11:16,900 --> 00:11:21,100
-Let's hide the suitcase in a drawer.
+77
+00:11:22,343 --> 00:11:26,543
+Let's hide the suitcase in the drawer.
 
-70
-00:11:23,000 --> 00:11:27,800
+78
+00:11:28,560 --> 00:11:33,360
 We have to be careful...
-- I like the Moomins. They don't scream.
+- I like the Moomins. They don't scream at all.
 
-71
-00:11:31,000 --> 00:11:34,300
+79
+00:11:36,980 --> 00:11:40,280
 We still have to be careful...
 
-72
-00:11:34,900 --> 00:11:43,300
-Peculiar guests like our house but the two are exceptionally peculiar...
-- Yes they're from the north.
+80
+00:11:40,350 --> 00:11:48,750
+Peculiar guests like our house but those two are exceptionally peculiar...
+- Right, they're from the north.
 
-73
-00:11:43,500 --> 00:11:48,500
+81
+00:11:49,136 --> 00:11:54,136
 And their names are Thingumy and Bob.
 - How about the suitcase?
 
-74
-00:11:48,600 --> 00:11:55,500
+82
+00:11:54,215 --> 00:12:01,115
 They seem like refugees to me.
-- Who try to avoid contact with the police.
+- Who try to avoid contact with law enforcement.
 
-75
-00:11:55,900 --> 00:12:00,000
+83
+00:12:01,426 --> 00:12:05,526
 Do you want to see them?
 - Well I guess so.
 
-76
-00:12:27,000 --> 00:12:29,800
-Oh there you are.
+84
+00:12:32,120 --> 00:12:34,920
+Ah, there you are.
 - What are they doing?
 
-77
-00:12:30,000 --> 00:12:39,600
+85
+00:12:35,354 --> 00:12:44,954
 No idea. There was only snoring coming from their room.
 - We think that they are refugees.
 
-78
-00:12:40,300 --> 00:12:45,500
+86
+00:12:46,060 --> 00:12:51,150
 I wonder what's in the suitcase?
 - Money?
 
-79
-00:12:45,800 --> 00:12:50,500
-Or state secrets...
-- Maybe they are arsonists. Let's hide the matches.
+87
+00:12:51,188 --> 00:12:56,101
+Or state secrets?
+- Surely not arsonists? Let's hide the matches.
 
-80
-00:12:50,800 --> 00:12:56,000
-The public enemies number 1 and 2. They don't look like it though.
+88
+00:12:56,120 --> 00:13:01,320
+The public enemies number 1 and 2? They don't look like it though.
 
-81
-00:12:56,300 --> 00:13:01,800
+89
+00:13:01,915 --> 00:13:07,670
 Would you like to have some tea, Snufkin and Sniff?
 - Thank you.
--- Cookies too, thanks.
+– Cookies too, thanks.
 
-82
-00:13:35,900 --> 00:13:40,000
-Oh no, the suitcase is gone! What am I going to do now?
+90
+00:13:40,340 --> 00:13:45,986
+Oh no, the suitcase is gone too! What am I going to do now?
 
-83
-00:13:43,600 --> 00:13:48,000
-You got up already?
+91
+00:13:49,408 --> 00:13:53,711
+Did you get up already?
 - Oh you were under the bed.
 
-84
-00:13:48,100 --> 00:13:52,100
+92
+00:13:53,750 --> 00:13:57,990
 It's the safest place.
 - Something is going to happen soon...
 
-85
-00:13:52,500 --> 00:13:56,000
-What?
-- It woke me up. I feel it's coming.
-
-86
-00:13:56,100 --> 00:14:02,600
-It can't possibly know we're here...
-- Yes it can, and it will come tonight!
-
-87
-00:14:10,900 --> 00:14:16,500
-Well it's really windy out there.
-- And suddenly really chilly too.
-
-88
-00:14:22,600 --> 00:14:28,100
-Hey, did you sleep well? Come join us.
-- There you are! 
-
-89
-00:14:28,500 --> 00:14:34,300
-This is Sniff and Snufkin. You don't have to be afraid of them.
-
-90
-00:14:36,200 --> 00:14:37,900
-What's wrong?
-
-91
-00:14:42,300 --> 00:14:45,000
-It's coming!
-- Yes it is!
-
-92
-00:14:45,200 --> 00:14:48,200
-Who's coming?
-- The Groke!
-
 93
-00:14:48,250 --> 00:14:51,900
-The Groke?!
-- It's horrible!
--- Horrible?
+00:13:58,040 --> 00:14:01,670
+What?
+- That's what woke me up. I feel <i>she</i> is coming.
 
 94
-00:14:52,000 --> 00:14:55,300
-The Groke?
-- Do you know about it?
+00:14:01,935 --> 00:14:08,580
+<i>She</i> can't possibly know we're here...
+- Yes she can, and she will <i>certainly</i> come <i>tonight!</i>
 
 95
-00:14:55,400 --> 00:15:00,500
-I haven't seen it but it's a terrifying monster.
-- Terrifying monster?
+00:14:15,739 --> 00:14:22,473
+Well, it's really windy out there.
+- And suddenly really chilly too.
 
 96
-00:15:01,000 --> 00:15:04,400
-And it's following you?
-- Yes! It will be here soon!
+00:14:27,988 --> 00:14:34,080
+Did you sleep well? Come join us.
+- There you are!
 
 97
-00:15:17,500 --> 00:15:21,900
-Don't be afraid. The Groke won't be arguing with me.
-- It doesn't? It won't!
+00:14:34,335 --> 00:14:40,135
+This is Sniff and Snufkin. You don't have to be afraid of them.
 
 98
-00:15:22,500 --> 00:15:29,500
-But if it's a monster...
-- Monster or not, guests will always be safe in Moomin House.
+00:14:42,083 --> 00:14:43,783
+What's wrong?
 
 99
-00:15:30,000 --> 00:15:35,800
-You two go to your room and lock all the doors.
-- Thank you MoominPappa.
+00:14:47,764 --> 00:14:50,464
+<i>She's coming!</i>
+- Yes she is!
 
 100
-00:15:36,500 --> 00:15:39,300
+00:14:50,788 --> 00:14:53,740
+Who exactly is coming?
+- <i>The Groke!</i>
+
+101
+00:14:53,810 --> 00:14:57,776
+The Groke?!
+- It's horrible!
+– Horrible?
+
+102
+00:14:57,801 --> 00:15:00,620
+Oh, <i>that</i> Groke?
+- Do you know about her?
+
+103
+00:15:00,651 --> 00:15:06,232
+I haven't seen her but she is a terrifying monster.
+- Terrifying monster?
+
+104
+00:15:06,285 --> 00:15:10,297
+And that's who's following you?
+- Yes! She will be here soon!
+
+105
+00:15:22,937 --> 00:15:27,886
+Don't be afraid. The Groke won't be arguing with me.
+- Really?
+
+106
+00:15:28,246 --> 00:15:35,480
+But if it's a monster...
+- Monster or not, guests will always be safe in Moominhouse.
+
+107
+00:15:35,567 --> 00:15:41,367
+You two go to your room and lock all the doors.
+- Thank you Moominpappa.
+
+108
+00:15:42,280 --> 00:15:45,080
 No one will pass without me saying so.
 - No!
 
-101
-00:15:39,500 --> 00:15:42,000
-Grab your guns, dear family!
+109
+00:15:45,438 --> 00:15:47,938
+Grab your weapons, dear family!
 
-102
-00:15:43,300 --> 00:15:46,000
+110
+00:15:48,977 --> 00:15:51,677
 Does anyone want more tea?
 
-103
-00:15:47,700 --> 00:15:52,700
+111
+00:15:53,130 --> 00:15:58,130
 What's wrong?
-- A monster will attack us, MoominMamma.
+- A monster will attack us, Moominmamma.
 
-104
-00:15:52,900 --> 00:15:57,300
+112
+00:15:58,233 --> 00:16:03,280
 Dear God!
-- MoominMamma, grab your pan in case there is a fight.
+- Moominmamma, grab your pan in case there is a fight.
 
-105
-00:16:04,600 --> 00:16:07,500
+113
+00:16:09,837 --> 00:16:12,737
 I wonder if everyone has a good weapon.
 
-106
-00:16:50,500 --> 00:16:55,000
+114
+00:16:55,772 --> 00:17:00,705
 Oh, it's midnight.
 - There is no stupid monster...
 
-107
-00:16:55,300 --> 00:16:57,300
+115
+00:17:00,743 --> 00:17:02,743
 I sure hope not.
 
-108
-00:17:04,500 --> 00:17:09,500
-It's coming! It's here!
+116
+00:17:10,246 --> 00:17:15,246
+She's almost here!
 - Very close!
 
-109
-00:17:21,400 --> 00:17:31,900
-Nonsense! I will go home. We can't stay up all night.
-- Okay.
+117
+00:17:26,953 --> 00:17:29,071
+This is absurd! 
 
-110
-00:17:32,000 --> 00:17:35,600
-I'll go now so you know.
+118
+00:17:30,373 --> 00:17:37,550
+I'm going home. I'm sleepy. We can't stay up all night.
+- Alright.
+
+119
+00:17:37,718 --> 00:17:41,318
+I'm going now, just so you know.
 - Watch your back.
 
-111
-00:17:37,500 --> 00:17:45,500
-Use open roads.
+120
+00:17:42,937 --> 00:17:50,758
+Use only the open road.
 - You're trying to scare me, but I don't scare that easily.
 
-112
-00:17:49,800 --> 00:17:59,400
-It's here!
-- No it's not! There are no monsters. A sudden wind blew out the candles!
+121
+00:17:55,140 --> 00:18:04,740
+She's here!
+- No it's not! There are no Grokes! A sudden wind blew out the candles!
 
-113
-00:18:09,000 --> 00:18:16,000
+122
+00:18:14,780 --> 00:18:21,780
 There's nothing out there...
 - Good, so nothing stops you from going home.
 
-114
-00:18:20,500 --> 00:18:29,800
-Admit that no monsters exist. You were just scaring me. Nonsense!
+123
+00:18:26,205 --> 00:18:35,230
+Admit it that Grokes don't exist. You were just scaring me. Nonsense!
 
-115
-00:18:44,500 --> 00:18:46,500
+124
+00:18:49,840 --> 00:18:51,840
 No one to be seen.
 
-116
-00:19:04,900 --> 00:19:09,000
-Don't scramble like that.
-- It's here! It's here!
+125
+00:19:10,117 --> 00:19:14,766
+Ow! Don't crash to me like that.
+- She's here! It's here!
 
-117
-00:19:09,100 --> 00:19:14,400
+126
+00:19:14,811 --> 00:19:20,380
 Where?
 - Right there! Behind the door!
 
-118
-00:19:18,000 --> 00:19:20,500
+127
+00:19:23,918 --> 00:19:26,418
 No, no, don't open the door!
 
-119
-00:19:21,100 --> 00:19:23,100
+128
+00:19:26,901 --> 00:19:28,901
 Forward!
 
-120
-00:19:29,800 --> 00:19:37,900
+129
+00:19:36,398 --> 00:19:44,010
 No one.
 - No one? Are you sure?
 
-121
-00:19:39,700 --> 00:19:51,000
-Yea right, no one. We scared it away!
-- There it is!
+130
+00:19:45,198 --> 00:19:51,840
+You might be right. There's nothing. 
+We scared it away!
 
-122
-00:20:05,400 --> 00:20:10,600
-Groke, we would be happy if you would go home.
+131
+00:19:53,081 --> 00:19:56,498
+The Groke ran away!
+- There she is!
 
-123
-00:20:11,600 --> 00:20:18,000
+132
+00:20:11,283 --> 00:20:16,580
+The Groke, we would be happy if you went home.
+
+133
+00:20:17,463 --> 00:20:23,980
 You make our guests nervous.
-- You froze my flowers!
--- Leave Mom's flowers alone!
+- You're freezing my flowers!
+– Leave Mamma's flowers alone!
 
-124
-00:20:19,300 --> 00:20:26,000
-You must leave before I count to ten. One, Two, Three...
+134
+00:20:24,888 --> 00:20:34,227
+You <i>must</i> leave before I count to ten. One, two, three...
 
-125
-00:21:10,800 --> 00:21:14,000
-Are you okay?
+135
+00:20:34,720 --> 00:20:43,119
+four, five, six, seven, eight, nine...
+
+136
+00:21:16,305 --> 00:21:19,567
+Are you alright?
 - Look at the ground...
 
-126
-00:21:17,000 --> 00:21:19,000
-Icy.
+137
+00:21:22,471 --> 00:21:24,203
+Frost.
 
-127
-00:21:27,500 --> 00:21:31,000
-I'll be back!
-- The voice of The Groke...
+138
+00:21:24,552 --> 00:21:31,208
+<i>I'll be back!</i>
 
-128
-00:21:32,200 --> 00:21:34,400
+139
+00:21:32,717 --> 00:21:37,186
+<i>I'LL BE BACK!</i>
+- The Groke's voice...
+
+140
+00:21:37,643 --> 00:21:40,029
 Yuck, it's cold.
 - Yes, it is.
 
-129
-00:21:34,500 --> 00:21:39,900
-It won't be back tonight.
+141
+00:21:40,074 --> 00:21:45,880
+The Groke won't be back tonight.
 - Let's go in and drink something warm.
 
-130
-00:21:41,000 --> 00:21:55,000
-And it didn't come back, but why was it sneaking around the Moomin House in the first place? And will it come back when everyone is asleep?
+142
+00:21:46,351 --> 00:21:49,849
+<i>And the Groke did not come back that night.</i>
+
+143
+00:21:50,000 --> 00:21:53,890
+<i>But why did it sneak around
+Moominhouse in the first place?</i>
+
+144
+00:21:54,584 --> 00:22:00,169
+<i>Will she come back
+while everyone's asleep?</i>
+
