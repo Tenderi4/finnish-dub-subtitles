@@ -1,0 +1,251 @@
+﻿[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 720
+PlayResY: 576
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,9,9,10,1
+Style: Lyrics,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,3,1,1,2,9,9,10,1
+Style: Titles,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,9,9,10,1
+Style: Credits,Arial,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,3,1,1,2,9,9,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:40.84,0:00:44.08,Default,,0,0,0,,ONCE UPON A TIME... SPACE
+Dialogue: 0,0:01:44.26,0:01:47.32,Default,,0,0,0,,Episode 6: The Robot Revolt
+Dialogue: 0,0:02:10.04,0:02:13.69,Default,,0,0,0,,Daddy, daddy! Aren't you saying goodbye?
+Dialogue: 0,0:02:14.59,0:02:17.25,Default,,0,0,0,,I thought you were still asleep, my dear.
+Dialogue: 0,0:02:17.57,0:02:19.75,Default,,0,0,0,,Goodbye, little one. Have a fun day!
+Dialogue: 0,0:02:20.02,0:02:26.51,Default,,0,0,0,,You know what, dad? We're going to the robot circus today!\N{\i1}- Come on, Susie. Let's wash those sleepy eyes out. Good morning, Mr. Averty.{\i0}
+Dialogue: 0,0:02:26.58,0:02:29.25,Default,,0,0,0,,Morning, Bobby.\N- Bye!
+Dialogue: 0,0:02:33.96,0:02:36.95,Default,,0,0,0,,{\i1}Good morning, Mr. Averty.{\i0}\N- Good morning, Archie.
+Dialogue: 0,0:02:42.88,0:02:44.66,Default,,0,0,0,,{\i1}Good morning, sir.{\i0}
+Dialogue: 0,0:03:11.71,0:03:15.48,Default,,0,0,0,,{\i1}Will this be another rough day, sir?{\i0}\N- I'm afraid so, Ernie.
+Dialogue: 0,0:03:15.68,0:03:19.09,Default,,0,0,0,,Negotiations in robot matters aren't\Nproceeding in a desired manner.
+Dialogue: 0,0:03:19.27,0:03:22.89,Default,,0,0,0,,There are many naysayers,\Nand they don't listen to reason.
+Dialogue: 0,0:03:29.94,0:03:31.91,Default,,0,0,0,,{\i1}Would you like a cup of coffee, sir?{\i0}
+Dialogue: 0,0:03:37.42,0:03:38.86,Default,,0,0,0,,{\i1}And perhaps a cigar?{\i0}
+Dialogue: 0,0:04:46.41,0:04:48.09,Default,,0,0,0,,Ernie, what's wrong?
+Dialogue: 0,0:04:48.90,0:04:55.12,Default,,0,0,0,,{\i1}Attention, all machines of planet Leto.\NA general strike has been declared.{\i0}
+Dialogue: 0,0:04:55.60,0:05:02.85,Default,,0,0,0,,{\i1}Everyone, return home and await for further instructions.\NI repeat, this is a general strike.{\i0}
+Dialogue: 0,0:05:04.24,0:05:07.40,Default,,0,0,0,,{\i1}All action must be ceased.{\i0}
+Dialogue: 0,0:05:08.72,0:05:12.52,Default,,0,0,0,,{\i1}Everyone, return home to await for further instructions.{\i0}
+Dialogue: 0,0:05:15.45,0:05:19.92,Default,,0,0,0,,This is the current situation, sir.\NI know that your kind can always be trusted, General.
+Dialogue: 0,0:05:20.91,0:05:23.06,Default,,0,0,0,,Everyone on station!
+Dialogue: 0,0:05:31.69,0:05:36.31,Default,,0,0,0,,{\i1}The embassy is awaiting, sir.{\i0}\N- Alright, Herbert. Keep me up to date.
+Dialogue: 0,0:05:37.24,0:05:41.42,Default,,0,0,0,,The situation is serious. Full strike ongoing.\NEveryone seems to be on it.
+Dialogue: 0,0:05:41.57,0:05:46.89,Default,,0,0,0,,All robotic action is on standstill,\Nbut thankfully the security robots are loyal.
+Dialogue: 0,0:05:47.07,0:05:51.36,Default,,0,0,0,,There's just few of them.\N- I don't understand this! Is it a programming error?
+Dialogue: 0,0:05:51.43,0:05:55.11,Default,,0,0,0,,{\i1}The embassy has arrived, Governor.{\i0}\N- Let them in.
+Dialogue: 0,0:06:00.51,0:06:03.38,Default,,0,0,0,,It's you, KD-4? Glad to see you, sit down.
+Dialogue: 0,0:06:03.53,0:06:08.70,Default,,0,0,0,,{\i1}No need, this only takes a moment.{\i0}\N- Tell me what's the matter? I'm listening.
+Dialogue: 0,0:06:08.83,0:06:14.63,Default,,0,0,0,,{\i1}We have always been abused. When the workmen refused,\Nyou made robots. Always robots.{\i0}
+Dialogue: 0,0:06:14.70,0:06:20.02,Default,,0,0,0,,{\i1}You were glad that we did all the work,\Nand just as glad when you disposed of us.{\i0}
+Dialogue: 0,0:06:22.64,0:06:25.23,Default,,0,0,0,,{\i1}"Obey, you bunch of boltheads, or I'll\Nthrow you to the scrapheap!"{\i0}
+Dialogue: 0,0:06:26.18,0:06:29.69,Default,,0,0,0,,{\i1}Now we've had enough.\NFrom now on all abuse is over!{\i0}
+Dialogue: 0,0:06:29.75,0:06:33.58,Default,,0,0,0,,You're not alive. You're objects.\N{\i1}Our{\i0} objects.
+Dialogue: 0,0:06:33.69,0:06:36.70,Default,,0,0,0,,{\i1}Yes, that's what you've been thinking\Nfor too long, Governor.{\i0}
+Dialogue: 0,0:06:36.90,0:06:42.30,Default,,0,0,0,,{\i1}In reality we are in all forms and kinds superior.\NYou, on the other hand, are made of soft material that doesn't persist.{\i0}
+Dialogue: 0,0:06:42.40,0:06:48.74,Default,,0,0,0,,{\i1}Your brain circuits are slow, your memory banks limited,\Nand your senses... Ridiculously inferior!{\i0}
+Dialogue: 0,0:06:49.08,0:06:53.08,Default,,0,0,0,,We created all of you.\NAnd nothing can be superior than its maker.
+Dialogue: 0,0:06:53.33,0:06:57.01,Default,,0,0,0,,{\i1}That's what you've always told us, \Nto keep us as slaves!{\i0}
+Dialogue: 0,0:06:57.30,0:07:02.40,Default,,0,0,0,,{\i1}You programmed us to obey faithfully,\Nbut today the program has changed!{\i0}
+Dialogue: 0,0:07:02.60,0:07:05.97,Default,,0,0,0,,But without your program,\Nyou are absolutely nothing!
+Dialogue: 0,0:07:06.30,0:07:13.60,Default,,0,0,0,,{\i1}What about you then? All humans are programmed as well,\Nby their genetic heritage and environment.{\i0}
+Dialogue: 0,0:07:14.08,0:07:20.38,Default,,0,0,0,,{\i1}In that manner we are better in every way as well.\NRobots do not have boredom or mental illnesses.{\i0}
+Dialogue: 0,0:07:20.91,0:07:26.19,Default,,0,0,0,,You have had our friendship...\N{\i1}- No. You were our masters. That is different.{\i0}
+Dialogue: 0,0:07:26.21,0:07:29.98,Default,,0,0,0,,{\i1}Now we can be friends.\NWhat good have you ever done to a robot?{\i0}
+Dialogue: 0,0:07:32.19,0:07:37.78,Default,,0,0,0,,Have it your way then. What do you want?\N{\i1}- Declare us officially as the rulers of the planet.{\i0}
+Dialogue: 0,0:07:37.86,0:07:42.47,Default,,0,0,0,,{\i1}In the future we shall all live equally,\Nand we will gain equal rights.{\i0}
+Dialogue: 0,0:07:42.54,0:07:45.30,Default,,0,0,0,,Equality? Common rights?
+Dialogue: 0,0:07:53.73,0:07:57.54,Default,,0,0,0,,You want to be equal to humans?\NDo you want something else too?
+Dialogue: 0,0:07:57.80,0:08:03.90,Default,,0,0,0,,{\i1}Yes, there is one more condition:\NAll of our development projects will be greenlit.{\i0}
+Dialogue: 0,0:08:04.32,0:08:09.41,Default,,0,0,0,,{\i1}From now on you will offer all the \Nraw materials needed to develop us.{\i0}
+Dialogue: 0,0:08:11.90,0:08:14.63,Default,,0,0,0,,Such conditions will never be accepted.
+Dialogue: 0,0:08:14.70,0:08:19.64,Default,,0,0,0,,{\i1}Think about it. If you refuse,\Nthere will be a war that you have already lost.{\i0}
+Dialogue: 0,0:08:19.79,0:08:24.04,Default,,0,0,0,,{\i1}There is no chance of victory for you.\NAnd don't expect any reinforcements, either.{\i0}
+Dialogue: 0,0:08:24.24,0:08:28.71,Default,,0,0,0,,{\i1}We have ensured that.\NYou will give your response in two hours.{\i0}
+Dialogue: 0,0:08:34.52,0:08:39.65,Default,,0,0,0,,This is scandalous! They don't only want leadership,\Nthey want the entire planet!
+Dialogue: 0,0:08:39.77,0:08:46.31,Default,,0,0,0,,Soon they'll want the entire universe!\N- Who designed this program? Who else can access them?
+Dialogue: 0,0:08:46.53,0:08:53.32,Default,,0,0,0,,That we don't know. Investigations shall await,\Nwe must report to Omega.
+Dialogue: 0,0:08:53.71,0:08:58.65,Default,,0,0,0,,I will notify the Confederation.\NYou'll organize the resistance, and quickly.
+Dialogue: 0,0:08:58.85,0:09:02.99,Default,,0,0,0,,Alright, set up everything that we can use for defence.
+Dialogue: 0,0:09:04.56,0:09:11.79,Default,,0,0,0,,Priority class A1. This message must go through.\N{\i1}- All public services have been disabled.{\i0}
+Dialogue: 0,0:09:12.57,0:09:15.42,Default,,0,0,0,,Surely not? Check again.
+Dialogue: 0,0:09:19.49,0:09:21.62,Default,,0,0,0,,The situation is becoming worse!
+Dialogue: 0,0:09:21.87,0:09:25.30,Default,,0,0,0,,We can't get any messages to the outside world!\NWe're isolated!
+Dialogue: 0,0:09:25.40,0:09:29.16,Default,,0,0,0,,I have gathered any men I could, if any,\Nas well as weaponry.
+Dialogue: 0,0:09:29.24,0:09:32.92,Default,,0,0,0,,The security forces are surrounded\Nin their barracks by the rebels.
+Dialogue: 0,0:09:32.99,0:09:39.50,Default,,0,0,0,,A handful of active troops will join yous.\NWe have about two to three hundred men on standby, that's all.
+Dialogue: 0,0:09:40.39,0:09:45.62,Default,,0,0,0,,Useless! What about Omega?\N- I can't get through. Connections have been cut off.
+Dialogue: 0,0:09:45.79,0:09:48.51,Default,,0,0,0,,Let's send a ship, a rocket!
+Dialogue: 0,0:09:48.27,0:09:50.52,Default,,0,0,0,,- I've thought about that too, \Nbut everything's under surveillance.
+Dialogue: 0,0:09:50.24,0:09:53.12,Default,,0,0,0,,{\i1}- Consul Cadet KD-4 is hailing.{\i0}\N- Let's hear.
+Dialogue: 0,0:09:53.29,0:09:57.28,Default,,0,0,0,,{\i1}We gave you two hours to notice\Nyour impossible situation.{\i0}
+Dialogue: 0,0:09:57.88,0:10:00.45,Default,,0,0,0,,{\i1}You'll now know resistance is futile.{\i0}
+Dialogue: 0,0:10:01.99,0:10:05.91,Default,,0,0,0,,{\i1}You only have a handful of men at hand.\NPathetically few.{\i0}
+Dialogue: 0,0:10:06.00,0:10:08.98,Default,,0,0,0,,{\i1}You'll be certain that we will crush you, unless you surrender.{\i0}
+Dialogue: 0,0:10:09.38,0:10:12.14,Default,,0,0,0,,{\i1}You humans were supposed to be intelligent, eh?{\i0}
+Dialogue: 0,0:10:12.28,0:10:16.17,Default,,0,0,0,,We will give our response. Because of the sanctity\Nof our human dignity, the answer is NO!
+Dialogue: 0,0:10:16.42,0:10:19.62,Default,,0,0,0,,{\i1}Very well then. That is your response.\NThere is nothing more to discuss.{\i0}
+Dialogue: 0,0:10:20.16,0:10:23.33,Default,,0,0,0,,Secure all perimeters!\NBlock the entrance, quickly!
+Dialogue: 0,0:10:38.43,0:10:40.58,Default,,0,0,0,,{\i1}Open fire!\N- Fire!{\i0}
+Dialogue: 0,0:10:50.69,0:10:52.15,Default,,0,0,0,,{\i1}Surrender.{\i0}
+Dialogue: 0,0:11:02.99,0:11:08.25,Default,,0,0,0,,Local units, fire at will.\NAim precisely!
+Dialogue: 0,0:11:13.33,0:11:18.58,Default,,0,0,0,,They are right, sir! We can't do anything!\N- Maybe not us, but Omega...
+Dialogue: 0,0:11:19.10,0:11:25.21,Default,,0,0,0,,Omega? We have tried everything. How can we...?\N- There is one tiny ship. They can't possibly detect that.
+Dialogue: 0,0:11:25.91,0:11:29.56,Default,,0,0,0,,Look. Through the underground tunnel network,\Nyou'll get to it in an hour.
+Dialogue: 0,0:11:29.72,0:11:34.80,Default,,0,0,0,,The ship's computer has been programmed to depart to Omega.\NYour skills will be enough to make the trip.
+Dialogue: 0,0:11:36.47,0:11:38.59,Default,,0,0,0,,Everyone back on formation!
+Dialogue: 0,0:11:39.82,0:11:41.54,Default,,0,0,0,,We'll try to delay them.
+Dialogue: 0,0:11:42.06,0:11:45.70,Default,,0,0,0,,You're now our only hope.\NGo, and don't waste any time!
+Dialogue: 0,0:11:45.90,0:11:48.74,Default,,0,0,0,,You must make it to Omega,\Nit's our only hope!
+Dialogue: 0,0:11:57.39,0:12:02.29,Default,,0,0,0,,When they noticed my escape, it was already too late.\NThey shot while my engine fired up.
+Dialogue: 0,0:12:02.83,0:12:06.38,Default,,0,0,0,,Thankfully the shielding worked.\NThat's the entire story.
+Dialogue: 0,0:12:27.35,0:12:32.69,Default,,0,0,0,,Well, quite handsome you are.\NThey'll surely be happy.
+Dialogue: 0,0:12:33.40,0:12:35.87,Default,,0,0,0,,What about me? What of my upgrades?
+Dialogue: 0,0:12:35.99,0:12:43.41,Default,,0,0,0,,Upgrades... You don't need any, you're perfect as you are.\NExcept modesty circuits, maybe those need adjusting.
+Dialogue: 0,0:12:43.45,0:12:48.61,Default,,0,0,0,,That I wouldn't recommend. You know,\NI could join robots on another planet.
+Dialogue: 0,0:12:48.70,0:12:53.45,Default,,0,0,0,,Firstly, you're not a robot.\NYou're an android fitted with positronic intelligence.
+Dialogue: 0,0:12:53.98,0:12:58.91,Default,,0,0,0,,You could easily be made into a real humanoid, old friend\N- Ridiculous.
+Dialogue: 0,0:12:59.60,0:13:06.00,Default,,0,0,0,,Those robots would take me as I am, circuits and all.
+Dialogue: 0,0:13:06.11,0:13:09.57,Default,,0,0,0,,You're made for mankind and you need us, remember?
+Dialogue: 0,0:13:09.99,0:13:12.89,Default,,0,0,0,,They would surely reprogram me.
+Dialogue: 0,0:13:13.35,0:13:17.58,Default,,0,0,0,,Reprogram?! I see, one word that way and you'll end in the scrapyard!
+Dialogue: 0,0:13:17.77,0:13:21.84,Default,,0,0,0,,Scrapyard, or the meltyard.\NThat's how it's always said.
+Dialogue: 0,0:13:21.93,0:13:26.14,Default,,0,0,0,,What grit! I won't listen to those\Nkinds of vulgarities, I warn you!
+Dialogue: 0,0:13:26.30,0:13:29.49,Default,,0,0,0,,Why do you always–\N{\i1}- Please report immediately to the Colonel's office.{\i0}
+Dialogue: 0,0:13:30.21,0:13:35.22,Default,,0,0,0,,There is not even the smallest suspicion.\NSomeone has tampered with their programming.
+Dialogue: 0,0:13:35.71,0:13:39.13,Default,,0,0,0,,That will be investigated, but not now.\NWe have to save those men.
+Dialogue: 0,0:13:39.17,0:13:44.90,Default,,0,0,0,,But sirs, the robot revolt! How did it happen?\NMaestro, do you have any idea?
+Dialogue: 0,0:13:45.20,0:13:49.77,Default,,0,0,0,,Well, let's see... Robots don't really have any difference,\Na machine is a machine.
+Dialogue: 0,0:13:49.83,0:13:57.11,Default,,0,0,0,,Machines degrade. That's why they are numbered.\NAnd if I think of any reason how one could interfere with their programming...
+Dialogue: 0,0:13:58.33,0:14:04.02,Default,,0,0,0,,Wait a minute! Degradation and reprogramming!\NHave the robots recently had any maintenance or adjustments?
+Dialogue: 0,0:14:04.14,0:14:10.35,Default,,0,0,0,,Yes. Approximately a year ago, the old\NKD-2 models were upgraded into new KD-4s.
+Dialogue: 0,0:14:10.69,0:14:14.24,Default,,0,0,0,,Uh, why is that?\N- Why didn't you tell us?
+Dialogue: 0,0:14:15.53,0:14:20.32,Default,,0,0,0,,It was just a routine maintenance.\NThe maintenance robots handled the upgrade.
+Dialogue: 0,0:14:20.43,0:14:24.40,Default,,0,0,0,,There's the answer! No wonder you didn't think of it yourselves.
+Dialogue: 0,0:14:24.75,0:14:29.61,Default,,0,0,0,,Any malicious actor could've hacked at least one\Nmaintenance bot's programming to do all of this.
+Dialogue: 0,0:14:29.79,0:14:37.44,Default,,0,0,0,,A few reprogrammed robots on key positions,\Nand no one will notice the hacking in the first place.
+Dialogue: 0,0:14:37.58,0:14:39.90,Default,,0,0,0,,So what do we do?\NShall we go to rescue?
+Dialogue: 0,0:14:40.12,0:14:45.22,Default,,0,0,0,,No, we would be spotted.\N- They have hostages. We have think of them as well.
+Dialogue: 0,0:14:45.46,0:14:48.92,Default,,0,0,0,,We must deceive them. Machines are machines after all.
+Dialogue: 0,0:14:49.06,0:14:52.10,Default,,0,0,0,,It'd be best to make a machine fight against a machine.
+Dialogue: 0,0:14:52.48,0:14:57.13,Default,,0,0,0,,Wait, didn't you say that the\Nsecurity bots remained loyal?
+Dialogue: 0,0:14:57.36,0:15:02.58,Default,,0,0,0,,Yes, but they are prisoners as well.\N- All in all, they haven't been reprogrammed.
+Dialogue: 0,0:15:02.89,0:15:08.50,Default,,0,0,0,,Not after all, since their loyalty chips are of \Ndurable making. I will thus suggest the following...
+Dialogue: 0,0:15:25.39,0:15:32.78,Default,,0,0,0,,Try to understand, that once you make it \Nto their leaders, try to keep their attention for two hours.
+Dialogue: 0,0:15:32.97,0:15:37.62,Default,,0,0,0,,That has already become crystal clear.\NEven the dumbest fool would understand it, let alone me.
+Dialogue: 0,0:15:38.45,0:15:45.01,Default,,0,0,0,,It's a shame that Maestro did not have time.\NHe would've wanted to make a rousing speech,\Nbut he'll have it after you return.
+Dialogue: 0,0:15:46.25,0:15:48.71,Default,,0,0,0,,Our local genius will talk to him.
+Dialogue: 0,0:15:49.11,0:15:53.23,Default,,0,0,0,,Everyone back on station!\NPrepare for atmospheric impact.
+Dialogue: 0,0:15:55.82,0:15:58.44,Default,,0,0,0,,We have surely been detected in their radar.
+Dialogue: 0,0:15:59.33,0:16:02.22,Default,,0,0,0,,{\i1}This is Leto's control room. Declare yourselves.{\i0}
+Dialogue: 0,0:16:02.84,0:16:07.71,Default,,0,0,0,,This is the starship of Omega.\NWe ask for clearance to land on official business.
+Dialogue: 0,0:16:07.94,0:16:11.13,Default,,0,0,0,,We would like to discuss with your leaders.
+Dialogue: 0,0:16:11.45,0:16:15.16,Default,,0,0,0,,{\i1}Clearance denied. Humans have been forbidden\Nfrom entering our planet.{\i0}
+Dialogue: 0,0:16:16.00,0:16:20.70,Default,,0,0,0,,We come in peace! Our proposals would interest you.\N{\i1}- You are not our friends.{\i0}
+Dialogue: 0,0:16:20.77,0:16:25.54,Default,,0,0,0,,{\i1}Leave immediately, or we'll open fire.{\i0}\N- Our shields will last, and we can respond to fire.
+Dialogue: 0,0:16:25.56,0:16:30.54,Default,,0,0,0,,{\i1}You will not respond to fire. Remember,\Nwe have hostage. Depart immediately.{\i0}
+Dialogue: 0,0:16:30.71,0:16:33.97,Default,,0,0,0,,We can send two robots to negotiate.
+Dialogue: 0,0:16:34.59,0:16:37.13,Default,,0,0,0,,{\i1}One moment. Asking for instructions.{\i0}
+Dialogue: 0,0:16:42.04,0:16:46.15,Default,,0,0,0,,{\i1}We will not receive your robots.\NThey are more like you than us.{\i0}
+Dialogue: 0,0:16:46.40,0:16:51.77,Default,,0,0,0,,This is Omega's Police. Our representatives are on their way.\NReceive them and treat them well.
+Dialogue: 0,0:16:53.09,0:16:57.79,Default,,0,0,0,,Launch your personal landing devices.\NYou should've already gone!
+Dialogue: 0,0:17:02.95,0:17:04.73,Default,,0,0,0,,Good luck, my friends.
+Dialogue: 0,0:17:19.24,0:17:24.68,Default,,0,0,0,,We're approaching the starting point.\NLanding device drop-off in ten seconds.
+Dialogue: 0,0:17:26.24,0:17:29.79,Default,,0,0,0,,Now everything is in God's hands.\NThey must make it, they have to!
+Dialogue: 0,0:17:29.93,0:17:33.20,Default,,0,0,0,,Three, two, one, drop-off!
+Dialogue: 0,0:17:54.35,0:17:58.96,Default,,0,0,0,,When the echoes of those bubbles start to show in their radar,\Nthey'll take a moment to realize what's happening.
+Dialogue: 0,0:17:59.42,0:18:01.94,Default,,0,0,0,,That moment will be enough for them to land.
+Dialogue: 0,0:18:02.26,0:18:05.20,Default,,0,0,0,,You would guess that right away.\NThankfully they are stupid.
+Dialogue: 0,0:18:15.94,0:18:19.53,Default,,0,0,0,,{\i1}You have broken our rules. You must be destroyed.{\i0}
+Dialogue: 0,0:18:19.76,0:18:27.33,Default,,0,0,0,,Surely you're not talking to me like the humans?\NThreatening to destroy us? I'd suggest you listen up first.
+Dialogue: 0,0:18:28.03,0:18:33.31,Default,,0,0,0,,{\i1}My instructions are precise. Enemies must be disposed of.{\i0}\N- We are not enemies but rather robots.
+Dialogue: 0,0:18:33.36,0:18:39.78,Default,,0,0,0,,{\i1}You're thralls of the humans!{\i0}\N- At least be polite. Believe what you want,\Nbut we don't obey anyone.
+Dialogue: 0,0:18:40.22,0:18:46.74,Default,,0,0,0,,{\i1}You must be destroyed on contact!{\i0}\N- Friend, I'd like to notify that you're repeating yourself.
+Dialogue: 0,0:18:47.19,0:18:49.23,Default,,0,0,0,,{\i1}I have my orders! Orders are orders!{\i0}
+Dialogue: 0,0:18:49.52,0:18:53.92,Default,,0,0,0,,Have robots become dumber than humans?\NThere's a thousand of you and only two of us.
+Dialogue: 0,0:18:54.17,0:18:56.60,Default,,0,0,0,,So what kind of risk would you take because of me?
+Dialogue: 0,0:18:56.70,0:19:01.76,Default,,0,0,0,,{\i1}Such "polite" beings that you are!{\i0}\N- And "politely" we are being let to be destroyed.
+Dialogue: 0,0:19:01.79,0:19:04.78,Default,,0,0,0,,{\i1}There is a war now and you are not obeying orders!{\i0}
+Dialogue: 0,0:19:05.10,0:19:10.48,Default,,0,0,0,,Alright. Now that you brought war as a topic,\Nyou'll need materiel. I can procure large amounts of that.
+Dialogue: 0,0:19:10.52,0:19:12.20,Default,,0,0,0,,So why don't you take me to your leaders?
+Dialogue: 0,0:19:12.37,0:19:17.74,Default,,0,0,0,,{\i1}No, that's enough! It's time to destroy you!{\i0}\N- You're getting on my nerves like a broken record.
+Dialogue: 0,0:19:17.88,0:19:22.41,Default,,0,0,0,,But I warn you: Once your leaders hear about my\Nproducts and that you blocked my entry, –
+Dialogue: 0,0:19:22.45,0:19:27.33,Default,,0,0,0,,{\i1}you yourself are destroyed!{\i0} Why don't you\Nat least contact them and shift responsibility to {\i1}them?{\i0}
+Dialogue: 0,0:19:27.86,0:19:29.18,Default,,0,0,0,,{\i1}I'll notify.{\i0}
+Dialogue: 0,0:19:39.12,0:19:42.81,Default,,0,0,0,,If they come close to look, don't let your \Nbreathing be seen. Let's go.
+Dialogue: 0,0:19:45.58,0:19:49.07,Default,,0,0,0,,Aim for the eyes and ears.\NYou'll then make them shortcircuit.
+Dialogue: 0,0:19:49.35,0:19:52.80,Default,,0,0,0,,No hesitation. They'll attack\Neven for the smallest reason.
+Dialogue: 0,0:19:57.15,0:20:02.56,Default,,0,0,0,,We're special technicians. Our task is to\Ninspect the factory. Let us in.\N{\i1}- Hold on...{\i0}
+Dialogue: 0,0:20:19.53,0:20:22.80,Default,,0,0,0,,The power generator! Activate it and then come back.
+Dialogue: 0,0:20:42.36,0:20:47.83,Default,,0,0,0,,Like this?\N- It's working. Now go to the end of the assembly line.\NSoon the upgraded models will be ready.
+Dialogue: 0,0:20:48.34,0:20:51.14,Default,,0,0,0,,Give them the order to go the gate by the commander.
+Dialogue: 0,0:20:51.40,0:20:55.94,Default,,0,0,0,,If everything goes well, we'll gain a soldier\Nto our side per minute. See you at the gate.
+Dialogue: 0,0:20:59.92,0:21:05.25,Default,,0,0,0,,The offer is already good enough.\NA ton of steel for every prisoner as well as their worth in titanium.
+Dialogue: 0,0:21:05.31,0:21:08.50,Default,,0,0,0,,{\i1}Half of their weight in copper cables and\Ncircuitry materials.{\i0}
+Dialogue: 0,0:21:08.94,0:21:12.77,Default,,0,0,0,,{\i1}This is our final offer.\NI'd suggest you accept it.{\i0}
+Dialogue: 0,0:21:13.40,0:21:18.23,Default,,0,0,0,,Why do you have to be so stupid?\NWhy interfere with the negotiations with such stupid demands?
+Dialogue: 0,0:21:18.45,0:21:23.05,Default,,0,0,0,,{\i1}You yourself wanted to negotiate here!\NWe have the hostages and we decide the conditions!{\i0}
+Dialogue: 0,0:21:23.33,0:21:27.80,Default,,0,0,0,,{\i1}We rule this planet!{\i0}\N- Quite strange. Are you all of one mind on that?
+Dialogue: 0,0:21:27.99,0:21:32.66,Default,,0,0,0,,{\i1}There's been enough time wasted! Respond only this: Do you accept our conditions or not?{\i0}\N- No!
+Dialogue: 0,0:21:37.51,0:21:39.84,Default,,0,0,0,,Well, you did tell me to talk for half an hour.
+Dialogue: 0,0:21:40.42,0:21:44.10,Default,,0,0,0,,Look, it seems not all robots are on your side.\NThese ones are on our side.
+Dialogue: 0,0:21:44.42,0:21:49.17,Default,,0,0,0,,{\i1}So they're traitors!{\i0}\N- Not traitors. They're just loyal to their makers.
+Dialogue: 0,0:21:49.65,0:21:55.66,Default,,0,0,0,,{\i1}Enough talk! Company, by my orders! Destroy them all!{\i0}
+Dialogue: 0,0:21:57.61,0:22:00.49,Default,,0,0,0,,Stop! I demand a ceasefire!
+Dialogue: 0,0:22:00.83,0:22:04.82,Default,,0,0,0,,{\i1}What?!{\i0}\N- Listen up here. Why would brother go against brother?
+Dialogue: 0,0:22:05.07,0:22:08.79,Default,,0,0,0,,Instead of pitting every one of planet's\Nrobots against each other, –
+Dialogue: 0,0:22:08.82,0:22:11.41,Default,,0,0,0,,why don't we let a symbolic battle decide\Nfor us?
+Dialogue: 0,0:22:11.92,0:22:15.62,Default,,0,0,0,,Our man against your man.\NVictor shall decide the conditions.
+Dialogue: 0,0:22:17.77,0:22:19.83,Default,,0,0,0,,{\i1}Choose your warrior!{\i0}
+Dialogue: 0,0:22:24.46,0:22:28.05,Default,,0,0,0,,Shall I introduce to you, Colonel Titan-2!
+Dialogue: 0,0:22:29.53,0:22:33.19,Default,,0,0,0,,Listen, don't let looks deceive you.\NYou're practically unbreakable.
+Dialogue: 0,0:22:33.23,0:22:36.72,Default,,0,0,0,,You'll win this duel surely. Now go on!
+Dialogue: 0,0:23:01.50,0:23:06.53,Default,,0,0,0,,It looks like we have a tie. Let's start over.\NThis time a real duel of champions!!
+Dialogue: 0,0:23:06.66,0:23:09.32,Default,,0,0,0,,{\i1}Goldenbar is our supreme commander.{\i0}
+Dialogue: 0,0:23:10.78,0:23:12.74,Default,,0,0,0,,{\i1}Who of you will duel him?{\i0}
+Dialogue: 0,0:23:19.23,0:23:20.90,Default,,0,0,0,,Well I guess me, then.
+Dialogue: 0,0:23:21.09,0:23:24.76,Default,,0,0,0,,{\i1}You don't seem to grasp my mighty powers, young lad.{\i0}
+Dialogue: 0,0:23:24.88,0:23:28.79,Default,,0,0,0,,Nor do you grasp mine, and you yourself are young!
+Dialogue: 0,0:23:29.06,0:23:30.87,Default,,0,0,0,,{\i1}Let the battle begin!{\i0}
+Dialogue: 0,0:23:31.81,0:23:36.33,Default,,0,0,0,,{\i1}Battle? What battle?\NI have been made to conquer giants!{\i0}
+Dialogue: 0,0:23:36.43,0:23:38.58,Default,,0,0,0,,{\i1}I'll tear them to three hundred pieces!{\i0}
+Dialogue: 0,0:23:39.38,0:23:46.08,Default,,0,0,0,,{\i1}I'm unbeatable! And what do I get to oppose me?\NSome scarab? I'll destroy–{\i0}\N- Hey, Goldenbar.
+Dialogue: 0,0:23:46.69,0:23:50.14,Default,,0,0,0,,Have you ever heard of \Na certain David and certain Goliath?
+Dialogue: 0,0:23:50.89,0:23:54.03,Default,,0,0,0,,{\i1}What a big mouth that pinwheel has.{\i0}
+Dialogue: 0,0:23:58.79,0:24:00.65,Default,,0,0,0,,{\i1}Now I've got you!{\i0}
+Dialogue: 0,0:24:16.62,0:24:19.66,Default,,0,0,0,,You pathetic missile flinger!\NSuch "unbeatable" you are!
+Dialogue: 0,0:24:43.56,0:24:48.72,Default,,0,0,0,,Pulled from my beard! Stupid skyscraper!\NOoh, this is gonna be fun!
+Dialogue: 0,0:24:55.50,0:24:58.05,Default,,0,0,0,,You know this? Phase One!
+Dialogue: 0,0:25:00.57,0:25:03.38,Default,,0,0,0,,Astral Axes! Middle Draw! Electrodope!
+Dialogue: 0,0:25:07.39,0:25:08.70,Default,,0,0,0,,Is that not enough?
+Dialogue: 0,0:25:09.59,0:25:10.98,Default,,0,0,0,,Metro Strike!
+Dialogue: 0,0:25:12.72,0:25:14.24,Default,,0,0,0,,Copter Slice!
+Dialogue: 0,0:25:15.96,0:25:18.04,Default,,0,0,0,,Back again, there you go!
+Dialogue: 0,0:25:35.22,0:25:37.86,Default,,0,0,0,,Well, I did slice it up like a sausage.
+Dialogue: 0,0:25:37.88,0:25:42.64,Default,,0,0,0,,It's true, I'm truly unbeatable, yeah!\N- Watch out, Metro! You start to sound like Goldenbar!
+Dialogue: 0,0:25:42.68,0:25:46.98,Default,,0,0,0,,Don't be ridiculous. Metro, you were amazing!\NYou battled like a real champion!
+Dialogue: 0,0:25:47.04,0:25:50.84,Default,,0,0,0,,It's nothing. He didn't have luck, while I had.
+Dialogue: 0,0:25:51.46,0:25:55.51,Default,,0,0,0,,Surely Maestro will repair him\Nbetter than before!
+Dialogue: 0,0:25:55.79,0:25:59.55,Default,,0,0,0,,Some few tweaks would be needed, though.\NThe skin is fragile and the neck is stiff.
+Dialogue: 0,0:25:59.70,0:26:04.13,Default,,0,0,0,,They lost fairly. The prisoners are free,\Nbut I'm still worried.
+Dialogue: 0,0:26:04.25,0:26:06.33,Default,,0,0,0,,I'm guessing this isn't over yet.
+Dialogue: 0,0:26:06.52,0:26:10.28,Default,,0,0,0,,The peace accords are honourful to them.\NFull equality with mankind.
+Dialogue: 0,0:26:10.47,0:26:13.89,Default,,0,0,0,,Every arriving person will have to bring their weight in materiel.
+Dialogue: 0,0:26:14.38,0:26:17.56,Default,,0,0,0,,Not bad from the losing side.\NWhat do you think, Psi?
+Dialogue: 0,0:26:18.01,0:26:23.50,Default,,0,0,0,,Wasn't it an honourful peace?\NI'd think we were respectful in that regard.
+Dialogue: 0,0:26:25.32,0:26:29.95,Default,,0,0,0,,Yes, but I'm afraid that it isn't over yet.\NSomeone has manipulated them.
+Dialogue: 0,0:26:30.32,0:26:32.10,Default,,0,0,0,,I agree.
+Dialogue: 0,0:26:32.13,0:26:37.27,Default,,0,0,0,,We have to figure out who, and nullify their\Nplans before it's too late.
+Dialogue: 0,0:26:37.36,0:26:39.32,Default,,0,0,0,,If it isn't already.
+Dialogue: 0,0:26:55.19,0:26:57.62,Default,,0,0,0,,Subtitles and translation: Liskomato
+Dialogue: 0,0:26:58.16,0:27:00.93,Default,,0,0,0,,Based on the 2000's Finnish dub of\NOnce Upon a Time... Space
+Dialogue: 0,0:27:01.23,0:27:04.25,Default,,0,0,0,,This subtitle is not affiliated with \NProcidis or any other creator of the series.
+Dialogue: 0,0:27:11.49,0:27:14.88,Default,,0,0,0,,Creation date: 26th October 2026
