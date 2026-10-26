@@ -18,7 +18,7 @@ You will have to find the episodes themselves by yourself.
 | 3 - The Green Planet | ✅ | ✅
 | 4 - Towards Andromeda | ✅ | ✅
 | 5 - The Cro-Magnons | ✅ | ✅
-| 6 - The Robot Revolt | ❌ | ❌
+| 6 - The Robot Revolt | ✅ | ✅
 | 7 - Planet Mythos | ❌ | ❌
 | 8 - The Long Voyage | ❌ | ❌
 | 9 - In Cassiopeia | ❌ | ❌
