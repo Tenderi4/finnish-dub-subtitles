@@ -1,714 +1,736 @@
 ﻿1
-00:01:41,400 --> 00:01:47,800
-Snorkmaiden is running like the Groke was after her,
-probably the fastest she had ever run.
+00:00:13,378 --> 00:00:21,098
+The Wings
 
 2
-00:01:53,000 --> 00:01:55,300
-What is going on?
+00:01:42,800 --> 00:01:49,200
+<i>Snorkmaiden is running like the Groke was after her,
+probably the fastest she had ever run.</i>
 
 3
-00:02:05,000 --> 00:02:06,600
-Moomintroll!
+00:01:54,573 --> 00:01:56,873
+<i>What could be the matter?</i>
 
 4
-00:02:09,100 --> 00:02:10,800
-Moominpappa, help!
+00:02:06,400 --> 00:02:08,000
+Moomintroll!
 
 5
-00:02:14,100 --> 00:02:16,300
-Calm down, and tell what is the matter.
+00:02:10,319 --> 00:02:12,019
+Moominpappa, help!
 
 6
-00:02:18,600 --> 00:02:21,500
-My brother is going to jump off the ledge.
+00:02:15,500 --> 00:02:17,700
+Calm down, and tell what is the matter.
 
 7
-00:02:21,500 --> 00:02:23,500
+00:02:20,000 --> 00:02:22,900
+My brother is going to jump off the ledge.
+
+8
+00:02:22,900 --> 00:02:24,900
 Snork?
 - I offended him.
 
-8
-00:02:23,500 --> 00:02:27,500
+9
+00:02:24,900 --> 00:02:28,900
 He said he is going to jump anyway. Moomintroll you need to stop him!
 
-9
-00:02:29,100 --> 00:02:32,000
+10
+00:02:30,500 --> 00:02:33,400
 Snorkmaiden, how can I help you?
 
-10
-00:02:32,500 --> 00:02:38,200
-Snork can't be allowed to jump off the southern ledge.
-- He is that type of a person!
-
 11
-00:02:38,600 --> 00:02:43,000
-Snork is going to do a test flight.
-- Oh my God!
+00:02:33,900 --> 00:02:39,600
+Snork can't be allowed to jump off the southern ledge.
+- Oh! Is he that type of a person?
 
 12
-00:02:43,200 --> 00:02:49,000
-Snorkmaiden, do you mean that your brother's flight apparatus is finally ready?
+00:02:40,000 --> 00:02:44,400
+Snork is going to do a test flight.
+- Good grief!
 
 13
-00:02:49,500 --> 00:02:53,100
-Oh no, it's probably just a blueprint.
+00:02:44,600 --> 00:02:50,400
+Snorkmaiden, do you mean that your brother's flying machine is finally ready?
 
 14
-00:02:54,400 --> 00:02:56,000
-Well that is something anyway.
+00:02:50,900 --> 00:02:54,500
+Oh no, it's probably just a blueprint.
 
 15
-00:02:56,400 --> 00:03:03,500
-He has built model parts for his future flight gadgets wings, but in my opinion they seem way too weak to keep him in the air.
+00:02:55,800 --> 00:02:57,400
+Well that is something anyway.
 
 16
-00:03:04,000 --> 00:03:07,000
-They could never keep him in the air. Never!
+00:02:57,800 --> 00:03:04,900
+He has built model parts for his future machine's wings, but in my opinion they seem way too weak to keep him in the air.
 
 17
-00:03:10,200 --> 00:03:16,100
-Alrighty, and now Snork is going to see how his flight gadget's wings are going to work.
+00:03:05,400 --> 00:03:08,400
+They could never keep him in the air. Never!
 
 18
-00:03:16,800 --> 00:03:20,000
-You have to stop his experiment!
-- Stop him, Dad.
+00:03:08,570 --> 00:03:11,430
+Huh, I see...
 
 19
-00:03:21,100 --> 00:03:27,700
-Did you say southern hill?
-- Yes I did. It is steepest and highest.
+00:03:11,600 --> 00:03:17,500
+And now Snork is trying to see in practice how his flying machine's wings are going to work.
 
 20
-00:03:28,100 --> 00:03:35,800
-Then we have to move, hurry! There is no time to waste. Come everybody!
-- Thank you, Moominpappa, thank you!
+00:03:18,200 --> 00:03:21,400
+You have to stop his experiment!
+- Stop him, Pappa.
 
 21
-00:03:45,800 --> 00:03:46,900
-Now!
+00:03:22,500 --> 00:03:29,100
+Did you say the southern ridge?
+- Yes I did. It is the steepest and highest.
 
 22
-00:04:18,300 --> 00:04:21,100
-Snork! My only brother!
+00:03:29,500 --> 00:03:37,200
+Then we have to move, everyone! There is no time to waste. Come!
+- Thank you, Moominpappa, thank you!
 
 23
-00:04:22,800 --> 00:04:25,300
-Stop Snork! Don't jump!
+00:03:47,200 --> 00:03:48,300
+Now!
 
 24
-00:04:26,700 --> 00:04:28,800
-Why have you dragged everybody here?
+00:04:19,700 --> 00:04:22,500
+Snork! My only brother!
 
 25
-00:04:29,400 --> 00:04:36,100
-You are way too young to end your days this tragically. Luckily we got here in time to save you!
+00:04:24,200 --> 00:04:26,700
+Snork, stop! Don't jump!
 
 26
-00:04:36,800 --> 00:04:39,100
-Well no you didn't.
-- Snork!
+00:04:28,100 --> 00:04:30,200
+Why have you dragged everybody here?
 
 27
-00:04:39,600 --> 00:04:42,400
-It looks like a dangerous experiment.
+00:04:30,800 --> 00:04:37,500
+You are way too young to end your days this tragically. Luckily we got here in time to save you!
 
 28
-00:04:43,200 --> 00:04:46,700
-Nonsense, I have built these wings by myself!
+00:04:38,200 --> 00:04:40,500
+Well, no you didn't.
+- Snork!
 
 29
-00:04:47,200 --> 00:04:49,700
-Good argument but anyway...
+00:04:41,000 --> 00:04:43,800
+It looks like a dangerous experiment.
 
 30
-00:04:50,400 --> 00:04:54,300
-I've made exact blueprints of them, and these wings are safe.
+00:04:44,600 --> 00:04:48,100
+Nonsense, I have built these wings by myself!
 
 31
-00:04:54,300 --> 00:04:59,300
-Why did you stop so suddenly when you were first running down the hill?
+00:04:48,600 --> 00:04:51,100
+Good argument but anyway...
 
 32
-00:04:59,600 --> 00:05:03,000
-I was calculating how much speed I need.
+00:04:51,800 --> 00:04:55,700
+I've made exact blueprints of them, and these wings are safe.
 
 33
-00:05:03,100 --> 00:05:05,900
-Don't jump, Snork. I don't want to lose you!
+00:04:55,700 --> 00:05:00,700
+Why did you stop so suddenly when you were first running down the hill?
 
 34
-00:05:06,400 --> 00:05:08,300
-Stop nagging Snorkmaiden.
+00:05:01,000 --> 00:05:04,400
+I was calculating how much speed I need.
 
 35
-00:05:08,300 --> 00:05:10,400
-Can you really trust in those wings?
+00:05:04,500 --> 00:05:07,300
+Don't jump, Snork. I don't want to lose you!
 
 36
-00:05:11,000 --> 00:05:14,300
-Of course, birds don't fall from the sky either.
+00:05:07,800 --> 00:05:09,700
+Stop nagging Snorkmaiden.
 
 37
-00:05:14,600 --> 00:05:20,600
-Why you don't try wings closer to the ground? So you won't hurt yourself if you fall.
+00:05:09,700 --> 00:05:11,800
+Can you really trust in those wings?
 
 38
-00:05:21,000 --> 00:05:24,900
-I tried already. I jumped successfully from the roof.
+00:05:12,400 --> 00:05:15,700
+Of course, birds don't fall from the sky either.
 
 39
-00:05:25,400 --> 00:05:28,200
-Did you happened to see?
-- Well no I didn't.
+00:05:16,000 --> 00:05:22,000
+Why you don't try wings closer to the ground? So you won't hurt yourself if you fall.
 
 40
-00:05:28,500 --> 00:05:34,200
+00:05:22,400 --> 00:05:26,300
+I tried already. I jumped successfully from the roof.
+
+41
+00:05:26,800 --> 00:05:29,600
+Did you happen to see?
+- No, I didn't.
+
+42
+00:05:29,900 --> 00:05:35,600
 I wouldn't jump in front of a sissy.
 - What was that supposed to mean?
 
-41
-00:05:34,300 --> 00:05:40,800
+43
+00:05:35,700 --> 00:05:42,200
 It means that I don't want you to stick your big nose up in my business all the time!
 
-42
-00:05:40,800 --> 00:05:43,500
+44
+00:05:42,200 --> 00:05:44,900
 Yours is as big as mine! I just don't want to lose you.
 
-43
-00:05:44,200 --> 00:05:46,200
+45
+00:05:45,600 --> 00:05:47,600
 Then don't continue.
 - Yes I will!
 
-44
-00:05:46,200 --> 00:05:49,900
+46
+00:05:47,600 --> 00:05:51,300
 Come on, behave.
 - Look out!
 
-45
-00:05:52,000 --> 00:05:55,100
-I think that we can't stop your brothers intentions.
-
-46
-00:05:56,600 --> 00:05:58,400
-Snork, I think you're brave.
-
 47
-00:06:01,200 --> 00:06:07,500
-Now let's do this! This time I'll take a better start!
+00:05:52,173 --> 00:05:56,306
+Whoops! I don't think that we can stop your brother's intentions.
 
 48
-00:06:10,000 --> 00:06:15,200
-Is that Snufkin?
-- Where is Snufkin?
+00:05:58,000 --> 00:05:59,800
+Snork, you're brave.
 
 49
-00:06:15,500 --> 00:06:20,400
+00:06:02,600 --> 00:06:04,055
+Now let's do this!
+
+50
+00:06:06,692 --> 00:06:08,900
+This time I'll take a better start!
+
+51
+00:06:11,400 --> 00:06:16,600
+Isn't that Snufkin down there?
+- Where is Snufkin?
+
+52
+00:06:16,900 --> 00:06:21,800
 You won't see him there, get up here!
 - Where is he?
 
-50
-00:06:20,400 --> 00:06:24,000
+53
+00:06:21,800 --> 00:06:25,400
 Down there. Snufkin!
 
-51
-00:06:25,000 --> 00:06:26,900
+54
+00:06:26,400 --> 00:06:28,300
 Hey!
 
-52
-00:06:27,000 --> 00:06:30,000
+55
+00:06:28,400 --> 00:06:31,400
 Did he hear you?
 - I don't think so.
 
-53
-00:06:30,300 --> 00:06:34,100
+56
+00:06:31,700 --> 00:06:35,500
 Here we go!
 - Good luck!
 
-54
-00:06:51,800 --> 00:06:53,900
+57
+00:06:53,200 --> 00:06:55,300
 It's going well!
 
-55
-00:07:13,700 --> 00:07:15,000
+58
+00:07:15,100 --> 00:07:16,400
 That's Snork.
 
-56
-00:07:37,000 --> 00:07:42,600
-Oh, Awesome!
+59
+00:07:38,400 --> 00:07:44,000
+Awesome!
 - Do you see Snorkmaiden? Your brother is flying headlong!
 
-57
-00:07:46,600 --> 00:07:48,400
-Oh he made it!
+60
+00:07:48,000 --> 00:07:49,800
+Oh, he made it!
 
-58
-00:07:49,300 --> 00:07:53,200
+61
+00:07:50,700 --> 00:07:54,600
 I was sure he was going to make it.
 - To be honest, so did I.
 
-59
-00:08:06,000 --> 00:08:07,200
-Good, good!
-
-60
-00:08:07,500 --> 00:08:10,900
-Fantastic! The test flight is going to be a success!
-
-61
-00:08:33,400 --> 00:08:39,900
-Exactly what I thought! He can't wave and fly at the same time!
-- You are lowly.
-
 62
-00:08:40,300 --> 00:08:43,200
-He will fall if he waves with two hands!
+00:07:54,974 --> 00:07:58,028
+Oh?
+- Yo-hoo, Snork!
 
 63
-00:08:43,400 --> 00:08:48,000
-Stinky, you are not needed here. Go away immediately!
+00:08:07,400 --> 00:08:08,600
+Good, good!
 
 64
-00:08:48,500 --> 00:08:51,000
-That thing could be useful...
+00:08:08,900 --> 00:08:12,300
+Fantastic! The test flight is going to be a success!
 
 65
-00:08:51,300 --> 00:08:53,200
-I will go if you stay.
+00:08:34,080 --> 00:08:41,280
+Ha haa, exactly as I thought! He can't wave and fly at the same time!
+- You are lowly.
 
 66
-00:08:55,400 --> 00:09:00,200
-It would be good for robberies. With that it would be easy to get over high fences!
+00:08:41,700 --> 00:08:44,600
+He will fall if he waves with both hands!
 
 67
-00:09:03,400 --> 00:09:05,600
-The wind is taking Snork to the sea.
+00:08:44,800 --> 00:08:49,400
+Stinky, you are not needed here. Go away immediately!
 
 68
-00:09:06,400 --> 00:09:08,600
-Why he doesn't turn around and come back?
+00:08:49,900 --> 00:08:52,400
+That thing could be useful...
 
 69
-00:09:09,100 --> 00:09:13,500
+00:08:52,700 --> 00:08:54,600
+I will go if you stay.
+
+70
+00:08:56,800 --> 00:09:01,600
+It would be good for robberies. With that it would be easy to get over high fences!
+
+71
+00:09:04,800 --> 00:09:07,000
+The wind is taking Snork to the sea.
+
+72
+00:09:07,800 --> 00:09:10,000
+Why he doesn't turn around and come back?
+
+73
+00:09:10,500 --> 00:09:14,900
 It could be difficult to change direction.
 - He can't turn around?
 
-70
-00:09:13,800 --> 00:09:15,700
+74
+00:09:15,200 --> 00:09:17,100
 Of course he can...
 
-71
-00:09:18,400 --> 00:09:21,400
+75
+00:09:18,166 --> 00:09:22,800
 Hey, what is this? I can't turn this!
 
-72
-00:09:32,300 --> 00:09:35,300
+76
+00:09:33,700 --> 00:09:36,700
 He crashed into a tree!
 - Quickly, help him!
 
-73
-00:09:59,200 --> 00:10:02,100
-Is he dead?
-- No it's just bump.
+77
+00:10:00,600 --> 00:10:03,500
+Did he die?
+- No, just a concussion.
 
-74
-00:10:03,000 --> 00:10:07,300
+78
+00:10:03,633 --> 00:10:08,700
 Oh? Looks dead. Where are the wings?
 - Still up there.
 
-75
-00:10:09,000 --> 00:10:13,400
+79
+00:10:10,400 --> 00:10:14,800
 Snork has probably gotten tired of those wings already. I will take them!
 
-76
-00:10:31,200 --> 00:10:35,000
+80
+00:10:32,086 --> 00:10:35,886
 Well? The test flight went well or...?
 
-77
-00:10:35,800 --> 00:10:38,800
-Yeah, I guess. Except the end.
+81
+00:10:36,706 --> 00:10:39,706
+Yeah, I guess. Except at the end.
 
-78
-00:10:39,400 --> 00:10:45,200
+82
+00:10:40,546 --> 00:10:46,346
 I'm sure that all you need is just more practice!
 
-79
-00:10:46,200 --> 00:10:49,700
+83
+00:10:47,426 --> 00:10:50,926
 Well yeah, if you have enough iodine and bandages.
 
-80
-00:10:50,300 --> 00:10:52,200
+84
+00:10:51,406 --> 00:10:53,306
 Hey Snork.
 - Yeah?
 
-81
-00:10:52,900 --> 00:10:57,900
+85
+00:10:54,100 --> 00:10:59,100
 Are you gonna use those wings anymore?
 - What if I don't?
 
-82
-00:10:59,000 --> 00:11:07,700
+86
+00:10:59,973 --> 00:11:08,673
 I want them! I want to fly through the sky too! It looks the funnest thing I've ever seen!
 
-83
-00:11:08,100 --> 00:11:13,700
-The flying features of the wings must be tested more.
+87
+00:11:09,193 --> 00:11:14,793
+Yeah... But the flying features of the wings must be tested more.
 
-84
-00:11:14,000 --> 00:11:18,100
-Well yeah, that is clear and I could test those for you!
+88
+00:11:15,160 --> 00:11:19,260
+Of course, that is clear and I could test them for you!
 
-85
-00:11:19,400 --> 00:11:23,200
+89
+00:11:20,460 --> 00:11:24,260
 I guess you could help in some way, Moomintroll.
 
-86
-00:11:23,800 --> 00:11:29,000
+90
+00:11:24,960 --> 00:11:30,160
 You didn't answer yet. Will I have the wings?
 - Yes. Under one condition.
 
-87
-00:11:29,100 --> 00:11:30,400
+91
+00:11:30,333 --> 00:11:31,633
 I will do anything!
 
-88
-00:11:30,500 --> 00:11:40,800
-Now I have blueprints already and the wings are mostly okay to fly. I will need a place to build my gadget.
+92
+00:11:31,660 --> 00:11:41,960
+Now that my blueprints are ready, and the wings are... more or less okay to fly, I will need a place to build my device.
 
-89
-00:11:41,000 --> 00:11:43,100
+93
+00:11:42,046 --> 00:11:44,146
 Yes, you definitely need to.
 
-90
-00:11:43,400 --> 00:11:54,000
-It doesn't need to be fancy. Just a roof over my head so no one could spy or steal my brilliant invention.
+94
+00:11:44,533 --> 00:11:55,133
+It doesn't need to be fancy. Just a roof over my head, so no one could spy or steal my brilliant invention.
 
-91
-00:11:54,400 --> 00:11:57,800
+95
+00:11:55,446 --> 00:11:58,846
 You'll have those wings if you help me.
 - It's a deal.
 
-92
-00:11:59,300 --> 00:12:05,700
+96
+00:12:00,460 --> 00:12:06,860
 I would have helped anyway, but now that I get those wings I will work double effort!
 
-93
-00:12:06,100 --> 00:12:09,100
+97
+00:12:07,166 --> 00:12:10,166
 Excellent, it's settled then.
 
-94
-00:12:09,200 --> 00:12:14,000
+98
+00:12:10,466 --> 00:12:15,266
 Maybe you will have other avid helpers as well. Snufkin?
 
-95
-00:12:14,500 --> 00:12:15,700
+99
+00:12:15,640 --> 00:12:16,840
 Of course.
 
-96
-00:12:16,600 --> 00:12:20,600
+100
+00:12:17,773 --> 00:12:21,773
 Sniff, will you help?
 - Yeah but I want something too.
 
-97
-00:12:20,800 --> 00:12:22,700
+101
+00:12:21,886 --> 00:12:23,786
 You can borrow those wings!
 
-98
-00:12:23,400 --> 00:12:27,000
+102
+00:12:24,479 --> 00:12:28,079
 I don't want to break them. I'm too heavy...
 
-99
-00:12:27,200 --> 00:12:30,900
+103
+00:12:28,400 --> 00:12:32,100
 Don't worry about it. I will try to figure out something.
 
-100
-00:12:31,500 --> 00:12:35,900
+104
+00:12:32,739 --> 00:12:37,139
 Something nice! I will gladly help!
 
-101
-00:12:36,200 --> 00:12:39,000
+105
+00:12:37,266 --> 00:12:40,066
 Sniff, you are so full of goodness.
 
-102
-00:12:43,600 --> 00:12:47,300
-I'm sure you are going to need an expert's help to build that forge.
+106
+00:12:44,553 --> 00:12:48,253
+I'm sure you are going to need an expert's help to build that workshop.
 
-103
-00:12:56,900 --> 00:13:00,000
+107
+00:12:58,153 --> 00:13:01,253
 Is this hole deep enough already?
 
-104
-00:13:00,500 --> 00:13:07,500
+108
+00:13:01,559 --> 00:13:08,779
 No, we Moomins build things thoroughly and I like to mold cement.
 - Okay.
 
-105
-00:13:25,000 --> 00:13:31,900
-I have thought my head through. You can have my worthless machine building book.
-
-106
-00:13:32,600 --> 00:13:35,000
-...Book?
-- You don't want it?
-
-107
-00:13:35,500 --> 00:13:39,000
-Do you happen to have anything else?
-
-108
-00:13:39,500 --> 00:13:42,600
-Would you like to have my worthless fountain pen?
-
 109
-00:13:43,200 --> 00:13:45,200
-I don't write much.
+00:13:26,160 --> 00:13:33,059
+I have thought my head through. You can have one of my machine building books.
 
 110
-00:13:45,500 --> 00:13:50,000
-How about my worthless...
-- Do you have something that isn't worthless?
+00:13:33,739 --> 00:13:36,139
+...A book?
+- You don't want it?
 
 111
-00:13:51,300 --> 00:13:59,100
-A gold coin!
--Yea, that sounds something! Oh boy, a real gold coin!
+00:13:36,613 --> 00:13:40,113
+Do you happen to have anything else?
 
 112
-00:14:19,500 --> 00:14:25,100
-You are digging a really deep hole there. Stop for a moment and come to eat sandwiches.
+00:13:40,900 --> 00:13:44,000
+Would you like to have my fountain pen?
 
 113
-00:14:25,400 --> 00:14:29,600
+00:13:44,293 --> 00:13:46,293
+I don't write much.
+
+114
+00:13:46,379 --> 00:13:51,286
+Then how about my...?
+- Do you have something that isn't worthless?
+
+115
+00:13:51,353 --> 00:14:00,500
+Aha! A gold coin?
+-Yay! That sounds worth it! Oh boy, a real gold coin!
+
+116
+00:14:20,680 --> 00:14:26,280
+You are digging a really deep hole there. Stop for a moment and come to eat sandwiches.
+
+117
+00:14:26,506 --> 00:14:30,706
 In the middle of all this?
 - Maybe that hole is deep enough already.
 
-114
-00:14:29,700 --> 00:14:32,100
+118
+00:14:31,006 --> 00:14:33,406
 Your brother and Sniff are in the forest.
 
-115
-00:14:33,200 --> 00:14:34,300
+119
+00:14:34,313 --> 00:14:35,413
 I know.
 
-116
-00:14:41,200 --> 00:14:43,100
+120
+00:14:42,320 --> 00:14:44,220
 Hey Snorkmaiden!
 
-117
-00:14:47,500 --> 00:14:51,100
+121
+00:14:48,540 --> 00:14:52,140
 Hey, I'd like to ask something!
 - Ask then.
 
-118
-00:14:52,000 --> 00:14:55,000
-Is true that your brother gave those wings to Moomintroll?
+122
+00:14:53,020 --> 00:14:56,020
+Is it true that your brother gave the wings to Moomin?
 
-119
-00:14:55,700 --> 00:14:59,600
-Yes. Moomintroll is helping to build a forge in return.
+123
+00:14:56,806 --> 00:15:00,706
+Yes. Moomintroll is helping to build a workshop in return.
 
-120
-00:15:00,200 --> 00:15:03,100
+124
+00:15:01,233 --> 00:15:04,133
 The wings didn't break during that crash?
 
-121
-00:15:03,900 --> 00:15:08,500
-My brother is fixing them at the moment and I'm bringing lunch to him so move out of my way.
+125
+00:15:04,926 --> 00:15:09,526
+My brother is fixing them at the moment. Make way, I'm bringing lunch to him.
 
-122
-00:15:09,400 --> 00:15:13,500
+126
+00:15:10,480 --> 00:15:14,580
 Can your brother really fix those wings?
 - He can fix anything!
 
-123
-00:15:17,400 --> 00:15:19,500
+127
+00:15:18,460 --> 00:15:20,560
 You need so much lumber.
 
-124
-00:15:20,300 --> 00:15:23,900
-The forge needs to be bigger than my flight gadget.
+128
+00:15:21,473 --> 00:15:25,073
+The workshop needs to be bigger than the flying machine.
 
-125
-00:15:24,400 --> 00:15:27,200
+129
+00:15:25,353 --> 00:15:28,419
 Moominpappa and Moomintroll are digging a deep hole.
 
-126
-00:15:27,700 --> 00:15:31,000
+130
+00:15:28,800 --> 00:15:32,100
 Everyone is so nice and helpful.
 
-127
-00:15:34,400 --> 00:15:41,600
-Snufkin is going to go to get nails.
+131
+00:15:35,440 --> 00:15:42,640
+And Snufkin is going to go to get nails.
 - Excellent. Write him a note for all the other things as well.
 
-128
-00:15:43,100 --> 00:15:50,300
+132
+00:15:44,266 --> 00:15:51,466
 Yes dear brother. You are so methodical.
 - Famous inventors need to be.
 
-129
-00:16:00,300 --> 00:16:11,600
-The airplane forge was ready in record time. It could be Snork's planning skills or that almost everyone in Moominvalley came to help.
-
-130
-00:16:54,300 --> 00:16:56,900
-Come in!
-- Moomintroll is here!
-
-131
-00:16:57,000 --> 00:16:59,000
-Come in, Moomintroll.
-
-132
-00:17:01,100 --> 00:17:07,000
-Thank you for everything. You have helped so much that the wings probably won't make up for it.
-
 133
-00:17:07,400 --> 00:17:09,800
-Building that forge was fun.
+00:16:01,493 --> 00:16:12,793
+<i>The airship workshop was ready in record time. It could be Snork's planning skills or that almost everyone in Moominvalley came to help.</i>
 
 134
-00:17:10,800 --> 00:17:21,300
-I changed the shape of the wings. Now it's easier to rise and land. Also it's easier to turn.
+00:16:55,313 --> 00:16:57,913
+Come in!
+- Moomin is here!
 
 135
-00:17:21,300 --> 00:17:25,300
-Thank you. I'm so excited that I probably won't sleep much tonight.
+00:16:58,160 --> 00:17:00,160
+Come in, Moomin.
 
 136
-00:17:26,400 --> 00:17:29,100
+00:17:02,166 --> 00:17:08,066
+Thank you for everything. You have helped so much that the wings probably won't make up for it.
+
+137
+00:17:08,300 --> 00:17:10,880
+Nah, building that shed was fun.
+
+138
+00:17:11,826 --> 00:17:22,326
+I have changed the shape of the wings. Now it's easier to rise and land. Also it's easier to turn.
+
+139
+00:17:22,433 --> 00:17:26,433
+Thank you. I'm so excited that I probably won't sleep much tonight.
+
+140
+00:17:27,506 --> 00:17:30,206
 When are you going to try wings?
 - Tomorrow.
 
-137
-00:17:29,100 --> 00:17:30,200
+141
+00:17:30,239 --> 00:17:31,339
 Be careful!
 
-138
-00:17:31,700 --> 00:17:39,300
+142
+00:17:32,700 --> 00:17:40,300
 Start practicing close to the ground before getting higher. I would feel terrible if something happened.
 
-139
-00:17:39,400 --> 00:17:40,600
+143
+00:17:40,613 --> 00:17:41,813
 Alright!
 
-140
-00:17:47,200 --> 00:17:50,700
+144
+00:17:48,293 --> 00:17:51,793
 Where are you going to practice?
 - I don't know yet.
 
-141
-00:17:53,600 --> 00:18:02,000
+145
+00:17:54,720 --> 00:18:03,120
 Maybe that little hill close to the cliff.
 - Good, that is not dangerous. See you there!
 
-142
-00:18:51,000 --> 00:18:53,800
+146
+00:18:52,093 --> 00:18:54,893
 Hey, I don't see the wings!
 
-143
-00:18:55,000 --> 00:19:00,200
+147
+00:18:56,046 --> 00:19:01,246
 If you came through the patio door you should have seen them. They are on the table.
 
-144
-00:19:01,900 --> 00:19:04,900
+148
+00:19:03,039 --> 00:19:06,039
 On the table? There was nothing there.
 
-145
-00:19:11,500 --> 00:19:16,200
+149
+00:19:12,526 --> 00:19:17,326
 You were right! My wings have disappeared!
 - Of course I'm right.
 
-146
-00:19:16,400 --> 00:19:19,700
+150
+00:19:17,553 --> 00:19:20,853
 What has happened to them?
 - Someone has stolen them!
 
-147
-00:19:19,700 --> 00:19:22,500
+151
+00:19:20,920 --> 00:19:23,720
 What is the matter with you two?
 
-148
-00:19:23,500 --> 00:19:26,400
-Someone has stolen Moomintroll's wings!
+152
+00:19:24,659 --> 00:19:27,560
+Someone has stolen Moomin's wings!
 
-149
-00:19:26,500 --> 00:19:34,100
+153
+00:19:27,619 --> 00:19:35,219
 Maybe they're not really stolen.
-- Yes they are! And I know who took them!
+- Yes they are! And <i>I know who took them!</i>
 
-150
-00:19:34,400 --> 00:19:37,000
+154
+00:19:35,520 --> 00:19:38,120
 Where should we start looking for the wings?
 
-151
-00:19:44,800 --> 00:19:49,100
+155
+00:19:45,980 --> 00:19:50,280
 Stinky!
 - You again. That didn't take long.
 
-152
-00:19:50,600 --> 00:19:55,400
+156
+00:19:51,579 --> 00:19:56,379
 Stinky, wait! Those wings are mine!
 - I knew that you stole them!
 
-153
-00:19:58,400 --> 00:20:02,100
+157
+00:19:59,419 --> 00:20:03,119
 Stop you slimebag!
 - Don't even think about it!
 
-154
-00:20:02,400 --> 00:20:11,100
-Wait, I will let you borrow wings later!
+158
+00:20:03,546 --> 00:20:12,246
+Wait, I will let you borrow the wings later!
 - No no, I need these wings to speed up my career!
 
-155
-00:20:12,100 --> 00:20:13,400
-Look out Moomintroll!
+159
+00:20:13,186 --> 00:20:14,486
+Watch out Moomin!
 
-156
-00:20:21,300 --> 00:20:26,500
-You bugs! With these wings I'm going to be a master criminal!
+160
+00:20:20,118 --> 00:20:21,798
+No!
 
-157
-00:20:29,700 --> 00:20:34,900
+161
+00:20:21,879 --> 00:20:28,179
+So long, suckers! With these wings I'm going to be a master criminal!
+
+162
+00:20:30,759 --> 00:20:35,959
 Stinky is a disgusting bandit.
 - You shouldn't have left those wings outside.
 
-158
-00:20:35,300 --> 00:20:42,100
-Who would have guessed that Stinky was going to steal from us. We are his friends. Almost.
-
-159
-00:20:42,600 --> 00:20:44,000
-But my coin is safe.
-
-160
-00:20:44,300 --> 00:20:48,300
-Don't be sad Moomintroll. We will get the wings back.
-
-161
-00:20:49,000 --> 00:20:51,000
-I'll punch his nose!
-
-162
-00:20:55,500 --> 00:20:57,200
-Stinky is drifting to the sea!
-
 163
-00:20:59,200 --> 00:21:02,400
-Hey, what is this? Turn around you damned apparatus!
+00:20:36,433 --> 00:20:43,233
+Who would have guessed that Stinky was going to steal from us? We are his friends. Almost.
 
 164
-00:21:02,400 --> 00:21:07,800
-Stinky didn't know how to handle the wings and was drifting further and further.
+00:20:43,733 --> 00:20:45,353
+But my coin is safe.
 
 165
-00:21:23,400 --> 00:21:27,600
-He got a bath! The wings are probably trashed.
+00:20:45,500 --> 00:20:49,500
+Don't be sad Moomin. We will get the wings back.
 
 166
-00:21:27,800 --> 00:21:32,100
+00:20:50,133 --> 00:20:52,133
+I'll punch his nose!
+
+167
+00:20:55,939 --> 00:20:58,600
+Oh wow, Stinky is drifting to the sea!
+
+168
+00:20:59,833 --> 00:21:03,586
+Hey, what is this? Turn around you darned apparatus!
+
+169
+00:21:03,633 --> 00:21:09,033
+<i>Stinky didn't know how to handle the wings, and was drifting further and further.</i>
+
+170
+00:21:24,373 --> 00:21:28,573
+He got a bath! 
+- The wings are probably trashed.
+
+171
+00:21:28,846 --> 00:21:33,146
 Snork will build new wings for you.
-- Damn Stinky.
+- Darn Stinky.
 
